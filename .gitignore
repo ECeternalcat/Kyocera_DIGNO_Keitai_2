@@ -1,0 +1,58 @@
+# ===== Large raw device backups / partition images =====
+# NEVER commit the full eMMC backup or partition images to GitHub
+*.img
+backups/701KC_full_emmc_*.img
+
+# ===== Official source tarballs (large, externally available) =====
+Sources/
+
+# ===== Extracted firmware / binaries / Magisk packaging artifacts =====
+*.bin
+*.apk
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.so
+*.mbn
+*.elf
+*.dex
+*.odex
+*.vdex
+*.oat
+
+# Extracted partition/ramdisk trees in analyses
+stage3/a_analysis/parts/
+stage3/a_analysis/ramdisks/
+stage3/main_analysis/recovery_rd/
+stage3/main_analysis/*.img
+stage3/b_analysis/*.img
+
+# Third-party clone (has its own .git)
+stage4/Kyopwna/
+
+# Magisk working/repack directories (keep README/logs/verification text)
+stage4/magisk/apk/
+stage4/magisk/patchwork/
+stage4/magisk/v25_2/
+stage4/magisk/build_v2/
+stage4/magisk/verify_cand/
+stage4/magisk/verify_device/
+stage4/magisk/device_patched/
+stage4/magisk/candidate/
+stage4/magisk/Magisk-v25.2.apk
+stage4/magisk/Magisk-v30.7.apk
+stage4/magisk/v30_7_android6plus_DO_NOT_USE.img
+
+# Extracted source listings / large generated disassembly (optional; keep notes/scripts)
+stage4/source_listings/
+stage4/sbl1_full_disasm.txt
+
+# Raw device output may contain serial/personal/system data; keep local unless repo is private and you choose to include
+raw_adb/
+
+# Misc
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

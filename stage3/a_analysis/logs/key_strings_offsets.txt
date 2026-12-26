@@ -1,0 +1,206 @@
+========== sbl1 ==========
+   1729 Generated Test Root CA1
+   17a1 'General Use Test Key (for testing only)0
+   1b30 Generated Test Root CA1
+   1ba8 'General Use Test Key (for testing only)0
+   1c0b Generated Test Root CA1
+   1c83 'General Use Test Key (for testing only)0
+  115f8 kc_pm_pon_get_pon_reason retunr error
+  124ca SBL1        
+  124de SBL1DDR     
+  22c78 pon_reason : 00800000(KC_WARM_RESET_REASON_KPDPWR_N)
+  22cc8 KC_WARM_RESET_REASON_PS_HOLD
+  22ce8 KC_PON_REASON_HARD_RESET
+  22d04 KC_WARM_RESET_REASON_PMIC_WD
+  22d24 KC_WARM_RESET_REASON_SOFT
+  22d40 KC_PON_REASON_SMPL
+  22d54 KC_PON_REASON_RTC
+  22d68 KC_PON_REASON_CBLPWR_N
+  22d80 KC_PON_REASON_DC_CHG
+  22d98 KC_PON_REASON_USB_CHG
+  22db0 KC_PON_REASON_KPDPWR_N
+  2d3e8 SBL1, End
+  2d3f4 SBL1, Delta
+  2de58 SBL1, Start
+  33894 QC_IMAGE_VERSION_STRING=BOOT.BF.3.1.2.C2-00016
+  338c3 IMAGE_VARIANT_STRING=DAASANAZA
+  338e2 OEM_IMAGE_VERSION_STRING=96578d527068
+  33908 OEM_IMAGE_UUID_STRING=Q_SENTINEL_{9B9BD131-7A79-488C-932D-5ECDE2E2498D}_20180712_0255
+  37bf6 APPSBL Image Loaded, Delta
+========== sbl1bak ==========
+   1729 Generated Test Root CA1
+   17a1 'General Use Test Key (for testing only)0
+   1b30 Generated Test Root CA1
+   1ba8 'General Use Test Key (for testing only)0
+   1c0b Generated Test Root CA1
+   1c83 'General Use Test Key (for testing only)0
+  115f8 kc_pm_pon_get_pon_reason retunr error
+  124ca SBL1        
+  124de SBL1DDR     
+  22c78 pon_reason : 00800000(KC_WARM_RESET_REASON_KPDPWR_N)
+  22cc8 KC_WARM_RESET_REASON_PS_HOLD
+  22ce8 KC_PON_REASON_HARD_RESET
+  22d04 KC_WARM_RESET_REASON_PMIC_WD
+  22d24 KC_WARM_RESET_REASON_SOFT
+  22d40 KC_PON_REASON_SMPL
+  22d54 KC_PON_REASON_RTC
+  22d68 KC_PON_REASON_CBLPWR_N
+  22d80 KC_PON_REASON_DC_CHG
+  22d98 KC_PON_REASON_USB_CHG
+  22db0 KC_PON_REASON_KPDPWR_N
+  2d3e8 SBL1, End
+  2d3f4 SBL1, Delta
+  2de58 SBL1, Start
+  33894 QC_IMAGE_VERSION_STRING=BOOT.BF.3.1.2.C2-00016
+  338c3 IMAGE_VARIANT_STRING=DAASANAZA
+  338e2 OEM_IMAGE_VERSION_STRING=110b066b0d60
+  33908 OEM_IMAGE_UUID_STRING=Q_SENTINEL_{795C179E-2743-4A2A-91BD-9F198CE12120}_20180409_1639
+  37bf6 APPSBL Image Loaded, Delta
+========== tz ==========
+   1749 Generated Test Root CA1
+   17c1 'General Use Test Key (for testing only)0
+   1b50 Generated Test Root CA1
+   1bc8 'General Use Test Key (for testing only)0
+   1c2b Generated Test Root CA1
+   1ca3 'General Use Test Key (for testing only)0
+  1b31c QSEE version major=%d, minor=%d
+  570f4 tzbsp_pil_unlock_area
+  5722b 0:APPSBL
+  57d07 tzbsp_is_retail_unlock_enable
+  64604 QC_IMAGE_VERSION_STRING=TZ.BF.2.5.C6-00010
+  6462f IMAGE_VARIANT_STRING=MAZAANAAA
+  6464e OEM_IMAGE_VERSION_STRING=96578d527068
+========== tzbak ==========
+   1749 Generated Test Root CA1
+   17c1 'General Use Test Key (for testing only)0
+   1b50 Generated Test Root CA1
+   1bc8 'General Use Test Key (for testing only)0
+   1c2b Generated Test Root CA1
+   1ca3 'General Use Test Key (for testing only)0
+  1b31c QSEE version major=%d, minor=%d
+  570f4 tzbsp_pil_unlock_area
+  5722b 0:APPSBL
+  57d07 tzbsp_is_retail_unlock_enable
+  64604 QC_IMAGE_VERSION_STRING=TZ.BF.2.5.C6-00010
+  6462f IMAGE_VARIANT_STRING=MAZAANAAA
+  6464e OEM_IMAGE_VERSION_STRING=110b066b0d60
+========== rpm ==========
+   1689 Generated Test Root CA1
+   1701 'General Use Test Key (for testing only)0
+   1a90 Generated Test Root CA1
+   1b08 'General Use Test Key (for testing only)0
+   1b6b Generated Test Root CA1
+   1be3 'General Use Test Key (for testing only)0
+  2145c QC_IMAGE_VERSION_STRING=RPM.BF.2.1.1.C2-00005
+  2148a IMAGE_VARIANT_STRING=AAAAANAAR
+  214a9 OEM_IMAGE_VERSION_STRING=96578d527068
+========== rpmbak ==========
+   1689 Generated Test Root CA1
+   1701 'General Use Test Key (for testing only)0
+   1a90 Generated Test Root CA1
+   1b08 'General Use Test Key (for testing only)0
+   1b6b Generated Test Root CA1
+   1be3 'General Use Test Key (for testing only)0
+  2145c QC_IMAGE_VERSION_STRING=RPM.BF.2.1.1.C2-00005
+  2148a IMAGE_VARIANT_STRING=AAAAANAAR
+  214a9 OEM_IMAGE_VERSION_STRING=110b066b0d60
+========== aboot ==========
+   1689 Generated Test Root CA1
+   1701 'General Use Test Key (for testing only)0
+   1a90 Generated Test Root CA1
+   1b08 'General Use Test Key (for testing only)0
+   1b6b Generated Test Root CA1
+   1be3 'General Use Test Key (for testing only)0
+  49510 qcom,mdss_dsi_kc_jdi_fwvga_video
+  49d60 LK: kc_smem_init ret error=NULL
+  4ca1c boot_verifier: verification failure due to target name mismatch
+  4ca60 boot_verifier: image length is different. (%d vs %d)
+  4ca98 boot_verifier: Calloc failed during verification
+  4cacc boot_verifier: Signature length is invalid.
+  4cafc boot_verifier: Reading digest failed
+  4cb24 boot_verifier: Digest length error.
+  4cb4c boot_verifier: Image verification failed.
+  4cb78 boot_verifier: Device is in ORANGE boot state.
+  4cba8 boot_verifier: Skipping boot verification.
+  4cbd4 boot_verifier: Error while reading singature length.
+  4cc0c boot_verifier: oem keystore length is invalid.
+  4cc3c boot_verifier: No keystore partition found
+  4cc68 boot_verifier: Cannot read user keystore
+  4cc94 boot_verifier: user keystore length is invalid.
+  4ccc8 boot_verifier: Keystore verification failed!
+  4ccf8 boot_verifier: Keystore verification success!
+  4cd28 boot_verifier: Device is in GREEN boot state.
+  4cd58 boot_verifier: Device is in YELLOW boot state.
+  4cd88 boot_verifier: Device is in RED boot state.
+  4cdb8 boot_verifier: keystore length is invalid.
+  4d37c Can't lock and unlock in the same desc
+  4efd4 APPSBL, Start
+  4f418 devinfo
+  4f444 APPSBL, End
+  4f490 Device is unlocked! Skipping verification...
+  4f648 bootselect
+  4f654 Unable to locate /bootselect partition
+  4f67c partition /bootselect doesn't exist
+  4f6a8 mmc read failure /bootselect %d
+  4f6cc Signature: 0x%08x or version: 0x%08x mismatched of /bootselect
+  4f928 use_signed_kernel=%d, is_unlocked=%d, is_tampered=%d.
+  4fd98 ERROR: Could not do normal boot. Reverting to fastboot mode.
+  4fe20 unlock device to use this command
+  4fee8 unlock device to erase keystore
+  4ff94 frp-unlock
+  50024 unlock device to flash keystore
+  504ac oem unlock is not allowed
+  504c8 oem unlock is been issued
+  504e4 Need wipe userdata. Do 'fastboot oem unlock-go'
+  50544 	Device unlocked: %s
+  51b4a APPSBL      
+========== abootbak ==========
+   1689 Generated Test Root CA1
+   1701 'General Use Test Key (for testing only)0
+   1a90 Generated Test Root CA1
+   1b08 'General Use Test Key (for testing only)0
+   1b6b Generated Test Root CA1
+   1be3 'General Use Test Key (for testing only)0
+  49510 qcom,mdss_dsi_kc_jdi_fwvga_video
+  49d60 LK: kc_smem_init ret error=NULL
+  4ca1c boot_verifier: verification failure due to target name mismatch
+  4ca60 boot_verifier: image length is different. (%d vs %d)
+  4ca98 boot_verifier: Calloc failed during verification
+  4cacc boot_verifier: Signature length is invalid.
+  4cafc boot_verifier: Reading digest failed
+  4cb24 boot_verifier: Digest length error.
+  4cb4c boot_verifier: Image verification failed.
+  4cb78 boot_verifier: Device is in ORANGE boot state.
+  4cba8 boot_verifier: Skipping boot verification.
+  4cbd4 boot_verifier: Error while reading singature length.
+  4cc0c boot_verifier: oem keystore length is invalid.
+  4cc3c boot_verifier: No keystore partition found
+  4cc68 boot_verifier: Cannot read user keystore
+  4cc94 boot_verifier: user keystore length is invalid.
+  4ccc8 boot_verifier: Keystore verification failed!
+  4ccf8 boot_verifier: Keystore verification success!
+  4cd28 boot_verifier: Device is in GREEN boot state.
+  4cd58 boot_verifier: Device is in YELLOW boot state.
+  4cd88 boot_verifier: Device is in RED boot state.
+  4cdb8 boot_verifier: keystore length is invalid.
+  4d37c Can't lock and unlock in the same desc
+  4efd4 APPSBL, Start
+  4f418 devinfo
+  4f444 APPSBL, End
+  4f490 Device is unlocked! Skipping verification...
+  4f648 bootselect
+  4f654 Unable to locate /bootselect partition
+  4f67c partition /bootselect doesn't exist
+  4f6a8 mmc read failure /bootselect %d
+  4f6cc Signature: 0x%08x or version: 0x%08x mismatched of /bootselect
+  4f928 use_signed_kernel=%d, is_unlocked=%d, is_tampered=%d.
+  4fd98 ERROR: Could not do normal boot. Reverting to fastboot mode.
+  4fe20 unlock device to use this command
+  4fee8 unlock device to erase keystore
+  4ff94 frp-unlock
+  50024 unlock device to flash keystore
+  504ac oem unlock is not allowed
+  504c8 oem unlock is been issued
+  504e4 Need wipe userdata. Do 'fastboot oem unlock-go'
+  50544 	Device unlocked: %s
+  51b4a APPSBL      

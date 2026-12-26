@@ -1,0 +1,4469 @@
+e'#w
+~B2X|
+;f[gx
+g4+;
+;f[gx
+g4+;
+:-z&jyI
+|_Ui
+California1&0$
+Generated Test Attestation CA1
+SecTools1
+	San Diego0
+180711175555Z
+380706175555Z0
+SecTools Test User1
+	San Diego1
+SecTools1
+California1"0 
+01 0000000000000007 SW_ID1"0 
+02 0000000000000000 HW_ID1"0 
+03 0000000000000002 DEBUG1
+04 0000 OEM_ID1
+05 00000168 SW_SIZE1
+06 0000 MODEL_ID1
+07 0001 SHA2560
+?:&s
+xRe1
+z0x0:
+3010/
+)http://crl.qdst.com/crls/qctdevattest.crl0
+}_B-Q
+V"6e
+NvMi
+v]U?
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+180711175555Z
+380706175555Z0q1
+California1&0$
+Generated Test Attestation CA1
+SecTools1
+	San Diego0
+i?4U
+`0^0
+tOXS
+]|u+
+6?D`
+z+"\
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+180711175555Z
+380706175555Z0
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+77[nYmV6
+Uk\9
+$T=c
++DkM
+mp5i
+<0:0
+!{P|G
+=5c!
+SK	!,
+7/hd
+ pGpG
+ pGo
+FaF"FB
+pGpGpGpGpG
+0pG-
+3F:F
+IF@F 
+ pGO
+0pGO
+0pGo
+pGpGpG
+ pGpGpG0
+-CQ^}
+h +f
+Px(p5
+#1(F
+$ Fp
+(h2F
+(hCx
+(h#0"
+(hBx
+xPp/
+!KFBF 
++FRF9F
+(F%`p
+ &@h
+!i`)hN`p
+2F)F F
+!+FJF
+kF2FAF
+bbCT
+bbGT`j
+	y)T@
+(OaO`
+"1F F
+#PRhj@Q
+#Pj@A
+# dhb@A
+\dx[
+0pG(
+ pG0
+ pG[
+!hF	
+,F Fp
++FBF
+IF0F
+@"iF
+ pG:
+ pGp
+!!`p
+!!`p
+Be)C
+F"F=
+C!`8
+!FhF
+`bhHF
+:FQF F
+FhF7
+$"iF(F@
+'<F;FQ
+a	je
+sdF@
+ pGI
+ pGI
+$#FQ
+#!FBBc
+&4F2FQ
+ppGO
+0 pGO
+`pGO
+0`pG-
+Upxdp
+&IF8F7
+! F@
+1F F
+!F8F8
+8! F@
+8! F@
+p q0
+@`q0
+PDBF
+9FHF8
+@<@7@,
+"F9FPF@
+ pG0
+[l@#CR
+ pG-
+ pGR
+ pGR
+ pGK
+FpGo
+9 *2
+Gh/@
+Fh.@
+pG &
+`h)h
+#`khf
+ahkh
+!h+h
+"`jhF
+F:F 
+LfB`
+JFQF
+%8`$
+!"F@F<`
+KpGp
+Vx4DO
+!h+D
+xCx0:
+yCy0:
+0:Cx
+09	)
+@y-(
+ kFZ!
+T!~ 8
+U!~ 8
+ kFV!
+"kFX!~ 8
+W!~ 8
+F2F)F F?
+jF@F
+jF@F
+2@+u
+2@+`
+"@*M
+"@*F
+"@*?
+1FPF
+1FPF
+1FPF
+%:]p
+FPh_
+1FPF
+1FPF
+1FPF
+%:]p
+ph Dp`
+iFHF>
+!FHF
+ h)F
+J@2T@
+("Q@
+H@8Q$
+QFXF>
+("Q@
+QFXF>
+QFXF>
+("Q@
+2F)F F
+2F)F F
+BF!F(F
+RFAF(F
+RF1FHF
+FIF@F>
+1F:F
+"1F@F
+AF2F
+)F@F
+)F@F
+pKxTxc@Cp
+qKyTyc@Cq
+rKzTzc@Cr
+sK{T{c@Cs
+`KhThc@C`
+QFZF
+QFZF
+QFZF
+QFZF
+QFZF
+QFZF
+QFZF
+R#Q@X@
+QFZF
+R#P@Y@
+B@N@2C
+JF1F0F=
+QFJF
+  	|J@
+x	|H@
+8Y	iH@8Q$
+0xQF
+QF0F=
+x	|H@
+0xQF
+QF0F=
+0xQF
+QF0F=
+x	|H@
+2F)F F
+2F)F F
+FaFpF
+BF!F(F
+RF1FHF
+BFQFHF
+BF9FXF
+F+C*F
+ p`x
+`E@%q`y
+H@`q
+!!qayA@aq
+ E@%r`zH@`r
+pKxTxc@Cp
+qKyTyc@Cq
+rKzTzc@Cr
+sK{T{c@Cs
+`KhThc@C`
+F`hh`
+#(h!h
+"h+hR
+F@hP`
+#@Lh
+ ;hC
+! bh
+ ;hC
+!h@B	h
+:h(F
+! bh
+#8h)F
+#8h1F
+`hx`
+%2h,F	h
+ F,F
+h0h=
+!Fp`
+hhbh
+jhch
+jhch
+p`yhhh
++h:h0h!h/
+`JhB`
+`pG-
+$8F=
+(]9F
+(]9F 
+9F(F
+`KhThc@C`
+/)F"
+C7C/C
+YF F
+@B@L@"C
+$ 0F9F
+ZF@F
+0FZF=
+FFIF 
+"FXF
+QA"F
+@F9F
+FSF"F(F
+x@h`
+"FXF
+!SF"F(F
+xBj`
+ 5FLF
+F("=
+&'LA
+@2CD
+  (h
+@*CD
+T`YE
+F&F F#F
+d!KCdOO
+AC`h
+ YFN
+ YFN
+F0Fm
+,! F
+(%u)
+$<`|`O
+NSDF
+C0`T
+j-i+C
+CQFC
+%!iI
+ci*F
+hRFci
+h@F"h	
+z@s@
+"IFhF<
+"AFHF<
+"iF@F<
+ pGfH
+j@X@
+)F F
+07NV
+" @6V
+A	:i
+ERROR: buffer overflow for memset..
+@1F8F
+!F8F
+iF8p@F
+IF(`@F
+!F@F
+1F@F
+9F@F
+&'K'J
+'M(J
+SGI Reset
+SPI XPU Sec
+SPI XPU NonSec
+SPI WDOG NS Bite
+SPI RPM WDOG Bite
+SPI RPM Error Ind
+L```i>
+!`(F
+H@i=
+L a`h=
+H@h=
+F(F=
+F(F=
+F2F)F F
+FCF2F)F F
+F1F F
+F2F)F F
+F2F)F F
+F2F)F F
+FSFJF1F F
+FSFJF1F F
+F1F(F
+FCF2F)F F
+FCF2F)F F
+FKFBF1F F
+FKFBF1F F
+FSFJF1F F
+F1F(F
+FZFQF F
+FF(F
+``0F
+	bOh
+'h7T
+`PF2s
+tzbsp_i2c_close() invalid device_id: %08x
+tzbsp_i2c_close() device_id not opened: %08x
+tzbsp_i2c_close() set power state error: %08x
+tzbsp_i2c_open() invalid device_id: %08x
+tzbsp_i2c_open() device_id already open: %08x
+tzbsp_i2c_open() init error: %08x
+tzbsp_i2c_open() set power state error: %08x
+tzbsp_i2c_read() I2C device not open
+tzbsp_i2c_read() invalid input parameters
+tzbsp_i2c_read(): %08x
+tzbsp_i2c_write() I2C device not open
+tzbsp_i2c_write() invalid input parameters
+tzbsp_i2c_write(): %08x
+h(`@
+FAhA
+qA`V
+#Ji@
+#Jj@
+#Jk@
+FhF;
+{JP`P
+LhDE^
+8CvO
+iF F
+aI F
+g%HU
+hHg"HU
+SYDB
+A`0h
+N>`<
+O>`<
+NP60j
+09IE
+$FFOFIF(F
+`lHwM
+`eIqH
+$OM_O
+  4`
+ #@F
+	8hp
+4Lai4H
+aaai
+aaai
+`a  9F
+ai(J
+@aaai
+@aaaiR
+SYDB
+TZDILCVS
+UEFI Address Hashing Failed!
+ "IF
+8hAFCFRF
+qA`QO
+`PNPKQMQI2xQL
+Ba:k
+c#kJF
+Cc+k
+Hashing Failed!
+!F(F
+%`e`
+%`e`
+GF&`f`
+(%u)
+7I6H@
+H`pG4H
+apG3H
+2H{!A`80?!
+M)`O
+H!`(0
+#h`"
+iFHF
+h`hI
+(%u)
+ pG	I
+FhF4!9
+!i	Z
+!i	Z
+"iRZW
+"iRZ
+, #iYZ
+!ijF1
+4!hF9
+%OFO
+jF)F
+!i	Z
+jF i0
+SF	Z
+!i	Z
+!i	Z
+!i	Z
+&i6Z7
+!hF9
+!2F F
+iF F
+!jF(F
+VhF9
+jFQF F
+FhF4!9
+jF1F(F
+ jF1F
+F4!hF9
+SITO
+jF0F
+!hF9
+iF F
+FhF4!9
+)F F
+jF)F F
+F4!9
+1F(F
+1F(F
+Overlapping in MPU = %s
+XPU ERROR: XPU %s reported no error!!
+xpu:>>> [%u] XPU error dump, XPU id %u (%s)<<<
+ xpu: uErrorFlags: %08x
+HAL_XPU2_ERROR_F_CONFIG_PORT
+xpu:  %s
+HAL_XPU2_ERROR_F_CLIENT_PORT
+HAL_XPU2_ERROR_F_MULTIPLE
+ uBusFlags: %08x
+HAL_XPU2_BUS_F_ERROR_AC
+HAL_XPU2_BUS_F_ERROR_DCD
+HAL_XPU2_BUS_F_ASHARED
+HAL_XPU2_BUS_F_AINNERSHARED
+HAL_XPU2_BUS_F_APRIV
+HAL_XPU2_BUS_F_APROTNS
+HAL_XPU2_BUS_F_AINST
+HAL_XPU2_BUS_F_AWRITE
+HAL_XPU2_BUS_F_AOOO
+HAL_XPU2_BUS_F_AFULL
+HAL_XPU2_BUS_F_ABURST
+HAL_XPU2_BUS_F_BURSTLEN
+HAL_XPU2_BUS_F_ARDALLOCATE
+HAL_XPU2_BUS_F_AEXCLUSIVE
+HAL_XPU2_BUS_F_ARDBEADNDXEN
+HAL_XPU2_BUS_F_AMSSSELFAUTH
+HAL_XPU2_BUS_F_SAVERESTORE_IN_PROG
+HAL_XPU2_BUS_F_MSA_RG_MATCH
+HAL_XPU2_BUS_F_SECURE_RG_MATCH
+HAL_XPU2_BUS_F_NONSECURE_RG_MATCH
+ xpu: uPhysicalAddress: %08x
+ xpu: uMasterId: %08x, uAVMID   : %08x
+ xpu: uATID    : %08x, uABID    : %08x
+ xpu: uAPID    : %08x, uALen    : %08x
+ xpu: uASize   : %08x, uAPReqPriority   : %08x
+1F(F
+@F<F
+Fxr. 
+ AF	
+ AF	
+FhF8
+jFIF@F
+<F F
+FhF8
+jFIF@F
+<F F
+8Ax	
+ pGp
+ +F"F
+1A`Ah
+A`DH
+2B`Bh
+1AaAi
+AapG
+ xpu: uAMemType: %08x
+xpu: ISR begin
+XPU ERROR: Invalid!!
+XPU ERROR: Sec!!
+XPU ERROR: bit mask: %x
+XPU ERROR: Non Sec!!
+ERROR:MPU Partition overlapping found!
+KJpBx
+cpG-
+`h!F
+=F0F
+iFHF
+iF8F
+ :FU
+iFHF
+iF8F
+ BF-
+0hiF
+tzbsp_spi_open() invalid device_id: %08x
+tzbsp_spi_close() de-init error: %08x
+tzbsp_spi_open() device_id already open: %08x
+tzbsp_spi_open() init error: %08x
+tzbsp_spi_read() invalid device_id: %08x
+tzbsp_spi_read() invalid input parameters
+tzbsp_spi_read() SPI device not open
+tzbsp_pi_read() init error: %08x
+tzbsp_spi_write() invalid input parameters
+tzbsp_spi_write() SPI device not open
+tzbsp_pi_write() init error: %08x
+tzbsp_spi_full_duplex() SPI device not open
+tzbsp_spi_fullduplex() error: %08x
+Fp@-
+QFHh
+GE@F
+!F(F
+F!F(F
+pGpGpG
+  pG
+init: Invalid CPU state for CPU %d
+(%u)
+pG0H
+pG/H.I
+`.IA`pG
+L	hI
+!F(F
+xJx	x
+*FAF0F
+h (G
+*FAF0F
+`!i1
+&a^N0hA
+0`HF
+F/F.F9
+FJH9
+ JF?
+F6H9
+`0H9
+F'H9
+q+FBF9F0F
+isr: Stray FIQ: %u
+FpH9
+F^H9
+FAH9
+F)F*F
+:F1F
+BF9F
+10whNF
+F7C&
+10c`
+%*I+H
+'O&N;h
+)F F
+"CBb
+PhAh
+p@`G
+QSEE version major=%d, minor=%d
+{%d: %x}
+"1F F7
+$',2<D
+0@`G
+0@`G
+0@`G
+5I	h	
+(end)
+F:F1FHF
+ pGo
+RF9F0F
+!I	x
+! 2B
+(%u)
+JAF$2
+"AF/p 0
+JAF$2
+H9F6
+ 0p 
+H9F6
+ #Fo
+!*F	
+qK 3
+kK1F
+ ")F
+% i@
+ *FH
+ `(F
+ +Fo
+ #ho
+counter {%x} {%x}
+PTBLRPMB {%x} {%x} {%x}
+counter {%x}
+counter open {%s}
+counter {%x} {%s}
+counter {%x} {%x} {%x}
+h*F!F6
+h*F0F
+$i 4
+ "IF
+@4ph
+$'F(x
+':AF
+&h`o
+~HG06
+  1l2
+$h`o
+CFRF
+.phh
+0x/(
+3F:F
+PTBL
+counter {%x} != {%x}
+backup counter {%x} != {%x}
+counter mkdir %s %d
+counter {%x, %d}
+counter {%x, %s}
+xi*F1F
+I*Fxi
+yiRF
+SFBF
+a FD
+! F5
+h)`@hh`
+h8i@9
+$i[H
+h9`@hx`
+F0p1H3K$0
+)F0F
+PTBLcounter: tzbsp_query_rpmb failed
+counter: {%x} {%x}
+J%F!h
+ "QF
+@4hh
+fJ!h
+ "IF
+@7`h
+@!8F5
+8F@:5
+!PF5
+#M!K
+&0FJ
+PTBL
+counter: rpmb init fail {%x} {%x}
+F)F5
+ (`h`@
+QF ` 
++FJF!F
+nh F
+ 0`p`
+ 0`8
+IFHE
+(`CF
+ kA`E
+(`CF(DD
+,b)F
+,a(F
+	 o`+F `
+nh F
+  ```@
+AF(`(
+ #F:F)F
+fh(F
+ :F$
+F!F5
+  ```@
+IF0`0
+ #FBF1F
+fs {%x} {%x}
+FS {x}
+FS QRS ERROR %d
+fs {%x}
+eh0F
+ (`h`h 
+ (`h o`
+"#F)F
+`"@F!
+fn(F
+F!F5
+QF0`0
+h #FJF1F
+`"@F!
+en0F
+F)F5
+ (`h`@
+QF ` 
++FJF!F
+nh F
+  ```@
+AF(`(
+ #F:F)F
+fh(F
+ o`+F `
+nh F
+F!F5
+  ```@
+IF0`0
+ #FBF1F
+eh0F
+F)F5
+ (`@
+ RF9F ` 
+ CF:F
+pRFAF
+ +FJF!F
+nh F
+FS ERROR in frename old file name too long
+FS ERROR in frename new file name too long
+Ih)`d
+ pG-
+1F F
+8D0D
+ hRF
+`h*F
+`i2F
+)F@F
+4!@F
+4!@F
+:FAF(F
+(%u)
+global_tz_app_id 0x%x, 0x%x 
+9F(F
+9F(F
+AF8F
+ xc0F7
+)FHF
+ pG0
+uXFo
+jFXF
+`1FPF
+:F!FXF
+!FHF
+!FHF
+ `c6
+F8F6
+IFPF
+<! F4
+"9FPF
+D:F40
+AxE)
+UIE:[%d]Completed
+Initializing PIL
+(h 7
+BX !8F
+ >@X
+ pG-
+iF(F
+98FO
+ JF9F
+AF8F
+D1F4
+hh1F
+ " F
+(%u)
+4F Fp
+(%u)
+QF8F
+F I8
+`````h
+p`8i0`
+D8aph
+9i@B
+!AbpG
+ppGAh
+F=FO
+ah	{
+bahIh
+hAkK
+CcQ\
+!AbpG
+k FOh
+bBhRh
+bIh	
+!A`Aa
+pA`Aa
+h(`Hhh`
+(hx`hhxa8F
+iF@F
+  p F
+AF F
+iF`F
+F(Fp
+$hF!F
+iF`F
+jH	8p
+eH	8
+Fxh@
+$xh@
+1YCi`
+JC*`0k
+"F2K3I
+8F2h
+(0`l
+Ahq`
+yO|P	
+@;CH
+qhRF
+hZQK|
+0pGxF
+4p@F
+'`0F
+)F0F
+!Ch:
+ pG-
+3F*FAF
+)F F
+;%l[F
+RF)F F
+H@hpG
+!A`pGpG
+ pGO
+0pGO
+0pGO
+0pGO
+0pGO
+FpGp
+$ Fp
+0pGO
+0pG0
+ pGO
+pGpGpG-
+JF)F@F
+ pG0
+ pGO
+0pGO
+0pGO
+#@fh
+#h9FpF
+ah F
+Gah FIh
+(F&`p
+ h("iF
+ (` Fp
+F-JiF(F
+(F&`
+ h("iF
+$ iF
+ #JF
+ Hc8h cy`
+k8` F
+M(h@
+,`HcHi
+M(h@
+F(h@
+L h@
+ (I`	`
+""b!
+|HD`
+FyH "@h
+pH"FAh(F
+ hIIhHapGl
+bHAh
+`pG-
+F8h@
+9J)FshhF
+bootstrap
+idle
+ pGp
+ ")F
+8@h\0pG-H
+ppGH
+ pGO
+0pGBh
+`A`pG
+H)F `
+p@ "
+BHDh
+A`e`%`
+ 5O6
+0`=`
+G8`5`
+Q%IB
+xi	(
+`zib
+`:iB
+`:iS
+(hAF
+$!h	
+`9iA
+"`yia
+"`yi
+"`yi
+"`;i_
+@a!`zh 
+1!`@!
+FSFJFAF8F
+P`` h
+`` h
+D60y(
+kFFJ`
+1x8h
+(hjFQF
+(hQF
+`@! 
+H+FZFQFHF
+D5(y
+!FD5@F
+!F@F
+#2F!F@F
+&!F2F@F
+!F@F
+!F@F
+jF!F@F
+@P!F
+!FD5@F
+&!F2F@F
+!F@F
+P@0 
+!F@F
+jF!F@F
+a@!F 
+ h1F
+q! /
+d" F
+d  `.hIF
+``(h
+`(hQF
+`a(h
+`b(h	
+``c(hYF
+``d(h
+T@`e(h
+$(h!F
+(h!F
+``(h
+`(hRF9F
+ba(h9F
+b(h9F
+bc(hZF9F
+a(h9F
+ab(h9F	
+`d(hjF9F
+`e(h9F
+e9F e(h
+`g(h
+e(h9F
+ SFz
+SMMU:>>> GPU Sec Global Fault:
+ sGFSR=0x%08x
+ sGFAR0=0x%08x
+ sGFAR1=0x%08x
+ sGFSYNR0=0x%08x
+ sGFSYNR1=0x%08x
+ sGFSYNR2=0x%08x
+SMMU:>>> GPU NonSec Global Fault:
+ NSGFSR=0x%08x
+ NSGFAR0=0x%08x
+ NSGFAR1=0x%08x
+ NSGFSYNR0=0x%08x
+ NSGFSYNR1=0x%08x
+ NSGFSYNR2=0x%08x
+SMMU:>>> APP Sec Global Fault:
+SMMU:>>> APP NonSec Global Fault:
+SMMU:>>> GPU CB%d Fault:
+ FSR=0x%08x
+ FAR0=0x%08x
+ FAR1=0x%08x
+ IPAFAR=0x%08x%08x
+ FSYNR0=0x%08x
+ FSYNR1=0x%08x
+ CBFRSYNRA%d=0x%08x
+q! -
+q!jF
+SMMU:>>> APP CB%d Fault:
+I:FQ
+`h@hP
+$ Fp
+`h@iX
+Ji1F
+$ Ff
+$ FC
+`h@jX
+Jj1F
+ahBFW
+ahBFW
+ahBFW
+$ Fp
+`h@k`
+ahBFW
+Kk1F
+$ FK
+ahBFW
+$ F&
+H(`p
+IhJl
+2F)F
+2F)F
+IhKm+
+:F1F
+F(Ff
+2F)F
+F(Fp
+2F)F
+`h@nX
+Jn1F
+ah2FW
+`0%)F=
+`P%)F-
+``%)F
+$TOCMHp
+#BI@
+`%a8
+`Ahap
+i@ha
+!YppG
+&*F	
+$La2
+wHD`
+ H`|
+pGBH
+bpG-
+0N"F,HQF0`
+ H`@
+msg#
+clk0-
+8"9FhF0
+8"9FhF0
+KF2FAF
+F&F%F
+08	(
+0F)F
+ ! F0
+(i%I
+(%u)secboot_get_fuse_info_from_image falied %u
+(%u)secboot_init_fuses falied %u
+(%u)secboot_authenticate falied %u
+k!`Aka`
+`BkJ`
+IJhBc	h
+`pGpGo
+(Dp`
+tzbsp_vtop(): [%08x]
+hpGo
+CAa1
+`pG"
+ jFR
+`&hF
+&`&h
+&`$hm
+#jF	h
+YI 1
+F$1hF/
+RHAh
+#jF F$1
+ F(1
+.H+J
+Qi*H
+CQa F
+#jF F01
+D1hF/
+ jF81
+#jF F<1
+ F<1
+dBF1F F
+FSHo
+AF F
+d2FAF F
+d:F1F F
+d:F1F F
+%!F`
+"FAF
+IF0F
+@FYF/
+YF@F
+! LE
+IF(F
+"0cE
+# V	
+C7`[
+# V	
+C7`[
+*F1F
+EBI_CH_NONE: [%08x, %08x)
+ pGLHAh
+ pG"H
+pGpGpG
+(%u)
+Venus:%s:
+  p0F
+I	ho
+cHiPc
+Hlp,p
+!l`.
+H@xh
+ (` Fp
+IHhH
+jIH`
+ pG-
+^HAx
+h!`@h``
+'` h
+Venus:%s
+(%u)
+Venus:%s:state %d
+FAE>
+ RF8
+B`Ch
+9F(F
+(%u)
+/dev/icbcfg/tz
+ICB_Get_Memmap failed: %u
+FiF	 
+`BhJ`
+&` j
+f``j
+&a k
+fa`k
+hpG|H
+ pGyH
+hpGwH@hpG-
+F0F9F/
+"F+F.
+ F)F.
+'F;F
+q jF
+q jF
+q jF
+q jF
+0:SYSTEM
+@D,D
+pPp F
+ F9F.
+\u@,C[
+ "1F
+IJhQl
+BF9F
+H!F-
+H!F-
+H!F-
+!]F[
+$P !
+H(`(
+")F@F-
+NULL CipherInfo ptr
+NULL FlowInfo ptr
+Cipher Init failed
+SetParam Mode failed
+SetParam Key failed
+SetParam IV failed
+Cipher decrypt failed
+Cipher encrypt failed
+tzbsp_hmac failed
+unkown destination %d
+validate headers:NULL ptr
+client miss match %d
+version %d not supported by peer
+cipher algo %d not supported by peer
+cipher mode %d not supported by peer
+cipher padding %d not supported by peer
+input msg len %d not correct: expecting %d by peer
+input msg len %d overflow
+HMAC computation failed
+HMAC comparison failed
+NULL ptr
+No valid blacklist ID for SSID %d
+memory not secure
+SC keys genetated previously
+nhcsRNG failed for cipher key
+RNG failed for hmac key
+1zh$2
+ VF@F
+tzbsp_secure_channel_key_gen status %d
+SSID %d, not supported
+input msg buff overflow
+Invalid Params: NULL Pointers
+Output buffer length is not big enough
+nhcsKey material corrupted
+Key Exchange not initialized
+Key handle is NULL
+Setup flow info failed
+Setup cipher info failed
+Encryption failed
+HMAC creation failed
+IV lenght overflow %d
+tz_secure_message status %d
+Header validation failed
+HMAC validation failed
+Message being replayed
+Decryption failed
+tz_authenticate_decrypt_message status %d
+ pGp
+A`Ah
+F0FAF
+F0FAF
+F* {
+pGaH
+`Ah`J
+@A`1
+`pG 
+F Fp
+SPI WDOG NS Bite
+SPI WDog Bark
+QTIMER APCS SEC
+QTIMER CPU SEC
+6 `X
+ !hH`
+@h	!3F
+<F F
+!kF*F
+4F(x
+<F F
+#`hjF
+@h0`(F
+Ah1` z
+F	hO
+9F(F,
+"F(F
+(%u)
+@hiF
+h0F,
+6 `P
+ !hH`%h
+:F1F
+BF)F
+HAh	
+F$h z
+TE`h
+#S`*h
+gHP8
+]H(8
+JO8h
+P,F>H
+6WF.
+#OP?
+"O(?8z
+!@F9b
+xr8F
+!@F9b
+H@hpG
+IJh"
+H`pG
+`pGp
+H2FG
+F9F(F
+F1F8F
+`(F.
+tHP8
+gH(8
+ P9HrpG_I
+ (9HrpG\I
+ P9HrpGZI
+ (9HrpG
+F0F)F
+ F)Fp
+1F(F
+3F*FIF@F
+ CF:F1Fhp
+)F@F
+CF:F1FHF
+EXEC
+pG<H
+GpG9H
+GpG7HpG6H@0pG4H
+0pG3H
+0pG1H
+0pGo
+F2F)F F
+L$hdk
+F`H,
+ ]L_N(`
+	j)`
+	j1`@
+ *hS
+ pGJH
+F xh
+hyp_entry= %u , appsbl_endtry=%u
+rollback ver update failed (%u) %u, %u
+ pGI
+@"CC
+FBF4
+  :F
+#FBF
+#FBF
+^HYF
+`0F+
+TL !hHO
+ !cJ
+h f,H
+ #:J
+_MhU`
+{%x %x}
+{%x}
+{%x %s %x}
+{%x %x %x}
+{%x %x %s}
+)F2F
+VJF F
+)F F
+DI$1
+Jh!F+
+:Nuh
+3F"F
+{%x Fault reg}
+ %x %x %x %x
+%x Fault End
+{%x:%x}
+{%x:%x %x}
+)F0F
+)F0F
+ :F1F
+ :F1F
+ :F1F
+`0F|
+xhBF)F+
+xhAF
+RI$9H`pGPH$8@hpG-
+Fd5+hC
+CF"F
+#F:F
+.Ld4 h
+%`e`
+{%x %x %x %x}
+*'$!
+-----	
+0,`p
+jHcKcL
+h]HAbhI	h
+`MhU`
+TL h
+ "FN
+F"F)F
+{%x %x}
+{%x services_image}
+{%x}
++F:F
+khUFt
+(h1F
+F"F)F
+;F*F
+ `8F
+ *F-
+(F%`
++F"F9F
+:FHF*
+_Fah
+CF0F
+{%x %x %x}
+{%x :: %x}
+QSEE Error code %x addr=%x size=%x
+[app region is already defined]
+apps region not in DDR %x %x
+{%x, %x}
+CF0F
+`cIdH
+`IF(F
+9F F
+ "FI
+#FJF)FPF
+)FJF
+!F:F
+6	h)
+Eh !(F
+ !(F
+  `N
+! F%`
+{%x}
+{$x}
+{%x %x %x}
+`pG-
+CF1F(F
+JCF1F(F
+h h0
+#ah:h
+!B\z
+hDo(F
+:h F
+UK;1
+KK'1
+{%x}
+{SWI:%x,%x,%x}
+L$hdk
+D 9F
+L09F
+UF h
+(hAj
+i h.
+UF h
+(hAk
+]l[F
+# i:h
+# i:h
+#`i !:h
+{SWI strnlen:%x,%x,%x,%x}
+#`i:h
+$hdh'
+#`i:h
+#`h !:h
+app err fatal
+ h:h
+ h:h
+ !EF
+#GF !
+ !EF
+ !EF
+app invalid syscall
+F H-
+app abort
+@pGp
+QF0F
+bI`K
+oI	h
+^K	h
+!F0F
+!F0F
+"#F^
+;L9K%h:L
+:L9K%h
+")F F
+{(%d), %x, %x, %x}
+{(%d), %x, %x}
+{%d}
+{(%d), %x}
+{(%d) %x}
+P"F8F(
+XF!h
+h8h3
+F(!%F
+Jh[F
+ CF~
+ +Fp
+ +Fh
+ +FW
+'=F8
+ +F@
+F+h,H
+hh*J
+FP:Info(0x%8X),(0x%8X),(0x%8X)
+FP:(0x%8X),(0x%8X),(0x%8X),(0x%8X),(0x%8X)
+FP:Info(0x%8X),(0x%8X)
+FP:(0x%8X),(0x%8X),(0x%8X)
+Qr;)o
+A*N@
+ ` H``H
+9F@F
+FP:(0x%8X),(0x%8X)
+FP:(0x%8X),(0x%8X),(0x%8X),(0x%8X)
+`p`xp
+L yh
+`q`yp
+!"3F
+*FiF@
+s`{p
+H 0(
+F  N1
+ !hF
+'^JAF
+"AF/p
+ BFe
+NJAF
+F.p F
+)I>H
+1h9bqh
+xh((
+RB {%x %x}
+fuse_value {%x %x}
+    
+(%d)
+PTBL&
+bqhAb
+!xh@
+!0F(
+rh(*
+FpG-
+|GHN
+BFiF8CBO
+BFiF(C
+&HAk
+(0x%08x)
+read_sectors 0 {%d}
+PTBL
+0@pG
+0@ `h
+0@``
+I:F@
+ !(F
+sJO#
+ e2r
+0@(bhF
+hJL#
+ e2g
+]J, 
+#0`e2
+AJN#
+<J* 
+sI"FT12
+mI"F
+0@(b
+VJD#
+%s- (%d)
+tz_get_secure_state failed. ret = %d
+APPS_MSA Secure status is not set!
+tz_get_secure_state : retVal = %d
+tz_get_secure_state returned %d
+tz_get_secure_state : security_status.value[0] = %d
+APPS_MSA Secure status is not set. 
+msg id error: unexpected msg id is header %d
+Macchiato Fuse is not set
+got unsuccessful error code %d in Macchiato message
+Error: qsee_get_app_img_hash failed
+Error: qsee_get_app_cert_id failed
+tzbsp_read_hw_version() returns %x
+macchiato_read_oem_pk_hash() failed {0x%x}
++$#F
+9F(F'
+"/FCF
+`&h(F
+*FP9
+EJA#:2
+1JF#:2
+'JG#:2
+J;F:2
+IP1U
+macchiato_get_msg_signed_header_length() returned error %d
+macchiato_authenticate_device got message header length =%d 
+'header_len + opaqueData.u32Len' resulting in integer overflow
+macchiato_authenticate_device msg total len = %d
+write_macchiato_msg_hdr_common_fields returned %d
+write_macchiato_msg_device_identifier_fields returned %d
+write_macchiato_msg_opaque_data_fields returned %d
+macchiato_provision_service_key failed: protocol mismatch
+macchiato_provision_service_key failed: unexpected message id
+macchiato_provision_service_key failed: certificate process %d
+58Fr
+yJD#
+UJC#
+FJ#F
+ "9F
+FI "
+macchiato_provision_service_key failed: device nonce mismatch
+macchiato_provision_service_key failed: signature mismatch
+macchiato_provision_service_key failed: generate privkey %d
+macchiato_is_enabled() tzbsp_fuse_read returned error: %d
+macchiato_is_enabled() tzbsp_fuse_read value: %x
+%,Fph8
+1h\H
+@0H`[H
+!$0'
+8!(h
+h F&
+1F F
+adzt
+ xAF
+(x#(
+1h"F
+8x (#
+8x (
+8x (
+Fatal Error: %s
+Fatal Error: %d
+ (`0F
+0F%`
+(%u)
+ pGp
+*F!F0F
+#FJF
+ hXE
+ #F``BF
+!hIE
+0` i
+A F&
+#`e`@
+EF F
+!`e`
+out of RPMB clients
+counter: gen pkt status %x
+counter: list buf NULL
+counter: invalid param
+counter: status %x
+dev info: nonsec status %x
+dev info: list buf NULL
+dev info: invalid param
+read: list buf NULL
+read: gen pkt status %x
+read: invalid param
+read: status %x
+write: list buf NULL
+zPF&
+SF!D
+*jIk
+I	x)
+ hPE
+dH#F
+write: gen write pkts status %x
+write: invalid param
+write: status %x
+add: invalid param
+add: insufficient
+add: bad index param
+add: parti found
+add: status %x
+config: list buf NULL
+config: invalid param
+PTBLinit: blow fuse status %x
+init: read PT status %x
+pjPE
+BF!F(F
+h`aHF
+#FBF
+ "HF
+!hYE
+init: autoprov status %x
+init: status %x
+open: parti not found
+prov: get prov pkt status %x
+prov: done
+prov: list buf NULL
+prov: invalid param
+prov: status %x
+M(h(
+erase: secure state
+erase: dev init status %x
+aI`H
+`RHAh
+LIJH
+`@!HHA`@
+`4HAh
+,I%H
+`@!(HA`
+HAxY
+ChCE>
+RF Fd
+ChCE?
+RF Fd
+iOAh
+SYDBU
+SYSDBG
+\OKh
+!pG-
+F ?W
+BhBEh
+SYDBU
+dpGp
+M,hD
+ pG 8
+`BhJ`
+`CbHh
+pG{K 
+`pGtJ@
+pGlK 
+pGfK 
+`pG^J0
+@3I	h
+pG1H@h
+`pG,H@h
+`pG)H@h
+`pG$H@h
+`pG!IH
+`pGHh
+IIhJh
+H`pG
+`pGHh
+%JRh
+IIhIi
+B`Jh
+uIh@
+iF F
+1F(F
+h:`Ihy`T
+kF `
+kF d
+ `t`|
+kF`b
+kF b
+kF`a
+%(FJ
+H%lO
+`d`|x
+"iFP
+H%lO
+`d`|
+aj@F
+3M	5
+`d8F&
+FH!hF
+ pG|
+CHIP_BUS_INDEX
+CHIP_IRQ_NUM
+CHIP_QUP_BASE_ADDR
+CHIP_BLSP_NUM
+CHIP_QUP_RG_NUM
+GPIO_NUM_ARR
+CHIP_APPS_CLK_FREQ_KHZ
+SW_ENABLE_INTERRUPTS
+GPIO_MPU_PROTECTED
+GPIO_IN_SEQUENCE
+I2C_TZ_GPIO_MPU_INDEX_1
+I2C_TZ_GPIO_MPU_INDEX_2
+I2C_GPIO_SDA_START_ADDR
+I2C_GPIO_SDA_END_ADDR
+I2C_GPIO_SCL_START_ADDR
+I2C_GPIO_SCL_END_ADDR
+`d0F&
+I2C Device
++L(F
+F Fp
+p(` F8
+kF `
+kF``
+kF a
+kF`a
+FhF$
+2F@iP
+5X@i@
+5X@i@
+"0F#
+num_channels
+num_segments
+map_ddr_region_count
+map_ddr_regions
+bimc_hal_info
+channel_map
+safe_reset_seg
+AhAE?
+!*FhF
+!*FhF
+ "h!
+ "h$
+#HpG
+ABT init error !
+ABT %s ID: 0x%08x
+ABT %s ADDR0: 0x%08x
+ABT %s ADDR1: 0x%08x
+ABT %s HREADY: 0x%08x
+ABT %s Slaves: %d
+ pGp
+ h)F#
+0!8F
+Hd9h
+$ Fp
+ pGP
+ pG40pG
+QUP_CORE_NUM
+QUP_BASE_ADDR
+SW_ENABLE_BAM
+BAM_BLSP_ID
+BAM_BASE_ADDR
+BAM_INTERRUPT_ID
+BAM_TX_PIPE_NUM
+BAM_RX_PIPE_NUM
+"Cis
+`AiI
+FpGp
+  `jl!Fd
+FpGp
+l!Fd
+FpG@j
+ pG@i
+ pGp
+`pG	
+`pG@h
+pG@h
+P`Ph
+`pGHAL_QUPE_V_2.0
+2a<a
+F'FhF
+  `O
+hi)D
+rh0D
+'1jD
+"F1FPF
+5M(`0
+!hF#
+,H=!
+&H=!
+ H=!
+"iF00
+$ Fp
+F(h@
+  ```
+F0h@
+g`0h@
+F0h@
+")Fg`
+F(h@
+ ``(h@
+mec ``m
+,=,!(F#
+XpG@j
+<pGp
+1`X0`
+ ePp
+ pG@
+ pG@
+ pGb
+ pG@h
+ pGA`
+ pG@l
+ pGAd
+ pG@m
+ pGAe
+ pGJ	
+p$Af
+ pGp
+@n0`
+10Fp"
+18Fp"
+@m0`
+0 DGb
+0 D@j
+@h0`
+ pGA
+ pGA
+ pGP
+ pG@
+ pG@
+ pGp
+F4H$
+`Ch[
+`Hh@
+bIh!
+	I	h
+/dev/xpu2
+F F@
+L i@
+M!F(`
+`,ah`
+ h=@(C `$
+&  @
+L h@
+"TKO
+2hQh
+XYhF
+ +Fa
+Invalid memory type %d
+smem_version_set: Unable to allocate version array: type %d
+Can't initialize heap info
+smem_init: major version (%d) does not match all procs!
+Invalid SMEM memory type, %d, requested.
+Invalid SMEM buffer size requested for memory %d.
+Out of shared memory have %d requested %d for %d
+F0` F
+0`xhAX
+-IIh
+1h)D
+pG H
+`8hAh
++IIh
+QF F
+@(Ft`
+0rh1h
+	hH`
+` pfp(
+ `p0
+` qfq
+` rfrLF
+ '@h
+#1F@F
+#"F1F@F
+!i`)hO`
+8h@x
+RFYF
+FAFC0
+)D!`
+ F@"
+@&@?2F
+1F F
+*F1F F
+@ &F
+@h (
+&@//
+(`)F
+/`)F
+)Fn`#
+`(x(
+$ Fp
+/h@h
+jh F)h
+7D/`
+RMSH)h
+JH@k
+ZFAFhF
+IFhF
+ pG-
+KFBF!F
+KFBF
+KFBF
+Y KFBF!F
+O KFBF)F
+KFBF
+!hF!
+ QF3F"F
+x3*FPF
+KF*F
+LI "
+#F)FHF
+0;F"F)F
+	0!0
+h@F"h
+*b1F
+ " F
+!F8F
+{P:F
+!F8F
+& F1F 
+")F 
+1F F 
+qH(`
+9F0F
+2X@Q@
+BSBP
+"iF0F
+iF@F
+"0F71
+"0FJ9
+"0FD9
+"0F>9
+"0FO9
+"0F89
+"iF F
+"1FhF
+ `(F
+"(p0F
+"hF)
+iF0F
+)FhF
+$ F>
+$ Fl
+"AFhF
+"1F@F
+"1FhF
+")F0F
+iF8F
+%(F>
+"hF!
+)FhF
+)FhF
+BFhF
+")FhF
+$ Fk
+ pGChHh
+(hjF9F
+"1FhF
+)n(k
+)F F
+)`)h
+ (`0Fp
+`I "
+@I	k
+!1`!h
+7`'`/`
+!`*h
+iF0F
+ `(F
+h)FP
+`(Fp
+jF0F
+@x:(
+cK@3
+xAxCh
+VMIDMT ERROR: VMIDMT %d reported no error!!
+Error Flags: 0x%X
+Bus Flags: 0x%X
+Phys Addr: 0x%X 0x%X
+SSD Idx: 0x%X SID: 0x%X
+MID: 0x%X AVMID: 0x%X
+ATID: 0x%X ABID: 0x%X APID: 0x%X
+VMIDMT ERROR: Invalid!!
+VMIDMT ERROR: Client Sec!!
+VMIDMT ERROR: Client Non Sec!!
+VMIDMT ERROR: CFG Sec!!
+VMIDMT ERROR: CFG Non Sec!!
+SPI VMIDMT ERR Client Sec
+SPI VMIDMT ERR CFG Sec
+ H``h
+ H``h
+``h@
+ H``h
+ H``h
+ H``h
+F`hA
+pLahJ
+  pah
+ (`p
+1F(F
+1F(F
+AF F
+9F0F
+9F0F
+;F2FAF F
+F9F0F
+9 p$
+9F F
+ pG-
+)F0F
+)F0F
+*F1F8F
+AhqCA`O
+ 0Z	
+"@jh
+$ Q	
+ah h
+(F%`
+oF8F
+"1F8F
+oF8F
+"1F8F
+"1F8F
+9F0F%`
+9F0F
+HpG0
+)\*T)U
+!:F(F
+(FiF
+|H !
+@"AF F
+gIZF F
+FJF9F(F
+pG  
+ pG0
+	H,0
+ Xp0
+TZ CE Pipe:User hash derivation
+:F)F0F
+QSEE Map Region Failed
+*F8F
+ "0F
+!BF0F
+AF0F
+!BF0F
+F"F&
+ !KF
+T0T2
+	4"F
+AF0F
+BF1F
+AF0F
+ >Ft*
+ ! F
+<H "YF
+ "F2
+UFRF
+ ![F
+@FT1 "
+{%x}
+{%x key %d}
+{%x mode %d}
+{%x IV %d}
+{%x - %d}
+EM*F{
+F	5*F
+`!F	
+\L``
+`h)F
+'uh4h
+0`4h
+`1ho
+qYh@
+ #Fo
+ #Fo
+{%x}
+{%x, %x}
+{%x %x}
+h4h)F F
+AF2h8F
+)F8F
+4"9F*
+4 QF
+40"F
+QF8F
+4:RE
+@D	i
+!8D9
+ "F_
+hKFHE
+p`0`
+{%x %x}
+{%x %x %x}
+{%x}
+`%p5`|
+ N0x
+!h;F
+hp`	h
+ (`7p
+!F0F
+)h0F
+ #h@
+ #h@
+  ```
+#x0	
+SEC read err (%u):(0x%X),(0x%X),(0x%X) - (0x%X)
+SEC (%u): null pointer
+SEC write err (%u):(0x%X),(0x%X),(0x%X) - (0x%X)
+SEC (%u): invalid address
+%(F8
+	9FHF
+ pGp
+(%u)RVB fuse region err(%u)
+(%u)RBV read row err (%u) %u
+(%u)RBV write row err (%u) %u
+(%u)RBV read lsb ver fail (%u)
+(%u)RBV read inter ver fail (%u)
+(%u)RBV read msb ver fail (%u)
+(%u)RBV no ver bits for rollback protection (%u)
+(%u)RBV fuse blow failed (%u)
+(%u)RBV fuse read failed (%u)
+(%u)RBV update ver check failed (%u) %u,%u
+(%u)RBV init ver failed(%)
+(%u)RBV img ver(%)
+FpG(JB
+ pG8
+iF(F
+$ F8
+(%u)RBV fuse ver(%)
+(%u)RBV NULL sw table (%u)
+(%u)RBV cal ver failed (%u)
+(%u)RBV update ver failed (%u)
+pGpG
+(h;FDI2F
+Fh1>
+@ 9F
+CF:F1F
+FiF$"
+;F2F)FhF
+signed_data_len == NULL or signature_len == NULL
+macchiato_service_ecc_sign() signing data
+macchiato_service_ecc_sign() signature
+macchiato_service_ecc_sign() ecc_sign fail and returns %d
+FG	]F
+3FAF
+0STI
+SF*FAF
+Error: tzbsp_hash_init failed
+Error: tzbsp_hash_update failed
+Error: tzbsp_hash_update 2 failed
+Error: tzbsp_hash_final failed
+Error: hash free failed
+macchiato_ECIES_KDF2 failed {%d}
+macchiato_ECIES_KDF2 succeeded.
+ invalid input = NULL
+Error: init failed {%d}
+Error: set key failed {%d}
+Error: set mode failed {%d}
+Error: set iv failed {%d}
+Error: tzbsp_cipher_encrypt failed {%d}
+Error: tzbsp_cipher_encrypt 2 failed {%d}
+Error: Cipher DeInit failed!
+macchiato_SC1_encrypt returns {%d}
+msg_len % AES_BLOCKSIZE = 0
+invalid input = NULL
+Error: set algo failed  {%d}
+Error: set key failed  {%d}
+Error: set mode failed  {%d}
+Error: set iv failed  {%d}
+Error: cipher decryption failed  {%d}
+Error: bad data  {%d}
+Error: bad data 2 {%d}
+macchiato_SC1_decrypt succeeded.
+Error: Cipher DeInit failed.
+ "9F
+@# !?
+!F8F
+($=`
+ " F
+@# !)
+Error: macchiato_SC1_decrypt failed {%d}
+macchiato_SC1_decrypt succeeded
+Error: invalid arguments
+recipient_public_key = 0x%x
+msg = 0x%x, out = 0x%x
+msg_len = %d, AD_len = %d
+Error: invalid argument
+Error: output buffer size too small {%d}<{%d}
+Error: Point not in curve
+ECDH generate failed {%d}
+Error: macchiato_ECIES_KDF2 failed {%d}
+ECDH derive failed
+Error: macchiato_SC1_encrypt failed {%d}
+Error: ciphertext len incorrect {%d}
+Error: qsee hmac failed {%d}
+Error: macchiato_ECIESAD_encrypt returns {%d}
+macchiato_ECIESAD_encrypt succeeded
+succeed!
+failed!
+Error: invalid arguments!
+Error: bad AD data len
+Error: bad AD data %d
+Error: point is not in curve
+tzbsp_hmac256 failed!
+memcmp failed: hmac digest incorrect
+!+FJF
+macchiato_SC1_decrypt failed
+macchiato_ECIESAD_decrypt failed {%d}
+macchiato_ECIESAD_decrypt succeeded.
+kF2FAF
+FQUm
+L	RF
+IPF$1
+P@\@ C
+ pG0
+ pG0
+ pG-
+CKy6
+G=CF
+g=CF
+$%CL
+]-h-
+	NFE
+H1F:F
+H1F:F
+IF@F
+IF@F
+IF@F
+%(F'
+}$ F>
+#FjFHF
+ ]KIB
+GI(9
+/Ah0i
+X509: Macchiato OEMId Extension
+X509: Macchiato HWVersion Extension
+X509: Macchiato ServiceId Extension
+macchiato_verify_private_extensions failed: invalid HWVersion
+process_kpsk_cert failed: secx509_init error %d
+calling secx509_parse_certificate(0x%08x, %x)
+process_kpsk_cert failed: parse certificate %d
+process_kpsk_cert failed: private extensions parser allocation
+error[%d] macchiato not secure state
+error[%d] macchiato utcSeconds
+calling secx509_check_cert_validity(%x, %x)
+X509: Certificate check validity (time) failed[%d]
+calling secx509_verify_certificate(%x, %x)
+process_kpsk_cert failed: verify certificate %d
+calling macchiato_verify_private_extensions
+process_kpsk_cert failed: verifying private extension %d
+process_kpsk_cert failed: Out of Memory when initialize rsaKey
+process_kpsk_cert failed: secx509_deinit error %d
+verify_message_signature: ce_rsa_verify_signature failed %d
+)F F
+*F!F
+")F8F
+*F9F F
+(%u)
+ #BF
+ #JF
+ "(F
+ !0F
+ "0F
+ "(F
++F !"F
+ "0F
+ "(F
+ "0F
+ "(F
+ "0F
+ "(F
+ "0F
+ "(F
+ "(F
+ "(F
+ "AF F
+ "9F(F
+ "(F
+iF F
+ "(F
+ "(F
+ pG-
+ "QF8F
+ "AF(F
+ "IF0F
+ "(F
+ "0F
+kF2F)F8F
+ "(F
+ "0F
+ "0F
+(%u)
+ "0F
+ ``M
+1F(F
+K"F)F0F
+1F(F
+e|HSF
+IF F
+1F(F
+  `6
+(%u)
+DhF%1
+BF9F
+`RFIF
+!;F2F
+[FRFAF
+ " D
+RF9FhF
+ZFAF
+(%u)
+ #9F
+jFAF8F
+ (` h
+ (` h
+/` h
+hro`.` h
+q;FRF
+;F2F)F
+IF F
+)F F
+kF@F
+ ')F
+@"hF
+ p`0hG`(F
+"YF F
+@"PF
+@"HF.
+ @" 
+@h (
+(`@ h`!
+lFZF)F
+ZF(`)F
+/`@ h`ZF 
+,`ZFn`)F 
+4! F
+`h)F
+Z@Q@
+{@Z@
+`A` F
+9F F
+Q@H@
+x)F 
+``i0D`a!i
+Q@H@%
+Faj	
+~@s@
+Q@H@(
+`h"F
+Z@Q@
+ #*F
+hIIh
+ !"F
+gen counter pkt: rng gen error
+gen read: rng gen error
+gen write: get key failed
+gen write: mac gen failed
+[O8x
+process read: inval param
+process read: result %d
+process read: nonce comp fail
+process read: get key failed
+process read: mac gen failed
+process read: mac mismatch
+process write: inval param
+process write: result %d
+process write: get key failed
+process write: mac gen failed
+process write: mac mismatch
+process write: count mismatch
+IH`pG
+H@hpG-
+`) H`O
+CdCh
+N3@C
+`>@v
+Z!~ 
+[!~ 
+lphx
+ F,p
+`) H`O
+`@I+H
+a9IHj
+f3JPj
+KdKh
+N3@C
+`>@v
+Z!~ 
+[!~ 
+,p(x^
+@ pG~KB
+pHoIA`
+ (`_HeI
+bH(`
+8(`^Hp0(`t`
+OHMIA`
+ (`>HCI
+@H(`
+8(`<Hp0(`t`
+`3I1H
+`%I#H
+pGqHAh
+A`oH
+`nHAh
+dpGp
+0HBk3I
+dAj,K
+@AbAj
+ pG-
+&.`< 
+L&`@
+)))))
+	$ F8
+)h0F
+xpG0
+cpGDIHdpG)
+AcAk
+	HQh
+cAk	K
+AcAk
+BhSX
+rhAh
+rhAhRy
+rhAh
+rhAh
+rhAh
+rhAhRz
+phA{
+BhSX
+BhTXD
+@hBXB
+A.N1Mph(`
+(hih@hIx@XpI 
+BhWXG
+@hBXB
+%s = 0x%08x
+%s ERROR: ERRSTATUS = 0x%08x
+NoC Error is not valid!
+%s ERROR: ERRLOG0 = 0x%08x
+%s ERROR: ERRLOG1 = 0x%08x
+%s ERROR: ERRLOG2 = 0x%08x
+%s ERROR: ERRLOG3 = 0x%08x
+%s ERROR: ERRLOG4 = 0x%08x
+%s ERROR: ERRLOG5 = 0x%08x
+%s ERROR: ERRLOG6 = 0x%08x
+Invalid Interrupt Vector!
+NOCERR
+NOC init error !
+4k@t@#C
+D@M@,C
+%bF,F
+rFKF
+x FYF
+F FYF
+(F1F
+BX#h
+JFCF(F1F
+INiwh"F
+h#C3f
+sA&F
+E8h@
+iS`3j
+$8i0(	
+1FH"
+8a F
+0F9F
+# F0
+@1 F
+#(F1F
+#(F1F
+(F1F
+ " F
+!F0F
+%(Fp
+'c F&`
+c`l 
+!i@h
+~RE&
+, 8|
+SF*F
+3FBF9FPF
+CF:F!FPF
+F3FBF9FPF
+!x|@
+	Qx|
+Dbx|
+ z(B
+ (p Fp
+OISFJF
+Timeout while executing SPMI transaction
+ISR - Invalid channel: %d
+Invalid channel: %d
+&%|m
+,`%|
+#qhR
+fChO
+(` n
+!o)a g
+Pipe Memory clk enable failed 
+read_pipe_mem_pt:BAM pipe memory mapping failed
+pipe mem pt magic not found 0x%X
+pipe mem pt version not supported 0x%X
+could not allocate memory for pipe mem pt 0x%X
+Client overrode descriptor FIFO address = 0x%016llX
+Client overrode data FIFO address = 0x%016llX
+)F F
+ pG8
+ "FD1
+bam_pipe_isr:BAM pipe not intialized, bam_pa:0x%X, pipe:%d
+[ISR - BAM Top IRQ] mask = 0x%X
+bam_init:bam_drv_init is not called, bam_drv_init:0X%x
+#P@Y@
+` ")F F
+'bxh
+xh@(	
+ fIF0F
+~IX9
+`jxI
+C#a n
+@ f j
+A`(F
+bam_init:BAM PA to VA mapping failed in bam init, bam_pa:0x%X
+bam_init:Unable to allocate client context,  bam_pa:0x%X
+bam_init:BAM Core Check Failed in bam init, bam_pa:0x%X
+bam_deinit:Bad handle,  handle:0x%X
+bam_deinit:Client context is corrupted handle:0x%X
+%abf!n
+!f j
+gt@}@,C
+#P@Y@
+Wj@{@
+h2F9F
+H"1F
+(fpy
+'@ i@
+bam_reset:BAM Core check failed bam_pa:0x%X
+bam_reset:Invalid BAM handle, handle:0X%x
+bam_setirqmode:Invalid BAM handle, handle:0X%Xs
+dpyP
+ bhA
+)n F
+ bhP1
+bh(n
+C(f8F
+C(f0F
+3F(jah
+IBF5
+I:F`h3F
+IT1 
+`h:F
+~I:F`h3F\9
+n`f!nO
+bam_pipe_init:Desc FIFO allocation failed size:%d bytes
+bam_pipe_init:Descriptor fifo PA to VA mapping failed PA:0x%x
+bam_pipe_init:Data fifo PA to VA mapping failed PA:0x%xl
+bam_pipe_enable:Invalid BAM pipe handle, handle:0X%x
+bam_pipe_disable:Invalid BAM pipe handle  handle:0X%x
+bam_pipe_setirqmode:Invalid BAM pipe handle  handle:0X%x
+bam_pipe_transfer:buffer address > 32bits in a non-LPAE BAM
+F`}H
+I"F }
+#m*F
+I h2
+!h	j	{
+ hd1
+DChO
+ i%h@
+bam_pipe_getfreecount:Invalid BAM pipe handle  handle:0X%x
+bam_pipe_bulktransfer:Invalid BAM pipe handle  handle:0X%x
+bam_pipe_isempty:Invalid BAM pipe handle  handle:0X%x
+bam_pipe_trigger_event:Invalid BAM pipe params, pipe:0X%x
+bam_pipe_trigger_zlt_event:Null pipe handle , handle:0x%X
+Trigger ZLT : bam 0x%x pipe %d
+Error calling ZLT trigger pipe event. Peer bam 0x%x not enabled
+bami_pipe_load_configs: mallocmemregion failed.
+bam_pipe_trigger_event_sys: Pipe initialized by this EE.
+bam_pipe_trigger_event_sys: Error loading pipe configurations.
+bam_pipe_trigger_event_sys: Pipe not enabled
+bam_pipe_trigger_event_sys: non-empty pipe.
+!!na
+ ha F
+ h`0F
+#`h*n
+pD`+
+ pGO
+ pGbam_pipe_poll:Invalid BAM pipe handle, pipe:0X%x
+bam_pipe_timerctrl:Invalid timer op requested, timer_op:0x%x
+!"F(F
+!"F(F
+!*FHF
+h|!HF
+#9Fb`
+9F `(F
+#1FO
+#1FO
+" a(F
+#1FO
+"`a(F
+#1FO
+#1F:
+#1FO
+ b(F
+#1FO
+`b(F
+#1F c(F
+AF`c(F
+PFRX)F
+ppGp
+C F)Fp
+@XpGA
+@XpGC
+@pGp
+bamcore_secure_init:Crtl group vmid cong failed vmid:0x%X
+bamcore_check:Invalid BAM Version version:0X%x, bam_base:0X%x
+bamcore_check:BAM not enable bam_base:0X%x
+bamcore_pipe_secure_init:BAM core check failed 
+"1FXF
+"1FXF
+ h;FBF)F
+# "QF
+9XFIF
+"j)FXF
+1@XpG~J
+r!F0F
+!F2F(F
+1@XpG
+ pG@
+!AapG-
+)t h
+h ahi`a
+(X bA
+(X`bA
+b(l chl`c
+1AXQa
+1AXQb~I 1
+b{I$1
+1AXQcO
+djI	
+1AXQdgI
+e]I	
+1AXQeZI(9
+eWI$9
+eTI 9
+1AXQfNI
+"F+h
+i!g)jagij
+g(j 
+i8g(jxghj
+f g`g
+1@XpG
+data.set 0x%x %%LONG 0x%x
+hFd!
+HAh@
+q `CQ
+H10F
+)F0F
+)F0F
+HP@F
+9F@F
+9F@F
+9F@F
+9F@F
+9F@F
+9F@F
+,:FM
+"9F@F
+"9F@F
+"9F@F
+"9F@F
+"9F@F
+"9F@F
+)F F
+o2J 
+F0h@
+F0h@
+(C1hI
+SMMU GLB ISR: Invalid devID
+SMMU GLB ISR: Invalid NS
+SMMU:>>> GPU NonSec Global Fault:
+ NSGFSR=0x%08x
+ NSGFAR0=0x%08x
+ NSGFAR1=0x%08x
+ NSGFSYNR0=0x%08x
+ NSGFSYNR1=0x%08x
+ NSGFSYNR2=0x%08x
+SMMU GLB ISR: Clk Enable error
+SMMU:>>> GPU Sec Global Fault:
+ sGFSR=0x%08x
+ sGFAR0=0x%08x
+ sGFAR1=0x%08x
+ sGFSYNR0=0x%08x
+ sGFSYNR1=0x%08x
+ sGFSYNR2=0x%08x
+SMMU:>>> APP Sec Global Fault:
+SMMU:>>> APP NonSec Global Fault:
+SMMU:>>> GPU CB%d Fault:
+ FSR=0x%08x
+ FAR0=0x%08x
+ FAR1=0x%08x
+ IPAFAR=0x%08x%08x
+ FSYNR0=0x%08x
+ FSYNR1=0x%08x
+ CBFRSYNRA%d=0x%08x
+SMMU:>>> APP CB%d Fault:
+SMMU CB ISR: Clk Enable error
+SMMU CB ISR: Clk Disable error
+APPS
+APPS NS
+GPU NS
+ pG@
+ pG-
+F`h@
+ @[F!F@F
+Fxh@
+IhjFQ
+ `9F0F
+ pG-
+yHiF@B8D
+!F8F
+FeHiF@B0D
+@(C9F
+$XHO
+!"F#F
+AF(F
+3F"F)F8F
+2F!F(F
+GPU CB0
+APPS CB
+ICF:FQ
+IhIh
+`h@iX
+Ji1F
+$ Fm
+ahBFW
+$ FH
+ahBFW
+$ F#
+SFahJFW
+`h@j`
+ahBFW
+Kj1F
+$ Fp
+ahBFW
+2F)F
+IhJk"
+F(Fp
+2F)F
+ah2FW
+F.F,F
+%.Fd
+CPP0hAX
+h!@"@
+CBP0h@X
+h(@)@
+X8h"@ @
+Xyh(@)@
+F7F4FO
+:h!@"@
+i:h!@"@
+h @!@
+zh)@*@
+h(@)@
+0hAizh
+CAa0hAizh)@*@
+@#S`
+i+hO
+@!Q`
+)h`	
+"!F8F
+j4!0F
+ @0`8h@X @
+L"(@p`9h
+AF8F
+F4!O
+jF!FHF
+%F&F
+!F8F
+%F&F
+!F8F
+J`!hIh*z
+`	h	h
+pGpG-
+!F8F
+%(Fp
+%(Fp
+AF(F
+2FAF(F
+ZP+h\X
+ CXP+hYX
+AF(F
+(F1FS
+1F(F
+Q2FAF(F
+$%F#F
+$`FE$
+@3Cf
+FMF&F!
+$pWE/
+&MFd
+$ F0
+$ Fp
+h(@K
+"!F0F
+"!F@F
+"!F@F
+oGhO
+"!F@F
+"!F@F
+$#F%F
+PuE,
+s+Cm	
+C>CVP
+@X @
+h#Cd	
+&>CnP
+CT	C
+%5CUP
+!FXF
+F4FO
+!F@F
+!0B	
+"Ja@h
+ pGp
+(h@l
+ff`F
+Ff`F
+0``X
+$ Fp
+$!Fd
+h*DA
+%J`Bh
+pGpGpGpG
+ pGpG
+IJh	h
+hpG8
+D(`hh
+/IhT
+/core/mproc/smem
+smem_setup_toc: Cannot get DALProp handle.
+smem_toc_vers
+smem_setup_toc: Cannot get smem_toc_vers DAL prop.
+smem_partitions
+smem_setup_toc: Cannot get smem_partitions DAL prop.
+smem_setup_toc: Heap remaining (%d) < total partitions sz (%d)!
+$TOC$PRT
+smem_boot_init: major version (%d) does not match all procs!
+smem_boot_init: Could not allocate smsm_size_info
+smem_boot_init: Could not allocate smd_lb_nway_cmd_reg
+Can't initialize heap info
+"9FhF
+G/JhB`
+[]STI
+"!FhF
+	MFHF
+cx!x
+@ (C@
+I	h	
+i;,c
+Ei;-`
+`#`0
+`3h\
+jF)F
+ pG	h
+ pG-
+jF F
+!h)`"h
+(` F
+BF0F
+b.Dm
+@.C[
+ "!FhF
+  :F
+ "1F
+ 0b	
+ "@F
+jFAF
+8h@(
+ :F~
+ "1FhF
+ !0F
+ !0F
+ "8F.
+ "iF0F
+macchiato_ecc_sign() tzbsp_hash fail and returns %d
+macchiato_hash Digest:
+macchiato_ecc_sign() macchiato_hash_bigval fail and returns %d
+macchiato_ecc_sign DigestNum:
+ECDSA private key = 
+macchiato_ecc_sign() ECDSA_sign fail and returns %d
+macchiato_ecc_sign() signature len is too short %d
+macchiato_ecc_sign() signature - r
+macchiato_ecc_sign() signature - s
+macchiato_ecc_verify DigestNum:
+macchiato_ecc_verify ECDSA private key = 
+macchiato_ecc_verify ECDSA verify is sucessful
+macchiato_ecc_verify ECDSA signature doesn't match %d
+X60F
+$&FU
+%(Fp
+iFHF
+"4FiF
+ h`(
+iF8F
+"iF(F
+1FhF
+ "Fp
+SECX509: Could not allocate memory for certificate buffer
+X509: Cert Memory does not belong to secx509 cert memory
+X509: Unsupported Signature Algorithm
+X509: Outer sig algorithm does not match inner sig algorithm
+X509: Parsing Signature %d
+X509: Parsing Distinguished Name %d
+X509: Parsing General Names %d
+"(p0F
+"hF)
+iF0F
+FMFNF
+x509: auth key id not found!
+x509: iss tag not found!
+x509: error parsing gen_name_for_dir
+x509: ser tag not found!
+X509: Parsing Authority Key Identifier %d
+X509: Found Extensions ...
+X509: Unknown Extension Marked Critical
+X509: Authority Key Identifier Extension
+X509: Subject Key Identifier Extension
+X509: Key Usage Extension
+X509: Extended Key Usage Extension
+X509: Subject Alternate Name Extension
+X509: No Subject or Alternate Subject Name specified
+X509: Basic Constraint Extension
+X509: OCSP Nocheck Extension
+)FhF
+"AFhF
+"1F@F
+"1FhF
+iF8F
+"hF!
+x p x
+X509: OCSP Nocheck extension error
+X509: Name Constraint Extension
+X509: Policy Constraint Extension
+X509: Certificate Policies Extension
+X509: Unrecoginized Non-Critical Extension
+X509: Parsing Extensions %d
+X509: Parsing Unique Id %d
+X509: Parsing Public Key %d
+X509: Parsing Validity %d
+X509: Parsing Version %d
+X509: Cannot allocate memory for cert
+X509: cinfo = %x
+9F F
+ pG-
+,#"FAFXF
+X509: Certificate Length does not match cert_len
+X509: version = %x
+X509: serial_number = %x
+X509: secx509_parse_sig_algorithm
+X509: secx509_parse_dn for issuer
+X509: secx509_parse_validity
+X509: secx509_parse_dn for subject
+X509: secx509_parse_pub_key for pub_key
+X509:  parse the public key 
+X509:  parse the issuer_unique_id 
+X509:  parse the subject_unique_id 
+X509:  parse the extensions 
+X509:  done parsing the extensions 
+X509:  parsing the signature 
+X509:  done parsing the signature 
+X509:  calculating the signature 
+X509:  done calculating the signature 
+FEF@F
+/#BF1F F
+/#BF)F8F
+"F)F0F
+yh`h
+F 1D0
+#jF0F
+:FAF
+$pIF8F
+8F4`0
+JFiF
+IFXF
+tJ@&
+issuer DN is %s
+subject DN is %s
+X509: Certificate is not yet valid
+X509: Certificate is already expired
+X509: Certificate Contains Invalid Data
+X509: Certificate being parsed
+X509: Certificate check validity (time) OK
+X509: Self-signed certificate
+X509: Cannot find the CA issuer for this cert in CA List
+X509: Not Supported Purpose
+#HFQ
+$ F8
+#!F!"
+#!F@"
+*FPF
+jFQF
+` `D1
+QFxh
+yhPF
+X509: DRM subject more than required
+X509: DRM subject C,O,CN not all met
+X509: DRM issuer DN not met
+X509: Extended key usage error
+X509: CA cert key usage error
+X509: Basic constraint CA is missing
+X509: Leaf cert key usage error
+X509: PURPOSE_SSL_SERVER not met
+X509: PURPOSE_DRM_RI not met
+X509: PURPOSE_OCSP_RSP not met
+X509: PURPOSE_IKEV2 not met
+X509: Verify certificate list
+X509: Too many certs [%d] in a chain
+X509: Check cert path len failed %d
+X509: Check cert purpose failed %d
+X509: Check cert name failed %d
+X509: Cert serial number is too long %d
+X509: root verify server cert SECX509_ALERT_DECODE_ERROR
+X509: Found trusted issuing CA for %d
+X509: Cert path len failed %d < %d
+X509: Cannot find issuing CA %d
+X509: Next cert not the issuer %d
+#>)8.
+:#"F)F0F
+6mFP
+\<dP
+"p4]g@C
+"pO@
+2Kh{@K`
+]{@Ka
+@#*F
+!F(F
+!F(F
+)F0F
+#F*F
+2F)FhF
+iF F
+X509: Cert [%d] processed OK
+Get DN: Bad arugment
+Attribute type %d not supported
+Get DN: name text not fully supported
+Get DN: All attr not fully supported
+H@")F
+H@")F
+8 pGp
+@j@0
+(h `
+`` h
+jj<2[F !
+jj@2
+JFAF F
+!RF F
+hj87
+7Tt3QFpJX46qNUqzExqX
+:Keystore Entry Encryption Key
+(%u)
+tPMYHBWHwsgT4RjcqzWA
+:Key Entry Auth Key
+F hO
+!RF F
+1F F
+ "9F
+BF1FhF
+80 `
+@j(`
+k)F@
+ "IF
+`h8D``
+BF1F
+9FhF
+ "hF
+ "hF
+VKF"F
+1F F
+  `gb "
+ n`(t
+|pG@hpG@hpG
+tpGp
+kA`pG
+D81R
+(%u)
+!CFRF
+!KF:F
+kF*F1F
+(D2F!F
+H@hpGp
+ ``p
+L xax
+F`h@
+H@h@
+H ! 8
+  Q@G
+cH "
+XF`2
+QH "
+>I "
+)F7H
+;HAhI
+A`2H
+/H "
+!2F(F
+H ! 8
+(%u)
+QSEE_Dynamic
+!P8	
+IP;S
+ h (
+   `
+yH "
+wH "
+[H "
+XH "
+EH "
+BH "
+	7HO
+5@h@
+H !P8
+sH "
+pH "
+nK4;
+_H "
+\H "
+WJ  
+KH "
+HH "
+D9Il1
+D4IL1
+H "AhI
+FJF0F
+!*F F
+ *F#F
+HpG-
+*FJ`
+ D:F
+!*F F
+!*F F
+0D"F)F
+!*F F
+(%u)
+ x9x
+*F9F F
+pG+(
+ pG> pG? pG
+ pG-
+$&F%F
+'<F"
+ h)h
+ h0D
+PFIF
+5 [h
+ *Fw
+-<OY
+ #"F
+(%u)
+(:%d:)
+NULL
+AES-128-ENCRYPT
+NO_PAD
+CBC_MODE
+AES-128
+RSA-2048
+PKCS#1-V1.5
+F h	
+"h0F
+;F2F)F
+SHA-256
+I$"	
+"F1F(F
+J!F(F
+#"F9FhF
+iF2F
+iF(F
+0I F
+'I8F
+!I:F
+FhF	
+$")F
+$"!F	
+,I$"
+ (b !(F
+!(/6=
+#YFBBc
+1FhF
+jF!F(F
+#RBc
+,F"j
+2F!F(F
+,F1F F
+2F!F(F
+,F j
+!F(F$"
+#"F	
+1F F
+:FhF
+#:F	
+iF2F
+iF*F
+iF6J
+1F F
+)Il"l9 F	
+1F!J
+;Il"(F	
+#2F-
+lF!F
+%Il"hF	
+IL"0FL9	
+9FhF
+iF:F
+iF0F
+IL"(F
+#jF!F(F
+p@$"
+BFIF F
+@1T@
+IF F
+F@"hF
+@u@(D=
+@U@5D=D
+BD2D
+esD+D
+5@M@*D
+eAD)D
+esD+D
+cFD3D	
+.@V@1D
+^@2D
+l3DcD
+cuD+D
+5@M@*D
+N@2D
+~@p@O
+h@`D
+DpFO
+q@)D
+D}@k@
+r@Q@
+aND1D
+n@3D	
+fwD>D
+O@:D
+_@9D
+n@P@
+;Dr@
+P@SDO
+DRFi@
+Du@i@
+uD)D
+k@Y@
+s@X@
+n@vD
+f=D5D
+u@h@
+j@P@G
+qD}@h@F
+~@u@
+~@u@O
+~@u@
+.DMF
+9DaD
+q@H@
+s@X@
+(DZ@
+*DY@
+)DX@
+{@X@B
+s@Z@A
+*Dq@
+~@q@@
+HDj@	
+qDh@
+u@h@C
+pD~@u@
+u@j@@
+u@h@
+u@i@
+EDQ@
+BDH@
+D@F~@
+efD5D
+~@r@
+s@Z@
+u@j@
+D~@	
+^@1D
+n@3D
+b5D*D
+N@>DfD
+~@u@O
+U@uD5D
+MDq@
+~@q@
+D"hID
+D!`ah)Da`
+  d`d
++PuD=D
+LD4DdD
+<D4D#D
+Z@K{"D
+SD3D#D
+~@3D
+=D(DM
+u@fN=DV
+(`fD5D(D
+u@LN=DV
+>D5D(DO
+.`>D
+>DoF5DM
+Ci@t
+1DnFM
+<D)@*
+aD!DM
+$PQD
+&@`D
+"P,D DM
+5D*D
+(`fD0DM
+9@x@ @H@
+(`fD0DM
+@!@H@
+u@eD
++p>D.D
+(pgD8DM
+vL x
+pL`x
+qH``
+$1h	
+ !(F
+*F!F
+3F*F!F
+PMIC Peripheral not valid
+SPMI Read command failed.
+Invalid BSP parameters
+ih F
+SPMI Initialization Failed.
+SPMI Channel Configuration failed.
+SPMI Channel Configuration Succeeded.
+CF*FIF
+	$ F
+JFYF
+CYFH
+KF2FQF
+	$ F
+*FAFHF
+"kFx
+"kFy
+IF@F
+"kFi
+	h!a
+"kFe
+kF`a
+l  `
+0  `
+ pGr pG
+/pmic/periph
+number_peripheral
+spmi_periph_cfg
+/pmic/periph/pm8916
+number_pvc_port
+pm_arb_pvc_cfg
+number_priorities
+pm_arb_prio_cfg
+xpu_cfg
+xpu_cfg_size
+/tz/pmic
+QFPROM_rail_id
+QFPROM_rail_type
+pam_qfprom_rail
+smpa
+apGpGpGpG-
+%,F.F/F
+h3hO
+$#F%F
+1CXRx
+"BPp
+BPpG
+CCPpG
+@wWQ
+@rJQ
+1EX]k
+$&CVQ
+@v_h
+BFYA
+BFYA
+#8FBF
+L @B
+&0C=CB
+X4Cw
+ %$X
+XQL#@B
+?<@B
+&3C=CB
+@X4CO
+ pG@
+HpGpG
+ pGpGp
+!pG@ 
+ pG-
+H@xpG0
+'D$h
+! `0F
+tJrI
+HKFI
+0D `
+SPMI interrupts not supported: %d
+F(x(
+ (pT
+ppG0
+xE-h
+xA	h	
+'F6h
+[L$h
+xE/hf
+G/`U
+xE.hWx&
+'E/hf
+=JCx
+I	xI
+ 0IO
+FpGCh[j
+ BhSljF
+gcc_spmi_ser_clk
+Could not get handle to serial clock
+gcc_spmi_ahb_clk
+Could not get handle to ahb clock
+zH!F
+"kFx
+%``h
+bI!a
+^H a^HP@
+F/HO
+F&H	h
+F"H	h
+H@hCh[j
+H	h@hBh
+H	h@hBh
+\x%,
+/core/hwengines/bam
+bam_tgt_config
+ H`pG
+ pGpG
+q"&F
+ p1F8F
+1F8F
+iF8F
+2F!F8F
+2F!F8F
+2F!F8F
+"!F8F
+2F!F8F
+2F!F8F
+2F!F8F
+2F!F8F
+"!F8F
+"!F8F
+"!F8F
+"!F8F
+!FHF
+*x;F
+rhHF
+)F@F
+)F@F
+@P)F
+jF)F@F
+)F@F
+)F0F
+@HC!h
+ hiF
+WF h
+ h9F
+ h9F
++FJF@F
+!F@F
+1FXF
+QFHF
+"QFHF
+jFQFHF
+*xHF
+)FXF
+jFQFHF
+2xHF
+/dev/vmidmt
+"!`O
+`J`8
+SIII
+SIII
+%efcebcad
+Pcb+F
+>D^eZdYc
+uLAh
+`Xh@
+X``F
+FJK`2B
+bAnB
+`Ph@
+P` F
+!F@F
+vJaF
+SHSI
+FHaFEJ
+h"F@F
+0H"F
+h0Dz
+ @F1h
+(hjhqh@D
+!F@F
+(h0D
+UF@F
+!h@F
+hh)h 
+hh)h 
+2FAF8F
+1F8F
+[H "
+MH "
+@%`0O
+t5jh
+!2F8F
+1F8F
+"@FEF
+!(F 
+JF@FEF
+ @FR
+$#FP
+%UcQdP
+QeAhQf
+!QLRJO
+F~L~M
+ a b
+)FHF
+*FIF8F
+)F8F
+1IhQ`
+ZF8F
+9l1	
+ @)5
+*F8FZ
+Q`@!
+!*F8F
+)F8F
+)F8F
+IF@D
+"@!O
+H:FAhPF
+9FPF
+h`(h
+(`hh
+h`0F
+a F[
+F0F9F
+#2FVF
+IF@F
+(`a~
+5CF)F*FXF
+`9FXh
+CF)F*F
+HI i
+T`1F
+U`Ph
+ F)F
+#*FFF@F
+/I h(1
+#*F(0
+h?1!
+`Ah?1!
+ I`h<1
+#*F<0
+h?1!
+`Ah?1!
+h?1!
+`Ah?1!
+8h@E
+ADjpa
+9FPF
+9FPF
+iF(F
+!JF@F
+!:FXF
+!BF0F
+!*FPF
+:FYF0F
+=F8F
+F*FQFHF
+FBF1FHF
+BF1F(D@
+F*FQFXF
+3FBF
+!BFHF
+!*F0F
+1F:F
+ RFhT
+2FIF@F
+FJF@F
+ "i7
+entering VerifySignature
+case SECX509_PUBKEY_RSA, exp_e_data=%x, exp_e_len=%d
+case SECX509_PUBKEY_RSA, mod_data=%x, mod_len=%d
+VerifySignature failed: Out of Memory when initialize rsaKey
+calling ce_rsa_verify_signature
+done calling ce_rsa_verify_signature
+&9F&`
+!:F F
+`d0F
+i2F	
+i:F	
+ZF)F
+ZF)F
+$4Z@
+$$Q@)T@
+QF*\
+\Z@*T@
+@FIF
+FqF(F
+DED@
+`hRh
+`$!h
+`$!h
+E\rrrag
+h bg
+$@*F
+%``j
+:F)F@F
+e`0F
+H@0P
+3F(F
+	 Z`
+`6O?
+FpG$I
+pG J
+`BhJ`
+`BiB
+ A	h
+Invalid config type for PMI Master: %d
+[FBF!F8F
+[F)F8F
+F0x`
+ 0p$H
+"+F!F
+FiF-
+"FCh[j
+AhIi
+DALDEVICEID_SPMI_DEVICE
+Unable to get SPMI property handle
+owner
+PMIC_ARB
+pmic_arb_base_addr
+C#Cr
+F%F F
+TJyD
+a9h	i	
+{P*hQX
+ hAhO
+CA` hAhrh
+!A` h@h
+ H`!h
+"AF F
+ IF@
+pGpGpG
+ pG-
+#pwQ
+`wY ,Q
+%.F,F
+pM)@
+$ Fp
+z q(z`qhz
+YPL#@
+@qYp
+.)h]
+B0`b
+)hIl
+$ F0
+D@hh
+h~@r@.h
+h~@r@nhO
+h~@r@
+$V@"
+hN@QFF@
+|Z@Q@*h
+8c@Z@kh
+H|@c@
+ht@D@
+C@hh
+h~@r@.h
+h~@r@nh
+h~@r@
+$V@"
+hN@QFF@
+(Z@Q@*h
+8c@Z@kh
+h{@c@
+ht@D@
+!`Aha`
+}@'h}@X
+}@%agho@ga
+h}@h@
+i%a@i`a
+}@'h}@X
+agho@
+eb'io@x@
+4tE`
+i%aEiea
+}@'h}@X
+}@%bgho@gb
+o@'cei}@ec
+io@x@
+p 4tE
+Lg@~@
+Lg@~@N`
+Lg@~@
+G@~@
+`PhH`
+RF1FHF
+ZFQFHF
+ZFAFhF
+BFiF
+!RFHF
+FaFpF
+BF!FHF
+ZF9FPF
+BFYFPF
+BF1F
+*H)I
+`(IA`G
+a&KCaE
+oF(F
+)FjF
+CF`	h
+Fp@-
+Z 0b
+Z 0b
+v<y5
+?UUUU
+1#BL
+1#B/
+:  R
+tz_counter
+tz_counter.bak
+tzbsp version counter cipher key label
+tzbsp version counter hmac key label
+pIz)
+APP_ID
+tzbsp_pil_init_image_ns
+tzbsp_pil_auth_reset_ns
+tzbsp_pil_mem_area
+tzbsp_pil_unlock_area
+tzbsp_pil_is_subsystem_supported
+tzbsp_pil_is_subsystem_mandated
+tzbsp_pil_get_mem_area
+tzbsp_pil_modem_reset
+HW_ID
+tzbsp_sec_cfg_restore
+tzbsp_video_init_and_start
+tzbsp_video_bring_up
+tzbsp_video_set_state
+0:EFS2
+0:MBA
+0:USERDATA
+0:FOTA
+0:ACDB
+0:MIBIB
+0:SCRUB
+0:MISC
+0:CACHE
+0:SDI
+0:SBL
+0:APPSBL
+0:SYSTEM
+0:RPM
+0:ADSP
+0:QDSP
+0:RECOVERYFS
+0:APPS
+0:RECOVERY
+0:TZ
+tzbsp_set_cpu_ctx_buf
+tzbsp_set_l1_dump_buf
+tzbsp_query_l1_dump_buf_size
+tzbsp_set_l2_dump_buf
+tzbsp_query_l2_dump_buf_size
+tzbsp_set_address_to_dump_tz_diag_for_uefi
+tzbsp_qfprom_write_row
+tzbsp_qfprom_write_multiple_rows
+tzbsp_qfprom_read_row
+tzbsp_qfprom_rollback_write_row
+tzbsp_prng_getdata_syscall
+tzbsp_resource_config
+tzbsp_dcvs_create_group
+tzbsp_dcvs_register_core
+tzbsp_dcvs_set_alg_params
+tzbsp_dcvs_init
+tzbsp_nfdbg_config
+tzbsp_nfdbg_ctx_size
+tzbsp_nfdbg_is_int_ok
+tzbsp_cpu_config
+tzbsp_cpu_config_query
+tzbsp_get_secure_state
+tzbsp_smmu_get_pt_size
+tzbsp_smmu_set_pt_mem
+tzbsp_video_set_va_ranges
+tzbsp_mpu_protect_memory
+tzbsp_memprot_lock2
+tzbsp_memprot_map2
+tzbsp_memprot_unmap2
+tzbsp_memprot_tlbinval
+tzbsp_vmidmt_set_memtype
+tzbsp_xpu_config_violation_err_fatal
+tzbsp_smmu_fault_regs_dump
+tzbsp_graphics_dcvs_init
+tzbsp_video_set_state
+tzbsp_pil_modem_reset
+tzbsp_rpm_online_dump
+tzbsp_set_boot_addr_old
+tzbsp_set_boot_addr
+tzbsp_appsbl_milestone_set
+tzbsp_wdt_disable
+config_hw_for_offline_ram_dump
+tzbsp_wdt_trigger
+tzbsp_is_service_available
+tzbsp_exec_smc
+tzbsp_exec_smc_ext
+tzbsp_tzos_smc
+tzbsp_ssd_decrypt_img_ns
+ks_ns_encrypt_keystore_ns
+tzbsp_ssd_protect_keystore_ns
+tzbsp_ssd_parse_md_ns
+tzbsp_ssd_decrypt_img_frag_ns
+tzbsp_ssd_decrypt_elf_seg_frag_ns
+tz_blow_sw_fuse
+tz_is_sw_fuse_blown
+tzbsp_get_diag
+tzbsp_sec_cfg_restore
+tzbsp_fver_get_version
+tzbsp_security_allows_mem_dump
+tzbsp_security_allows_mem_dump_2
+tzbsp_is_retail_unlock_enable
+tzbsp_spin_irqs_fiqs_masked_ns
+spdm_syscall
+core trustzone application key label securemsm
+tzbsp application rpmb version rollback label
+AfqG
+NONE
+NON_SECURE_WDT
+SECURE_WDT
+AHB_TIMEOUT
+RPM_WDOG
+RPM_ERR
+NOC_ERROR
+SMEM
+XPU_VIOLATION
+SMMU_FAULT
+QSEE
+sysdbg
+BIMC_MPU0
+BAM_BLSP1_DMA
+CRYPTO0_BAM
+DEHR
+QPIC
+QPIC_MPU
+WCSS_APU
+PMIC_ARB
+PCNOC_CFG
+PRNG_CFG
+RPM_CFG
+SNOC_CFG
+CLK_CTL
+MPM2
+RPM_APU
+SEC_CTRL_APU
+TCSR_REGS
+VENUS0
+BOOT_ROM
+DIME
+IMEM_MPU
+TLMM
+MMSS_OCMEM_MPU0
+BAM_SDCC1
+BIMC_MPU1
+MMSS_OCMEM_MPU1
+BAM_SDCC2
+KPSS_L2
+/dev/xpu2
+BAM_SDCC3
+RPM_M3
+BAM_SDCC4
+/pmic/periph/pm8916
+BAM_BLSP2_DMA
+BAM_DMA
+LPASS_LCC
+MMSS_CC
+MMSS_MNOC
+MMSS_SNOC
+MMSS_MISC
+DALDEVICEID_SPMI_DEVICE
+MMSS_A_VBIF_VFE
+LPASS_LPAIF
+MMSS_OXILI_VBIF
+MMSS_MDSS_VBIF
+MMSS_VENUS_VBIF
+TSIF
+MMSS_A_VBIF_JPEG
+EBI1_CFG
+PMIC_ARB_SPMI
+RPM_MSG_RAM
+LPASS_LPM
+LPASS_COMMON
+PRONTO
+LPASS_TOP
+LPASS_RSMPLR
+MMSS_RBCPR
+LPASS_CORE_CSR
+USB1_HS
+LPASS_QDSP6SS
+RBCR_QDSS
+CAMERA_SS
+LPASS_SLIMBUS
+MMSS_VENUS
+BIMC_APU
+SPDM_APU
+MMSS_DM_APU
+MMSS_OCMEM_APU
+IMEM_APU
+MDSS_APU
+PERIPH_SS_APU
+PNOC_MPU
+MMSS_DM_MPU
+KPSS_MPU
+MMSS_OXILI_CX
+TCSR_MUTEX
+/tz/pmic
+/pmic/periph
+/core/hwengines/bam
+/dev/vmidmt
+/dev/icbcfg/tz
+ SHA1
+DEBUG
+SW_ID
+HW_ID
+SHA256
+CRASH_DUMP
+Q`omm
+M PCNOC_0
+SNOC_0
+PCNOC_1
+SNOC_1
+PCNOC_2
+PCNOC_3
+PCNOC_4
+PCNOC_5
+PCNOC_6
+PCNOC_7
+<?xml version="1.0" encoding="UTF-8"?>
+</SSD_METADATA>
+<SSD_METADATA>
+</MFG_ID>
+<MFG_ID>
+</IEK_ENC_PUB_KEY_ID>
+<IEK_ENC_PUB_KEY_ID>
+</MD_SIG_OEM_PUB_KEY_ID>
+<MD_SIG_OEM_PUB_KEY_ID>
+</IMG_ENC_OPERATION_MODE>
+<IMG_ENC_OPERATION_MODE>
+</IMG_ENC_PADDING_TYPE>
+<IMG_ENC_PADDING_TYPE>
+</IEK_ENC_PADDING_TYPE>
+<IEK_ENC_PADDING_TYPE>
+</MD_SIG_PADDING_TYPE>
+<MD_SIG_PADDING_TYPE>
+</MD_SIGNATURE>
+<MD_SIGNATURE>
+</IEK_CIPHER_VALUE>
+<IEK_CIPHER_VALUE>
+</MD_SIGN>
+<MD_SIGN>
+</MD_VERSION>
+<MD_VERSION>
+</SW_VERSION>
+<SW_VERSION>
+</IMG_ENC_INFO>
+<IMG_ENC_INFO>
+</IEK_ENC_INFO>
+<IEK_ENC_INFO>
+</MD_SIG_INFO>
+<MD_SIG_INFO>
+</IMG_ENC_ALGO>
+<IMG_ENC_ALGO>
+</IEK_ENC_ALGO>
+<IEK_ENC_ALGO>
+</MD_SIG_ALGO>
+<MD_SIG_ALGO>
+</MD_SIG_DGST_ALGO>
+<MD_SIG_DGST_ALGO>
+</IMG_ENC_IV>
+<IMG_ENC_IV>
+</IEK_ENC_IV>
+<IEK_ENC_IV>
+PCNOC
+BIMC_S_DEFAULT_SWAY_DEFAULT_SLAVE_STATUS_0
+BIMC_BRIC_INTERRUPT_STATUS_0
+BIMC_S_DDR0_SCMO_ESYN_APACKET_0
+BIMC_S_DEFAULT_SWAY_DEFAULT_SLAVE_STATUS_1
+BIMC_BRIC_INTERRUPT_STATUS_1
+BIMC_S_DDR0_SCMO_ESYN_APACKET_1
+BIMC_S_DEFAULT_SWAY_DEFAULT_SLAVE_STATUS_2
+BIMC_BRIC_INTERRUPT_STATUS_2
+BIMC_S_DDR0_SCMO_ESYN_APACKET_2
+BIMC_BRIC_INTERRUPT_STATUS_3
+BIMC_S_DDR0_SCMO_ESYN_ADDR
+BIMC_S_DDR0_SCMO_INTERRUPT_STATUS
+BIMC_S_DEFAULT_SWAY_INTERRUPT_STATUS
+c|w{
+9JLX
+~=d]
+lpHP
+~8@9
+&&#h"
+!.*p+
+(6-x,
+mbo$n
+jjh,i
+cra4`
+dzf<g
+U"WdV
+R*PlQ
+[2YtX
+\:^|_
+FS ERROR in frename Invalid input args oldfilename: %x newfilename: %x
+macchiato_generate_keys
+macchiato_get_signed_msg_header_length
+write_macchiato_msg_hdr_common_fields
+write_macchiato_msg_TA_firewalling_fields
+write_macchiato_msg_device_identifier_fields
+write_macchiato_msg_opaque_data_fields
+macchiato_authenticate_device
+macchiato_sign_service_data
+macchiato_provision_service_key
+protocol version error: protocol version in header %d, current support protocol %d
+write_macchiato_msg_opaque_data_fields: too short buffer for server Nonce%d
+write_macchiato_msg_opaque_data_fields: too short buffer for device Nonce%d
+write_macchiato_msg_opaque_data_fields: too short buffer for OpaqueDataLen
+write_macchiato_msg_opaque_data_fields: too short buffer for Opaque Data%d
+macchiato_authenticate_device got null input, serviceNonce.pu8Buffer=%d, opaqueData.pu8Buffer=%d, pu32SignedChallengeResponseLen =%d 
+macchiato_authenticate_device got invalid serviceNonce length = %d, should be %d for Macchiato protocol version %d
+macchiato_authenticate_device got invalid deviceNonce length = %d, should be %d for Macchiato protocol version %d
+macchiato_authenticate_device got null input, signedChallengeResponse.pu8Buffer =%d 
+macchiato_provision_service_key: provisionMsg.pu8Buffer got null input
+macchiato_provision_service_key: unwrappedKey.pu8Buffer got null input
+macchiato_provision_service_key: pu32UnwarppedKeyLen got null input
+macchiato_provision_service_key: deviceNonce.pu8Buffer got null input
+macchiato_provision_service_key: deviceNonce.u32Len got wrong u32Len
+macchiato_provision_service_key failed: input buffer is smaller than the fixed header length.
+macchiato_provision_service_key failed: message length field is bigger than the buffer size.
+macchiato_provision_service_key failed: cert length is bigger than expected.
+macchiato_provision_service_key failed: input buffer is too short
+macchiato_provision_service_key failed: incorrect wrapped key length
+macchiato_provision_service_key failed: decrypt the wrapped key %d
+s	r*
+y[*l
+Assertion (uint32) smem_type > (uint32) SMEM_LAST_FIXED_BUFFER failed
+Assertion smem_init_info.smem_buf_data_tbl[buf_tbl_idx].tag != SMEM_INVALID failed
+SEC fuse not matched (%u):(0x%X),(0x%X),(0x%X),<(0x%X),(0x%X)>,<(0x%X),(0x%X)> - (0x%X)
+SEC fuse not blown (%u):(0x%X),(0x%X),(0x%X),<(0x%X),(0x%X)>,<(0x%X),(0x%X)> - (0x%X)
+macchiato_service_ecc_sign() signed data 0x%x, signed data length %d, signature 0x%x, signature_len %d
+macchiato_service_ecc_sign() signing key gen fail and returns %d
+macchiato_service_ecc_sign() encryption key gen fail and returns %d
+macchiato_service_ecc_verify() signing key gen fail and returns %d
+macchiato_service_ecc_verify(): verify Signature failure and returns %d
+Error executing cmd %d / slave: %d / addr: %x / len: %d / rslt: %d
+Couldn't get channel to set ISR. slaveId: %d, periph %d, channel %d
+bam_pipe_isr:Invalid BAM pipe, bam_pa:0x%X,max_pipe:%d,pipe_num:%d
+bam_secure_init:Invalid BAM secure config params, sec_tgt_cfg:0x%X
+bam_secure_init:BAM Pipe secure config Failed  bam_pa:0x%X, sec_tgt_cfg:0x%X
+bam_secure_init:BAM device secure init Failed, bam_pa:0x%X, sec_tgt_cfg:0x%X
+bam_secure_init:BAM Pipe super group config Failed, bam_pa:0x%X,sec_tgt_cfg:0x%X
+bam_init:BAM does not exist in target config, bam_pa:0X%X, tgt_cfg:0x%X
+bam_init:Buffer allocation failed for BAM device pool size:%d bytes, bams:0X%x
+bam_init:Client config doesn't match current config for shared device, bam_pa:0x%X
+bam_init:free_bam is null. BAMs array possibly corrupted, bam_pa:0x%X
+bam_init:Allocating memory for bam_dev failed size:%d bytes, bam_pa:0x%X
+bam_init:Buffer allocation failed for BAM pipe dev pool, size:%d bytes, bam_pa:0X%x
+bam_init:Failed to attach client to BAM device, Possible list corruption, bam_pa:0x%X
+bam_init:Failed to attach client to bam device, Possible list corruption, bam_pa:0x%X
+bam_reset:Pipedev allocation failed, size:%d bytes, bam_pa:0x%X
+bam_pipe_init: Invalid BAM Pipe init params, pipe:%d, pipe_cfg:0X%X, handle:0X%X
+bam_pipe_init: Invalid BAM Pipe init config, pipe_cfg:0X%x, bam_pa:0X%x, pipe:%d
+bam_pipe_init:Pipe dev allocation failed, size:%d bytes, bam_pa:0x%X
+bam_pipe_init: pipe mem clock could not be enabled , bam_pa:0x%X
+bam_pipe_deinit: pipe mem clock could not be disabled, bam_pa:0x%X, pipe:%d
+bam_pipe_enable:BAM core pipe init failed, pipe:%d, bam_pa:0X%x
+bam_pipe_transfer:Invalid BAM pipe handle,  handle:0x%x, bam_pa:0x%X
+bam_pipe_transfer:Bam is in BAM2BAM mode, cannot call bam_pipe_transfer, bam_pa:0x%X
+bam_pipe_transfer:BAM out of descriptors next_Write_offset: %d, acked_offset %d 
+bam_pipe_transfer:DD descriptor preceding CMD must have NWD bit set
+bam_pipe_transfer:CMD descriptor cannot have EOT, bam_pa:0x%X, pipeno:%d
+bam_pipe_transfer:NWD must be paired with EOT or CMD descriptor, bam_pa:0x%X, pipeno:%d
+bam_pipe_transfer:CMD descriptor cannot have immediate flag set, bam_pa:0x%X, pipeno:%d
+bam_pipe_bulktransfer:Bam is in BAM2BAM mode, cannot call bam_pipe_bulktransfer, bam_pa:0x%X
+bam_pipe_bulktransfer:CMD descriptor is not valid for bulk transfer, bam_pa:0x%X, pipeno:%d
+bam_pipe_bulktransfer:Not enough descriptor, free_count:%d, num_desc:%d, bam_pa:0x%X, pipeno:%d
+bam_pipe_trigger_event:Invalid BAM pipe params, pipe:0X%x, Dir:0X%x, mode:0X%x
+bam_pipe_trigger_zlt_event:Cannot call ZLT trigger event for {bam 0x%x pipe %d}. Invalid config
+Error calling ZLT trigger pipe event. Peer bam va is not mapped: bam 0x%x pipe %d
+Error calling ZLT trigger pipe event. Peer bam's 0x%x pipe 0x%x not enabled
+Trigger ZLT pipe event needs the pipe to be empty: bam 0x%x pipe %d
+EOT has already arrived.Trigger ZLT not required. Last desc info { pa=0x%x size=0x%x flags=0x%x}
+bam_pipe_trigger_event_sys: Incorrect configuration. pipe handle 0x%x
+bam_pipe_get_current_descriptor_info:Invalid BAM pipe handle, pipe:0X%x
+bam_pipe_timerctrl:Invalid BAM pipe params, pipe:0X%x, timer_rslt:0X%x
+bam_pipe_timerctrl:BAM pipe not intialized, pipe_active_mask:0X%x, pipe_num:%d
+bamcore_pipe_secure_init:BAM Pipe VMID config failed pipe:%d, vmid:0X%x
+bamcore_pipe_init:BAM Pipe successfully not enable bam_base:0X%x
+smem_setup_toc: TOC too big! Size: %d Bytes, must be %d or less.
+macchiato_ecc_verify() macchiato_hash_bigval fail and returns %d
+X509: Copy the DER-encoded subjectPublicKeyInfo to the outside container
+X509: root verify server cert SECX509_ALERT_BAD_CERTIFICATE_SIGN
+X509: root verify server cert SECX509_ALERT_UNSUPPORTED_CERTIFICATE
+vRQ>
+8STs
+LwH'
+swen
+lsmd
+pcen
+pcmd
+bypa
+swen
+lsmd
+pcen
+pcmd
+bypa
+SMEM TOC + targ_info too big! TOC: %d B; targ_info: %d B, max: %d B.
+0!0	
+~?|3C
+???????
+T`00P
+V++}
+L&&jl66Z~??A
+Oh44\Q
+sb11S*
+RF##e
+&N''i
+X,,t4
+v;;M
+R)){
+>^//q
+,@  `
+r99K
+f33U
+x<<D%
+p88H
+uB!!c 
+z==G
+D""fT**~;
+;d22Vt::N
+H$$l
+Cn77Y
+J%%o\..r8
+|>>Bq
+j55_
+P((x
+Z--w
+P`00
+gg}V++
+jL&&Zl66A~??
+\h44
+Sb11?*
+eF##^
+iN''
+tX,,.4
+RRMv;;a
+{R))>
+q^//
+`@  
+Kr99
+MMUf33
+PPDx<<
+Hp88
+cB!!0 
+DD9.
+~~Gz==
+]]+2
+fD""~T**
+Vd22Nt::
+lH$$
+Yn77
+xxoJ%%r\..$8
+tt!>
+ppB|>>
+aa_j55
+UUxP((z
+wZ--
+0P`0
+g+}V+
+&jL&6Zl6?A~?
+4\h4
+1Sb1
+#eF#
+'iN'
+,tX,
+R;Mv;
+){R)
+/q^/
+ `@ 
+9Kr9J
+M3Uf3
+P<Dx<
+8Hp8
+!cB!
+~=Gz=d
+"fD"*~T*
+2Vd2:Nt:
+$lH$\
+7Yn7m
+x%oJ%.r\.
+p>B|>
+a5_j5W
+U(xP(
+-wZ-
+00P`
+++}V
+=&&jL66Zl??A~
+44\h
+11Sb
+##eF
+''iN
+,,tX
+-6nn
+;;Mv
+})){R
+//q^
+  `@
+g99KrJJ
+33Uf
+<<Dx
+!88Hp
+!!cB
+==Gzdd
++2ss
+""fD**~T
+22Vd::Nt
+$$lH\\
+77Ynmm
+%%oJ..r\
+!>KK
+>>B|
+55_jWW
+3"ii
+((xP
+)--wZ
+P~AeS
+-Xt!
+X>k'
+Q3`bS
+pHhX
+lZrN
+6-9'
+$6.:
+ZwKi
+T~Fb
+&x	nY
+*?#1
+>8$4,
+pHl\t
+WBPQ
+S~Ae
+Xt!)I
+Q3EbS
++XpHh
+@Cwg
+pNlZr
+'6-9d
+[T:$6.
+ iZwK
+*C<"
+Df;4[
+bT~F
+1*?#0
+f7tN
+,8$4_
+(<IA
+tHl\B
+eS~A
+U 0m
+Xti)I
+EbSw
+hXpH
+*fU(
+H2+p
+rNlZ
+9'6-
+!h\T
+[.:$6g
+KiZw
+Df~4[
+Bc"@
+j_FbT~
+#1*?
+h4,8$@_
+2\tHlWB
+PQAeS~
+U vm
+Ebdw
+HhXpE
+ZrNl
+=-9'6
+!h[T
+6.:$
+awKiZ
+~4[C)v
+j~FbT
+1?#1*
+[_=o
+$4,8
+l\tH
+8$4,6-9'$6.:*?#1pHhX~AeSlZrNbS
+EHl\tFeQ
+T~FbZwKi
+,8$4'6-9:$6.1*?#XpHhS~AeNlZrEbS
+tHl\
+FeQbT~FiZwK
+*<zG
+V},z7
+4,8$9'6-.:$6#1*?hXpHeS~ArNlZ
+EbS\tHlQ
+FeFbT~KiZw
+$4,8-9'66.:$?#1*HhXpAeS~ZrNlS
+Ebl\tHeQ
+F~FbTwKiZ
+^1kW3
+UUUUU
+?DR>
+QC_IMAGE_VERSION_STRING=TZ.BF.2.5.C6-00010
+IMAGE_VARIANT_STRING=MAZAANAAA
+OEM_IMAGE_VERSION_STRING=96578d527068
+ $(,04
+Enab,0
+0123456789abcdef
+0123456789abcdef
+CHIP_BUS_INDEX
+CHIP_IRQ_NUM
+CHIP_QUP_BASE_ADDR
+CHIP_APPS_CLK_FREQ_KHZ
+CHIP_BLSP_NUM
+CHIP_QUP_RG_NUM
+GPIO_NUM_ARR
+SW_ENABLE_INTERRUPTS
+GPIO_MPU_PROTECTED
+GPIO_IN_SEQUENCE
+I2C_TZ_GPIO_MPU_INDEX_1
+I2C_TZ_GPIO_MPU_INDEX_2
+I2C_GPIO_SDA_START_ADDR
+I2C_GPIO_SDA_END_ADDR
+I2C_GPIO_SCL_START_ADDR
+I2C_GPIO_SCL_END_ADDR
+icb_config_data
+num_channels
+num_segments
+map_ddr_region_count
+map_ddr_regions
+bimc_hal_info
+channel_map
+safe_reset_seg
+QUP_CORE_NUM
+QUP_BASE_ADDR
+SW_ENABLE_BAM
+BAM_BLSP_ID
+BAM_BASE_ADDR
+BAM_INTERRUPT_ID
+BAM_TX_PIPE_NUM
+BAM_RX_PIPE_NUM
+pmic_arb_base_addr
+owner
+DalEnv
+TargetCfg
+bam_tgt_config
+bam_blsp1_info
+bam_crypto1_info
+ctrl_reg
+PRTn[]
+RGn[]
+QFPROM_rail_id
+QFPROM_rail_type
+pam_qfprom_rail
+pm_arb_prio_cfg
+number_priorities
+pm_arb_pvc_cfg
+number_pvc_port
+xpu_cfg
+xpu_cfg_size
+ldoa
+AES Key
+XTS Key
+KS key derivation for aes
+KS key derivation for aes xts
+N5z0
+Nh2}
+~?!}
+pl68?
+&iM#	
+	TAP
+[vd,
+VI(`
+ssdksimg
+2'5>
+pYdq
+Fai4@~
+0!0	
+ 0A0
+00Q0

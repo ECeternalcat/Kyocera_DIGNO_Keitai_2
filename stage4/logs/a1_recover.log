@@ -1,0 +1,52 @@
+[A1R] waiting for fresh 701KC EDL 0482:0a7f (up to 900s)...
+[+] handshake ok; EDL serial=7e6ca40c
+[A1R] connected + handshake OK
+[INFO] profile OK: 41 partitions; disk sectors 15269888
+[A1R] reading current logwork (read-only)...
+[A1R] current logwork sha256=cd52d81e25f372e6fa4db2c0dfceb59862c1969cab17096da352b34950c973cc (original zeros=cd52d81e25f372e6fa4db2c0dfceb59862c1969cab17096da352b34950c973cc)
+[A1R] pattern sha256=51f7c8da0c2b4d3da9e29d1213c6a62004691e9659301bdeb267ea96321277ac
+[A1R] logwork is still original all-zero; running approved A1 test...
+[WRITE] pattern chunk 1/320 lba=15074304 bytes=65536
+[A1R] FAILED: BA completion timeout (sent 65536/65536 bytes in 60.01s)
+Traceback (most recent call last):
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/edl_strict.py", line 320, in write_chunk_ba
+    hdr2 = bytes(self.ep_in.read(512, timeout=60000))
+                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/core.py", line 423, in read
+    return self.device.read(self, size_or_buffer, timeout)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/core.py", line 1029, in read
+    ret = fn(
+            self._ctx.handle,
+    ...<2 lines>...
+            buff,
+            self.__get_timeout(timeout))
+  File "/usr/lib/python3/dist-packages/usb/backend/libusb1.py", line 846, in bulk_read
+    return self.__read(self.lib.libusb_bulk_transfer,
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       dev_handle,
+                       ^^^^^^^^^^^
+    ...<2 lines>...
+                       buff,
+                       ^^^^^
+                       timeout)
+                       ^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/backend/libusb1.py", line 954, in __read
+    _check(retval)
+    ~~~~~~^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/backend/libusb1.py", line 602, in _check
+    raise USBTimeoutError(_strerror(ret), ret, _libusb_errno[ret])
+usb.core.USBTimeoutError: [Errno 110] Operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/a1_recover.py", line 116, in main
+    write_chunks(s, lba, pattern, "pattern")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/a1_recover.py", line 48, in write_chunks
+    s.write_chunk_ba(cur, chunk)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/edl_strict.py", line 322, in write_chunk_ba
+    raise EdlError(f"BA completion timeout (sent {sent}/{len(data)} bytes in {time.time()-t0:.2f}s)")
+edl_strict.EdlError: BA completion timeout (sent 65536/65536 bytes in 60.01s)

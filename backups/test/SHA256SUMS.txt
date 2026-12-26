@@ -1,0 +1,3 @@
+dfae71137bf12b4ff678e9835ecbdcb841997a9b6bb6555c91f336b7f0812af3 *backups/test/test_boot_f2.img
+ba09b255250d1883e9bedf731c06df490d6caafc4d02de38ce4312089f4ed24d *backups/test/test_rpm.img
+465cc8d819f4d5123fd0ac2c55a1f23e9410fcaae6a40f1cc8732d4dfe18e77d *backups/test/test_sbl1.img

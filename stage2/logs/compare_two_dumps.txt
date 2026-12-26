@@ -1,0 +1,9 @@
+total differing 4K blocks: 3
+ranges: 2
+diff blocks by partition:
+  bootwork: 3 blocks (0.01 MiB)
+first 40 ranges:
+  off=0x1cd580000..0x1cd581000 part=bootwork[29] blocks=1
+  off=0x1cd77b000..0x1cd77d000 part=bootwork[29] blocks=2
+partitions with changed hash in verify image: 1
+   (29, 'bootwork', '6596626906913cbc9901a7d6ca8d6d668382b42ff037fb8493a77e3ad60e1e96', '5f69b5efb34bb2d7bfdd8c710a7f7961aa720772a600e277d7eb156e90256e2f')

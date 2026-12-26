@@ -1,0 +1,37 @@
+2026-12-25 00:02:10,924 - kedl_tool - INFO - デバイスに繋がったよ〜
+2026-12-25 00:02:10,925 - kedl_tool - DEBUG - RX: SAHARA_HELLO_REQ(cmd=1, len=48, version=2, version_supported=1, cmd_packet_length=16384, mode=2)
+2026-12-25 00:02:10,929 - kedl_tool - INFO - シリアル番号 (bytes): b'~l\xa4\x0c' [b'7e6ca40c']
+2026-12-25 00:02:10,929 - kedl_tool - INFO - シリアル番号: 212102270
+2026-12-25 00:02:10,929 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:0 から 34 セクタ読み取り中
+2026-12-25 00:02:10,952 - kedl_tool - INFO - GPTから検出したeMMCの総セクタ数: 15269888
+2026-12-25 00:02:10,952 - kedl_tool - INFO - パーティション 'sbl1' (2048 セクタ) をダンプ中…
+
++------------------------------------------------------------------+
+|          Kyocera EDL Tool  -  eMMC dump / flash / erase          |
++------------------------------------------------------------------+
+
+  プラットフォーム: Linux
+
+  デバイス待ちだよ〜 (VID: 0x0482, PID: 0x0a7f)
+  デバイスを接続してね〜
+
+  デバイス見つけた！ハンドシェイク完了〜          
+
+
+== Dump ==
+------------------------------------------------------------------
+   Output        : /root/701KC_backup/test_sbl1.img
+   Chunk         : 256 sectors
+  dump  |..................................|   0.00%  (0/2048)  LBA:133120                                              2026-12-25 00:02:10,952 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:133120 から 256 セクタ読み取り中
+  dump  |####..............................|  12.50%  (256/2048)  LBA:133376                                            2026-12-25 00:02:11,074 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:133376 から 256 セクタ読み取り中
+  dump  |########..........................|  25.00%  (512/2048)  LBA:133632                                            2026-12-25 00:02:11,193 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:133632 から 256 セクタ読み取り中
+  dump  |############......................|  37.50%  (768/2048)  LBA:133888                                            2026-12-25 00:02:11,318 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:133888 から 256 セクタ読み取り中
+  dump  |#################.................|  50.00%  (1024/2048)  LBA:134144                                           2026-12-25 00:02:11,443 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:134144 から 256 セクタ読み取り中
+  dump  |#####################.............|  62.50%  (1280/2048)  LBA:134400                                           2026-12-25 00:02:11,565 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:134400 から 256 セクタ読み取り中
+  dump  |#########################.........|  75.00%  (1536/2048)  LBA:134656                                           2026-12-25 00:02:11,685 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:134656 から 256 セクタ読み取り中
+  dump  |#############################.....|  87.50%  (1792/2048)  LBA:134912                                           2026-12-25 00:02:11,805 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:134912 から 256 セクタ読み取り中
+2026-12-25 00:02:11,922 - kedl_tool - INFO - パーティションを /root/701KC_backup/test_sbl1.img にダンプしたよ〜
+2026-12-25 00:02:11,923 - kedl_tool - INFO - リセットコマンド送ったよ。デバイスが再起動するよ〜
+2026-12-25 00:02:12,023 - kedl_tool - INFO - Saharaをリセットしたよ、お疲れさま〜
+2026-12-25 00:02:12,290 - kedl_tool - DEBUG - argument 2: TypeError: 'Interface' object cannot be interpreted as an integer
+

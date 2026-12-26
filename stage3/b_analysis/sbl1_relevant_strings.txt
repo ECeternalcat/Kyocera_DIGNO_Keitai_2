@@ -1,0 +1,59 @@
+off=0x0a0ec va=0x0800c8ec SPMI Error: Unable to get SPMI property handle
+off=0x0e768 va=0x08010f68 boot_ram_partition.c
+off=0x0f454 va=0x08011c54 boot_authenticator.c
+off=0x10618 va=0x08012e18 /mmc1/NOTPUSH
+off=0x10628 va=0x08012e28 DEVKEYDLSD_CHECKCODE is NOTPUSH
+off=0x10648 va=0x08012e48 /mmc1/CHKCODE
+off=0x10658 va=0x08012e58 /mmc1/CHKCDDEL
+off=0x10668 va=0x08012e68 KEYDLDELSD_CHECKCODE is CHKCODEDEL
+off=0x1150c va=0x08013d0c Error code %lx at %s Line %lu
+off=0x124ca va=0x08014cca SBL1        
+off=0x124de va=0x08014cde SBL1DDR     
+off=0x1298c va=0x0801518c boot_ram_partition.c
+off=0x141b0 va=0x080169b0 Sahara: Hello pkt sent
+off=0x15564 va=0x08017d64 boot_secure_watchdog.c
+off=0x15bcc va=0x080183cc boot_authenticator.c
+off=0x15e60 va=0x08018660 boot_authenticator.c
+off=0x16024 va=0x08018824 boot_config_emmc.c
+off=0x16038 va=0x08018838 Error: eMMC read fail
+off=0x16054 va=0x08018854 Error: CDT is not programmed
+off=0x16074 va=0x08018874 Error: Platform ID is not programmed
+off=0x16148 va=0x08018948 boot_raw_partition_ramdump.c
+off=0x16200 va=0x08018a00 bootwork
+off=0x1624c va=0x08018a4c bootwork
+off=0x215dc va=0x08023ddc fs_hotplug_partition.c
+off=0x21644 va=0x08023e44 fs_hotplug_partition.c
+off=0x22240 va=0x08024a40 bootwork
+off=0x2246c va=0x08024c6c Start write protect set
+off=0x22484 va=0x08024c84 End write protect set
+off=0x22544 va=0x08024d44 PrimaryGPT
+off=0x2268c va=0x08024e8c WPG_SIZE is 0x%X sectors. 
+off=0x226c0 va=0x08024ec0 START Get Write-Protect-Status.
+off=0x226f4 va=0x08024ef4 eMMC is Write-Protected!!
+off=0x22710 va=0x08024f10 END Get Write-Protect-Status.
+off=0x22730 va=0x08024f30 eMMC is not Write-Protected.
+off=0x23d54 va=0x08026554 SPMI Error: ISR - Invalid channel: %d
+off=0x26f10 va=0x08029710 pm_device_init, ERROR DALAttach Failed
+off=0x26f38 va=0x08029738 pm_device_init, ERROR DALPlatform Failed
+off=0x27184 va=0x08029984 Error during device attach
+off=0x271a0 va=0x080299a0 Error during get platinfo
+off=0x2cf3c va=0x0802f73c KC ERROR
+off=0x2d3e8 va=0x0802fbe8 SBL1, End
+off=0x2d3f4 va=0x0802fbf4 SBL1, Delta
+off=0x2d7c0 va=0x0802ffc0 Start write protect clr
+off=0x2d7d8 va=0x0802ffd8 Enter boot Sahara
+off=0x2de58 va=0x08030658 SBL1, Start
+off=0x2e51c va=0x08030d1c sbl1_sahara.c
+off=0x2e5f0 va=0x08030df0 sbl1_sahara.c
+off=0x2e6a8 va=0x08030ea8 sbl1_sahara.c
+off=0x2e734 va=0x08030f34 sbl1_sahara.c
+off=0x2e770 va=0x08030f70 sbl1_sahara.c
+off=0x31fa0 va=0x080347a0 KC ERROR
+off=0x32024 va=0x08034824 KC ERROR
+off=0x32aa8 va=0x080352a8 smem_partitions
+off=0x33894 va=0x08036094 QC_IMAGE_VERSION_STRING=BOOT.BF.3.1.2.C2-00016
+off=0x338e2 va=0x080360e2 OEM_IMAGE_VERSION_STRING=96578d527068
+off=0x33908 va=0x08036108 OEM_IMAGE_UUID_STRING=Q_SENTINEL_{9B9BD131-7A79-488C-932D-5ECDE2E2498D}_20180712_0255
+off=0x33978 va=0x08036178 boot_raw_partition_ramdump.c
+off=0x33ca9 va=0x080364a9 smem_partitions
+off=0x37d6f va=0x0803a56f PrimaryGPT

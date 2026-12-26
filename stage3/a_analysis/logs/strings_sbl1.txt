@@ -1,0 +1,3030 @@
+00001071 S!drC
+00001096 [|/4*z
+00001190 Y]6K
+0000119f [O6!L
+00001281 California1&0$
+00001296 Generated Test Attestation CA1
+000012be SecTools1
+000012d1 San Diego0
+000012de 180711175548Z
+000012ed 380706175548Z0
+00001316 SecTools Test User1
+00001333 San Diego1
+00001347 SecTools1
+0000135a California1"0 
+0000136f 01 0000000000000000 SW_ID1"0 
+00001393 02 0000000000000000 HW_ID1
+000013b7 04 0000 OEM_ID1
+000013d0 05 00000148 SW_SIZE1
+000013ee 06 0000 MODEL_ID1
+00001409 07 0001 SHA2561"0 
+00001422 03 0000000000000002 DEBUG0
+00001489 ,my`Z
+00001513 };b.
+00001560 z0x0:
+0000156b 3010/
+00001575 )http://crl.qdst.com/crls/qctdevattest.crl0
+000015f0 qiNN
+000015f7 ?YX{
+0000169d +O01*
+00001729 Generated Test Root CA1
+0000174a San Diego1
+0000175e SecTools1
+00001771 California1
+00001786 CDMA Technologies100.
+000017a1 'General Use Test Key (for testing only)0
+000017cd 180711175548Z
+000017dc 380706175548Z0q1
+00001803 California1&0$
+00001818 Generated Test Attestation CA1
+00001840 SecTools1
+00001853 San Diego0
+000018a6 @1V`
+000018df zQO7
+00001981 `0^0
+00001a32 )wU|
+00001abf bAY{|
+00001b30 Generated Test Root CA1
+00001b51 San Diego1
+00001b65 SecTools1
+00001b78 California1
+00001b8d CDMA Technologies100.
+00001ba8 'General Use Test Key (for testing only)0
+00001bd4 180711175548Z
+00001be3 380706175548Z0
+00001c0b Generated Test Root CA1
+00001c2c San Diego1
+00001c40 SecTools1
+00001c53 California1
+00001c68 CDMA Technologies100.
+00001c83 'General Use Test Key (for testing only)0
+00001cea [GKW
+00001d47 zh$N
+00001dc7 2%RD5
+00001dd0 <0:0
+00001ecb rhcv 
+00001f02 @#3O
+000033d8 {DiF
+0000340d K{DiF
+000034b7 D(b(F
+000034e1 hu)AF
+00003520 019Ud
+0000352a 3F*F!F@F
+000035d1 G j@
+000035db &_F F
+000036b7 h/F F
+000036f1 fJF)F F&`NF
+00003791  pG@
+00003c3d +pGO
+00003c4b F 9"
+00003daf `pGO
+00003db7 pJpO
+00003dc5 ppGCy
+00003df3 `pGO
+00003dfb pSpO
+00003e0f qSqO
+00003e87 G j@
+00003e8e  bNE
+00003ea9 G j@
+00003ec3 G j@
+0000495c 1FjF
+00004961 hCh[j
+000049af  6I2F
+000049fe iFBh
+00004a32 0`@h
+00004a78 ADC_BOOT_BSP
+00004a90 ADC_BOOT_BSP_8974PRO_PMA8084_PM8941
+00004ab4 QAdc
+00004b02 kh(F1FjF
+00004b14 AhIi
+00004c44 QBootTempCheck
+00004c54 BOOT_TEMP_CHECK_BSP
+00004cc7 ")FhF
+00004e55 ")FhF
+0000501b F^FWF
+000050fd  pGp
+00005149 !!`p
+000051aa z!!`p
+000052e6 ;F2F)F
+00005314 *F1F
+00005427 #)F8F
+0000543f #"F)F8F
+00005530 1F8jW
+0000554a RF1FXF
+00005564 8bxj
+0000562c 'h8F
+00005847 F^F@
+00005898 8bxj@
+000059c2 AF F
+000059fe 2FAF F
+00005a19 HAjI
+00005a46  p(F
+00005b58 #FJF
+00005b89  pGp
+00005b97 I2`"F
+00005ba5 I F!a
+00005bb5 44`(Fp
+00005c62 AhIi
+00005d36 BF F
+00005d42 BF F
+00005d4e BF F
+00005d68 2F F
+00005db0 AF g
+00005dc1  "oQ
+00005e0c HWREVNUM_PHYS_ADDR
+00005e20 SOC_HW_VERSION_PHYS_ADDR
+00005e3c FOUNDRY_PHYS_ADDR
+00005e50 HWREVNUM_OFFSET
+00005e60 SOC_HW_VERSION_OFFSET
+00005e78 SERIALNUM_OFFSET
+00005e8c FOUNDRY_OFFSET
+00005e9c ChipIdOverride
+00005ee9  pG8
+00005f2a @h(`8
+00005f9a kF8F
+00005fb8 FOUNDRY_BMSK
+00005fc8 FOUNDRY_SHFT
+00006010 Ih!`
+00006021   `8
+00006062 kF8F
+00006074 PARTNUM_BMSK
+00006084 PARTNUM_SHFT
+000060ae kF8F
+000060c0 VERSION_ID_BMSK
+000060d0 VERSION_ID_SHFT
+0000610c kFHF
+0000611a kFHF
+00006128 kFHF
+0000614c MAJOR_VERSION_BMSK
+00006160 MAJOR_VERSION_SHFT
+00006174 MINOR_VERSION_BMSK
+00006188 MINOR_VERSION_SHFT
+0000621b C2a@
+0000626e 0 /L0M
+00006299 4"CDi
+000062c5 4"CDi
+00006308 |"Ch"
+0000631e 0 @j
+000064d3 H5FO
+00006552 7`2 
+00006635 @A`Ah
+0000663d @A`Ah
+00006645 @A`AhR
+0000664d @A`Ah
+0000668b ICh[j
+000066b3 L hH
+000066cc  hjF
+000066fd  pGp
+000067a4 ~t`y
+000067c6 B`Bh
+000067d0 B`Bh
+000067f7 CA`Ah
+00006801 1A`Ah
+00006920 CIBH
+00006944 ;HBh;I
+0000694f 2B`Bh
+0000695a A`7HAh7J
+00006967 1A`6H
+00006afc 8``y
+00006ba9  pGp
+00006cd8 x4`y
+00006d33 K@yS
+00006d55  pGB
+00006d71 F0C(`@
+00006d90 (h0B
+00006da5 hJiR
+00006db3 FpG-
+00006dc1 F,FO
+00006ddd qIhIE
+00006e15 hKF*F1F
+00006e95 #BF)F
+00006ec0 ZFIF
+00006f3b  pGp
+00006f7b b h@
+00006fdc BF)F
+00006ff4 Cannot lock in DALGLBCTXT_AllocCtxt: lock:0x%x
+00007074 !`0h
+0000707a  h D0`
+000070b6 0h !
+000070d0 Cannot lock in DALGLBCTXT_Init: lock:0x%x
+000070fc dalspinlock
+00007151  pGO
+0000716b FpGO
+000071a4 %`e`|
+000071d1 H@hpG
+00007248 pGpG-
+00007272 0hjF
+0000729d ")K)
+000072fa (1 F
+00007312 (1 F
+00007348 tlmm_sleep
+0000735c tlmm_sleep8926
+000073b1 PpGp
+000073e3  (` Fp
+00007402  h("iF
+00007466 (F&`p
+0000748a ah F
+00007491 Gah FIh
+000074bc  h("iF
+000074f3 JiF(F
+00007532 (F&`
+000076d1  `GAhKj
+000076db GCh[j
+000076e9  BhSljF
+0000772b L`h0
+0000773e `hiFBhRj
+00007757 L h0
+0000776a  hiFBhRj
+00007780 Ch[j
+00007785 GCh[j
+0000778b GCh[j
+00007791 GCh[j
+00007797 GCh[j
+00007840   (F
+00007874 )F40
+000078bd IQ`A`
+000078cf JJ`B`
+000078f6   Qh
+000079b6 @kpG
+00007a45 `@hH`pGd
+00007a51 K[hS
+00007b38 H`pG
+00007b70 Hh @
+00007bb3 0pG(
+00007c05  pGh
+00007c8c `@HcpG
+00007d73 h @@
+00007d7c Hh @@
+00007d86 Hh @
+00007d8b CH`0
+00007e42 p`8i0`
+00007e6b D8aph
+00007ebe 9i@B
+00008059 h(`Hhh`
+0000807e (hx`hhxa8F
+000080b0 iF@F
+000080f1   p F
+00008123 pA`Aa
+00008135 !A`Aa
+000081c6 lBLi
+00008278 `````h
+000082f3 1YCi`
+00008314 JC*`0k
+000083f0 AF F
+00008444 !I"F
+00008491 F k@
+000084c5 F(Fp
+00008509 $hF!F
+00008638 iF`F
+00008684 AhIi
+000086a6  F5F
+00008745 F,!hF
+000087b6 kF q
+000087f3 % a(F
+00008800 CHIP_CLK_INDEX
+00008810 CHIP_QUP_BASE_ADDR
+00008824 CHIP_GPIO_CONFIG_ARR
+0000883c CHIP_APPS_CLK_FREQ_KHZ
+00008861  pGp
+000088f3 p(` F8
+00008901  pGp
+00008921 F Fp
+000089ab "kF!
+000089b8 !L`hH
+00008a34 TargetId
+00008a48 icb_config_data_ext
+00008a5c icb_config_data
+00008b4f $ F8
+00008c0a 5M(xc(9
+00008c15  kFO
+00008c4e (I(L
+00008c60 (*07
+00008c7a AhIi
+00008cfb L xc(
+00008d4a  h+Fai
+00008d70 DAL_PLATFORM_INFO
+00008db6 hx``
+00008dd6 hy`a
+00008e19 !jF F
+00008e50 't7p
+00008e67 I2`"F
+00008e75 I F!a
+00008e85 44`(Fp
+00008ec9  pG0
+00008f07  pGO
+00008f39 Mhh8
+00008f4e hhiF
+00008fa5  KI " `
+00008fb4 HHiF
+0000907e AhKl
+000090a8 ph`c
+000090b1 h d0|
+00009124 &F4F
+000091b3 D\p 
+000091f1  pG-
+0000922f ! `0F
+00009256 MJMI
+00009306 !K!I
+0000937e 0D `
+000093f5 `pG 
+00009401 H@xpG
+000094f8 QFHh
+0000950d "iF8F
+00009525 "iF8F
+00009549 "J`M
+0000955d  pGp
+00009572 )F F
+00009599 Fxh@
+000095b5 $xh@
+00009627 F=FO
+0000971b bahIh
+0000975f hAkK
+00009764 CcQ\
+00009857 !AbpG
+00009885 !AbpG
+0000988d ppGAh
+00009a0f k FOh
+00009a33 bBhRh
+00009c5f  (p Fp
+00009cb7 @ax@
+00009ccd IIxy
+00009d15 H@xpG
+00009d25 F(x(
+00009d33  (pT
+00009db0 SPMI Fatal: Invalid config type for SPMI Master: %d
+00009e40 [FBF!F8F
+00009e76 [F)F8F
+00009efc *H)I
+00009f09 `(IA`G
+00009f1b a&KCaE
+0000a0bd "+F!F
+0000a0d4 DALDEVICEID_SPMI_DEVICE
+0000a0ec SPMI Error: Unable to get SPMI property handle
+0000a164 owner
+0000a19c "FCh[j
+0000a1ae AhIi
+0000a1d0 PMIC_ARB
+0000a1dc pmic_arb_base_addr
+0000a21b FpG-
+0000a252 2F9F
+0000a316 (F(1
+0000a32e . @F
+0000a375 I F!a
+0000a385 44`(Fp
+0000a437 8(F9x
+0000a485 hkFO
+0000a4a3 "8a8
+0000a52d axh@
+0000a564 tlmm_total_gpio
+0000a574 tlmm_total_gpio8926
+0000a588 tlmm_base
+0000a594 tlmm_offset
+0000a5a0 TLMM_DeviceInit: Failed to retrieve the register base offset.
+0000a5e0 tlmm_ports
+0000a633 N0hH
+0000a658 DALTLMM
+0000a673 N0hp
+0000a70e *O8x
+0000a778 iF0F
+0000a793 F*F0F
+0000a7f5 `0FO
+0000a83c  F)h
+0000a84a jF F
+0000a876 jF F
+0000a8d8 QTsens
+0000a8e0 TSENS_BOOT_BSP
+0000a9e8 !F(F
+0000aa02 !F(F
+0000aa0a 0D_FK
+0000aa12 !F(F
+0000aa1a /K@D
+0000aa58 !F(F
+0000aa72 !F(F
+0000aa8a !F(F
+0000aa92 0D_FK
+0000aa9a !F(F
+0000aaa7 H@0@
+0000aae8  `lhS
+0000ab1b I@1Q
+0000ab52 YCmhc
+0000ab69 I@1Q
+0000ad12 H!(h
+0000ad2c BF@FP!c
+0000adab #F!b
+0000addf #@!b
+0000ae19 xT$f
+0000ae23  Nxf
+0000ae3d xjFa
+0000aefc 2F Fp
+0000af0b 0pG-
+0000af58  `2F
+0000b0ff 0pGp
+0000b250 VADC_BSP
+0000b269  pG-
+0000b2e5  pG-
+0000b321 kQCO
+0000b32c ACd 
+0000b357 iHC a
+0000b367   ` i@
+0000b3c9 F!F0F
+0000b3f8 9FHF
+0000b472 )F0F
+0000b488 *F9F0F
+0000b4f1 h n0
+0000b531 0pGp
+0000b53b F n0
+0000b5b7 `Ah)a
+0000b673 0pG-
+0000b738 #@fh
+0000b748 #h9FpF
+0000b773 F'FhF
+0000b7ef #"FhF
+0000b808 rh0D
+0000b830 "F1FPF
+0000b967   `H
+0000ba1c boot_error_handler.c
+0000ba5a 1F:F F'
+0000ba67 p:F)F'
+0000ba9f ")F0F
+0000baaf ")F0F
+0000bacf FCF:F1F
+0000bc79 $.Fd
+0000bc85 #*FHF
+0000bca5 #2FHF
+0000bcce ZF!F
+0000bd58 `i (3
+0000bd8a  `HD
+0000bfd5 *?z8D
+0000c000 )F F
+0000c03a iF0F
+0000c07d FAF0F
+0000c08a  !HF
+0000c09a BFIF0F
+0000c10b %0F)F
+0000c1ee )F@F
+0000c1fe 2F@F
+0000c206 )h:F@F
+0000c216 iF@F
+0000c224 :F@F
+0000c242 2F@F
+0000c2b0 )k F
+0000c2e5  0`p
+0000c342 \nOi
+0000c39a \nOi
+0000c433 h@E,
+0000c43a \.si
+0000c471 "!FHF
+0000c47d "!FHF
+0000c4ad !!`H
+0000c4d0 SAAC
+0000c53f ''r`h
+0000c572 g`(F
+0000c58e )F0F
+0000c672  1!T@
+0000c6ca KFBF!FPF
+0000c6f6 <`@N
+0000c71d F2F(F
+0000c774 jF(F
+0000c78d #1F(F
+0000c79d #1F(F
+0000c7b0 ZF(F
+0000c7e0 <FRF(F&h
+0000c823 !!`a`
+0000c856 +j:F1F(F
+0000c89c #iBF9F F
+0000c8e6 !F0F
+0000c930 !F0F
+0000c944 0.0F
+0000c999 XAXR
+0000c9ba E!HF
+0000c9c6 cahF
+0000ca06 E!HF
+0000ca18 !FHF
+0000ca2c 0.HF
+0000caaa 8n3D
+0000cac8 0>C`I
+0000cadd "iFPF
+0000cb68 SFBFYF0F
+0000cc00 2FAF(F
+0000cc0c [FBF)FPF
+0000cc1e `i 5@
+0000cc5d o `jF
+0000cc7c "F8F
+0000ccbe \^Vi
+0000cd21 ")F@D
+0000cd37 FJF@F
+0000cdac JF@F
+0000cdc5 FJF@F
+0000cde3 !JF@F
+0000ced3 "!FPF
+0000cf7a `D a
+0000cf8a jFPF
+0000cfa6 0D a
+0000cfc0 cdJFPF
+0000cfce =` i
+0000cfec caJFPFB
+0000d01f FPFea
+0000d059  pG-
+0000d109 FXD0D
+0000d1d2 YFHF
+0000d2c4 ?H!i
+0000d303 "iFXF
+0000d326 1h iI
+0000d32e A  a5h
+0000d344 H!!a
+0000d356 <~5`
+0000d379 D a+F
+0000d4a3 #2FIF F
+0000d599 !aa!a
+0000d61a S@7I
+0000d626 (F!F
+0000d642 4` h 
+0000d6a8 &T8F
+0000d713 "1F F
+0000d75d  pGpG
+0000d7f4 2F8F
+0000d82d 89D3F
+0000d834 bF8F
+0000d8e9   r h
+0000d900 d! F
+0000d908 1F(F
+0000d915 !2F F
+0000d9a8 (X b
+0000d9e2 QF@F
+0000dabb  7`B
+0000dae8  "@Y
+0000daf4 @ ai)D
+0000db02 `i 0`a
+0000db40 (h@j0
+0000db7c (h;FJFAF
+0000dbd6 jF!F8F
+0000dbe5 "!F8F
+0000dbfc 0`(h@
+0000dc66 2FiF@F
+0000dc75 #JF1F@F
+0000dc84 2FiF@F
+0000dc96 1F@F
+0000dcd8  8`ab
+0000dd41 *UE0
+0000dd75 89D+F
+0000dd7c bF8F
+0000ddfc JF8F
+0000de14 AppG
+0000de25 ppG-
+0000dec0 QF@F
+0000dff4  8A8
+0000e04c 1F@F
+0000e076 1F@F
+0000e11a cb@F
+0000e129 #"FIF a@F
+0000e1ae 0DBF
+0000e1fa ,.)F0F
+0000e272  "@Y
+0000e27e @ ai)D
+0000e28c `i 0`a
+0000e2e8 2h)F F
+0000e388 iF0F
+0000e3c6 D!SF
+0000e3f8 ;FJFAF
+0000e444 ME,F
+0000e44a LF0h
+0000e44f "#F9F
+0000e49c 9F"F$
+0000e4b3 F)F0F$
+0000e4d4 9F F
+0000e4da "F)F0F$
+0000e4ed "IFPF
+0000e5f1 DpG08
+0000e605 '<F;F
+0000e676 1F F
+0000e687 #1FO
+0000e6ba "c44)F
+0000e6c5 i,FI
+0000e723 gV@_@>C
+0000e747 c@0*iR
+0000e758 *i *
+0000e768 boot_ram_partition.c
+0000e830 fs_extfs.c
+0000e84a mFDFGF
+0000e894 Canary found
+0000e8a4 Canary NOT found
+0000e8c2 'HAx1
+0000e968 TEST FAILURE. DEP did not prevent execution.
+0000e99c TEST FAILURE. Code overwritten
+0000e9bc Canary found
+0000e9cc TEST FAILURE. Canary not found
+0000e9ec TEST FAILURE. Canary overwritten
+0000ea63 F Fd
+0000eab5 0pGBhRh
+0000eac7  pGO
+0000eacd 0pGO
+0000eaef  pGO
+0000eaf5 0pGp
+0000eb20 B`.h
+0000eb2d HE!C
+0000eb44 fs_blockdev_devnull_driver.c
+0000eb7f  pGO
+0000eb85 0pGO
+0000eb8b 0pGO
+0000ebed 0pGDh
+0000ec0b  pGBh
+0000ec5d MiFU
+0000ec85 0pGBh
+0000eca1 0pGBhRj
+0000ecc1 0pGCh
+0000ecfa CF`h:F1F
+0000ed1d 0pGBh
+0000ed5c fs_blockdev_sd.c
+0000ed70 pGpG-
+0000eda0 (Fg`
+0000edbd HW!C
+0000edd4 fs_blockdev_sd_driver.c
+0000ee46 <! F
+0000ee98 fs_blockdev_sd.c
+0000ef10 fs_blockdev_sd.c
+0000ef2d HpG\
+0000ef90 fs_blockdev_sd.c
+0000efdc fs_blockdev_sd.c
+0000f040 fs_blockdev_sd.c
+0000f094 fs_blockdev_sd.c
+0000f0d3 `"hO
+0000f10c fs_blockdev_sd.c
+0000f15c fs_blockdev_sd.c
+0000f1a4 fs_blockdev_sd.c
+0000f204 fs_blockdev_sd.c
+0000f242 CF`h:F1F
+0000f282 CF`h:F1F
+0000f2c4 BhRk
+0000f373 I@Fh9
+0000f43f aajAa
+0000f454 boot_authenticator.c
+0000f48d Ha!C
+0000f4a0 boot_smem.c
+0000f511 F F 
+0000f5c8 D"PD
+0000f5d6 2F+F
+0000f687 $!F F
+0000f6b9 J(F 
+0000f6d9 $ F|
+0000f76d J(F 
+0000f779 I:F@F
+0000f7ad H2F)F
+0000f7ed J(F 
+0000f877 J(F 
+0000f8d4 4H1F
+0000f988 boot_checksum_start_calc, Start
+0000f9ac - Not first boot.
+0000f9c0 - saved_flag error.
+0000f9d4 - firstSUM saved.
+0000f9e8 boot_checksum_start_calc, End
+0000fa08 - calc checksum start.
+0000fa20 - backup sum was saved.
+0000fa38 - calc checksum end.
+0000fa50 - restore checksum start.
+0000fa6c - restore checksum end.
+0000faa3 N4h ,
+0000fad0 P`0h
+0000fad9 `0h@
+0000faf4 boot_clobber_prot.c
+0000fb1c z!*F
+0000fb54 boot_clobber_prot_local.c
+0000fbd0 boot_clobber_prot.c
+0000fc12 mh)DaE
+0000fc50 boot_clobber_prot.c
+0000fcb6 )F F
+0000fcbe )F F
+0000fcd0 boot_clobber_prot_local.c
+0000fd76 mh)DaE
+0000fde0 boot_clobber_prot_local.c
+0000fe3b Hp`0F
+0000fe78 boot_config_data_table_init, Start
+0000fea8 (%d Bytes)
+0000feb4 boot_config_data_table_init, Delta
+0000fefc !F0F
+0000ff04 d4 h
+0000ff14 boot_config.c
+0000ff3d OUFC
+0000ff6c ea l
+0001000a !i0F
+00010059 (`lB
+00010096 !i0F
+0001018d G!k0F
+00010208 boot_config.c
+00010218 Image Load, Start
+0001022c (%d Bytes)
+0001025c boot_error_handler.c
+0001034c warm reset for SD Dump
+00010368 RAM_DUMP START
+00010380 boot_dload.c
+000103c4 "K#M#I$J
+000103d2 #N]j
+000103f7 MXjm
+0001041e !MXi
+00010449 $ F|
+00010454 MSOFKCWAKEUPFUSBCHECKCODE is MASOFF_USBDL
+00010480 FORCCHECKCODE is FORCE_USBDL
+000104a0 KEYUSBDLCHECKCODE is KEY_USBDL
+00010510 TZDI 
+00010567 F0N@
+0001056f "iF F
+000105ab "iF F
+000105df "iF F
+00010618 /mmc1/NOTPUSH
+00010628 DEVKEYDLSD_CHECKCODE is NOTPUSH
+00010648 /mmc1/CHKCODE
+00010658 /mmc1/CHKCDDEL
+00010668 KEYDLDELSD_CHECKCODE is CHKCODEDEL
+000106b7 '0x8
+00010728 sbl1_target.c
+0001076f H[!C
+00010790 boot_mc.c
+000107af $9FhF
+000107f4 :FAFhF"
+00010812 :FIFhF"
+00010874 boot_sd_ramdump.c
+000108f0 boot_elf_loader.c
+00010930 1F(F
+00010938 iF F
+0001097c boot_elf_loader.c
+000109cf H2F@
+00010a04 boot_elf_loader.c
+00010a32 aO8x
+00010a43 FHCyj
+00010a54 yj3F
+00010a63 hyj2F
+00010a96 IH80
+00010b1c &L("
+00010bc4 boot_elf_loader.c
+00010c31 h*FQF
+00010c4a #FBFQF
+00010c6c )FPF
+00010ca0 boot_elf_loader.c
+00010d0e FHZF
+00010d62 ,F0H#FBFIF
+00010e03 aYFPF
+00010e14 boot_elf_loader.c
+00010e41 G)M)N
+00010e66 "I@#
+00010e90 ,b4" F
+00010eaf Hhbp
+00010ed4 )b@ 
+00010ef8 boot_elf_loader.c
+00010f64 boot_elf_loader.c
+00010fa0 boot_elf_loader.c
+00010fb7 pQppG|
+00010fcb p(j#hX
+00011069 jijBC*H
+00011084 %N&I#H2h
+00011100 boot_elf_loader.c
+0001113a AxE)4
+00011141 xL)1
+00011147 xF).
+0001117a AxE)
+0001123b K1F h
+0001125f HIF"h
+0001128c boot_elf_loader.c
+00011353 O.F!
+000113c2 (" F
+00011448 boot_error_handler.c
+000114ad dCF@
+0001150c Error code %lx at %s Line %lu
+00011534 BOOT
+00011560 boot_error_handler.c
+00011589 %hF%p
+000115f8 kc_pm_pon_get_pon_reason retunr error
+00011620 Charge PW ON
+00011630 PW Key ON
+0001163c PW ON from OFF charge
+00011654 Reset Start
+00011697 H*!C
+000116b0 boot_flash_dev_if.c
+000116d3 H*!C
+000116ec boot_flash_dev_if.c
+0001170f H*!C
+00011728 boot_flash_dev_if.c
+0001175f H*!C
+00011778 boot_flash_dev_sdcc_if.c
+000117a3 H*!C
+000117bc boot_flash_dev_sdcc_if.c
+00011828 boot_flash_dev_sdcc.c
+00011860 boot_flash_init, Start
+00011878 boot_flash_init, Delta
+000118ad HY!C
+000118dc boot_flash_target.c
+00011904 ah F;F2F
+00011933  ,hC
+00011982 @hAj0F
+000119c4 boot_flash_trans_sdcc.c
+000119df L xX
+00011a41 P d Fp
+00011a80 boot_flash_trans_sdcc.c
+00011ac2 @hCF*F9F
+00011adc  l*FIF
+00011b34 hx)xA
+00011b5e 9`hx)xA
+00011b84 boot_config_data.c
+00011bc4 boot_ddr_info.c
+00011c31 HpG@
+00011cd6 2F)FhF
+00011ce4 :F!FhF
+00011d56 hhiF
+00011de7  )ph`(
+00011df4 4F F
+00011e22 hhBF1F
+00011e98 boot_error_handler.c
+00011ebf aBa!i
+00011efc boot_error_handler.c
+00011f34 boot_error_handler.c
+00011f6f _1JD
+00011fe3 J)FRF
+00011fed "QF(F
+00012005 CAF `
+0001208c boot_elf_loader.c
+000120c0 @h!F
+000120e6 ("!F
+00012100 ("!F
+0001213c ai`j
+000121c0 boot_loader.c
+000121ef #hFS"Y
+00012214 Boot Config, 0x%08x
+00012262 BFIF0F
+00012284 0D``
+00012290 boot_logger_ram.c
+000122ba `!hF
+000122c5 #hFS"Y
+000122e8 DDR Frequency, %d MHz
+00012329 `BhJ`
+00012373 #hF]
+00012378 S")F
+0001238d #)FS"hF
+000123a5 #)FS"hF
+00012419 !#hC`
+00012445 HD!C0
+000124b6 p@@1
+000124ca SBL1        
+000124de SBL1DDR     
+000124fb F#F(F
+00012502 p@B"
+000125d2 9FPF
+000125e4 IF0F
+00012617 F@h*F1F
+00012622 `h(D``p
+0001265d apGT
+000126da 8hRF
+000126f8 8`xh
+00012738  0Ch\
+00012754 !F0F
+0001275c  4`h@
+0001276a !F0F
+000127f0 boot_pbl_v1.c
+00012824 boot_pbl_v1.c
+000128b1 6/aG
+000128fb F Fp
+0001298c boot_ram_partition.c
+00012a00 pm_pon_irq_status return error
+00012a20 PW key pressed
+00012a30 PW OFF key not pressed
+00012a48 PW key not pressed
+00012a8c smem alloc faile
+00012ab6 P!hF
+00012acc 2FAF 
+00012b2a iF@F
+00012b6c boot_sd_ramdump.c
+00012b80 /dump/
+00012b88 work/
+00012ba4 boot_error_handler.c
+00012bf5 !*F F
+00012c2e 8 *F
+00012ca2 1H80
+00012cda "H!I
+00012d26 0F9F
+00012d44 RFyA
+00012d7c P!hF
+00012e7f FzHRF
+00012ee5 FaHRF
+00012f02 ZH=F@
+00012f38 :FIFPF
+00012f6e *F1FPF
+00013000 "F)F
+00013078 boot_sd_ramdump.c
+0001308c /dump/
+00013094 work/
+0001309c errfile.txt
+00013139 J(F1F,2
+00013164 Raw_Dmp!
+0001318c ,F2F
+00013193 J;F@F
+000132f4 boot_hotplug_poll_and_mount_first_fat End
+00013320 SD_DUMP, START
+00013334 SD_DUMP, disable
+00013348 SD_DUMP, exSD_chk
+0001335c mmc1
+00013364 SD_DUMP, exSD_start
+00013378 SD_DUMP, END reset
+0001338c SD_DUMP, USB(SD give)
+000133cf Hs!C
+00013408 boot_error_handler.c
+0001348c boot_rollback_version.c
+0001354c boot_rollback_version.c
+000135d1  pG-
+00013651 q Fp
+0001367d  as`p
+000136af i@lpG
+0001370d  `s8
+0001373a ahjF F
+0001376b  hs8
+000137af  (` i
+000137bf ` i(a(Fih
+00013820 2F8F
+00013828 3F:FAFHF
+00013849 ` i(a(F
+00013885 "ah F
+0001388e ahjF F
+00013a08 A(IF@F
+00013a24 :F3F
+00013a5a pFqF
+00013c00 CsSi
+00013c40 TSET
+00013cb0 )F'F
+00013cb5 %,F4H:F
+00013ccc 7F/H
+00013dc3   `ahjF F
+00013e5e P) F
+00013e74 ,FPF
+00013ea4 "FAFPF
+00013f53 ` Fah
+00013fb9 H*F9F
+00013fd8 AF8F
+000140c1 ` Fah
+000140ed !a`ii
+000140f8 )iH` Fah
+00014104 ahjF F
+00014127  )iH`
+00014158 !a)j
+00014161 a b`b
+0001416b "ah F
+00014174 ahjF F
+000141b0 Sahara: Hello pkt sent
+000141d6 Bh0*
+00014260 ahjF F
+000142d8 !ijF
+00014313   `hk@h
+0001431d  ``hk
+00014331 "ah F
+0001433a ahjF F
+000143ec jF!F
+000144b8 AgqIHo0DHg
+0001462c CrSi
+000146a4 ahjF F
+00014702 AF(F
+0001473b Gpzx
+000147ab e*q#F
+0001485b &Hs*iSi
+000148b5 pHh8
+000148df iKk@h 
+000148f1 k4"Kk
+00014933 h(bnsnp
+0001494a F` F
+00014952 )i$ H`
+000149b7 Lcld+
+000149f5 %bld*
+000149fc edcl
+00014b25 " F!`
+00014b2e ahjF F
+00014b44 oH!F
+00014b54 kH!F
+00014baf hKjSI(1
+00014bd6 KH!F
+00014be6 GH!F
+00014bf6 CH!F
+00014c06 ?H!F
+00014c16 ;H!F
+00014c26 7H!F
+00014c36 3H!F
+00014c46 /H!F
+00014c58 *H!F
+00014c68 &H!F
+00014c78 "H!F
+00014d35 F>FP
+00014d6f &$H@{
+00014dbb HAy)
+00014e0b L`i@h
+00014e75 `)F F
+00014e89 k@h+I
+00014e9b kAmPF
+00014ea7 kAlPF
+00014eed j)FXF
+00014ef6 [F*F1FHF
+00014f6b K4!D
+00014f72 xsXF
+00014f93 G$"hF
+00014fb1 iSFHd
+0001505a CF9F
+00015091 G)F0F
+000150f2 yHAy
+0001512c jHYF
+00015148 cH@yX
+0001535e "FPF
+00015406 $"hF
+00015452 1F(F
+00015533 HL!C
+00015564 boot_secure_watchdog.c
+000155af O!h:h
+00015604  h9h
+00015620 boot_elf_loader.c
+00015678 boot_ddr_info.c
+00015699 FpGP`
+000156a2 P`  
+00015739 qRj2
+00015784 boot_flash_dev_sdcc.c
+000158f8 boot_ddr_info.c
+00015988 boot_smem.c
+000159b4 boot_smem.c
+00015a53 KZC@
+00015a6d #S"Y
+00015a98 Throughput, %d KB/s  (%d Bytes,  %d us)
+00015ac5 `pG<
+00015b07 5(Fp
+00015ba8 ,"(F
+00015bb4 0h,5
+00015bb9 b h@
+00015bcc boot_authenticator.c
+00015c14 boot_error_handler.c
+00015ca9 "5L!FCh[j
+00015cda AhIi
+00015cee AhIi
+00015d03 HiF@
+00015d8d M(`ih@
+00015da7 F(hh` Fp
+00015de0 boot_error_handler.c
+00015e51 a0D(a
+00015e60 boot_authenticator.c
+00015eca TI6#
+00015eeb 0o!M
+00015f10 6"BI
+00015f3f 4`x!xQ
+00015f6f "!F0D
+00015fa1 #ax x@
+00016024 boot_config_emmc.c
+00016038 Error: eMMC read fail
+00016054 Error: CDT is not programmed
+00016074 Error: Platform ID is not programmed
+000160b3 F!HA
+000160e7 !:F0F
+00016148 boot_raw_partition_ramdump.c
+000161eb #2F@
+000161f3 P)F D
+00016200 bootwork
+00016237 #2F@
+0001623f P)F D
+0001624c bootwork
+00016273 +ZEO
+0001628e ZFiFHF
+000162a0 ZFQFHF
+000162b3 \2T@
+00016323 "nF1T@
+00016338 "F)FHF
+00016352 )\1T@
+00016363 \rTI
+0001636c RFiFHF
+000163bd }0h 
+000163d3 )JFiF F
+000163e7 "hF1
+00016436 JFiF F
+00016451 Gp`9F#H
+000164a1 HAF 0
+000164b0 @BOOTLOG
+000164bc Index:%04d    
+000164d0 Loop:%04d     
+0001651e S@P0
+00016552 +HjF
+000166ac QTimer
+000166b8 QTIMER_BASE
+000166c4 QTIMER_FRAME
+000166d4 QTIMER_AC_BASE
+00016701  pGO
+0001673d  pG-
+000167b9 !NFg
+00016834 reset-reason : powerkey
+000168ab t$h@
+00016950 1hIE
+000169b9 FW@Z
+00016c3b 2byb
+00016eb8 !FhFCF
+00016eca  z (
+00016ef4 9F(F
+00016f86  0pG
+00016fa2 U0BA
+000170dc crc.c
+00017170 "k F
+000171b9 GpG-
+000171d8 `hCy
+00017226 HkJcpG
+0001724a HkJcpG
+000172e6  #8F
+00017346  #8F
+00017368 @Fd(
+000175fe +H@!
+00017625 F F !
+0001765f  ``aj
+0001767f  ``aj
+00017714 8`8d8h@
+00017789 # F3"
+00017795 # F?"
+000177a1 # F3"
+000177ad # F3"
+000179d4 )F F
+000179e2 )F F
+000179ec )F F
+00017a17 V:FAFPF
+00017a2b V:FAFPF
+00017a50 Testing Memory Map.
+00017a68 Testing DDR Read/Write.
+00017afc Testing DDR Read/Write: Entering Address lines.
+00017b30 Testing DDR Read/Write: Exiting Address lines.
+00017be8 Testing DDR Read/Write: Entering Data lines.
+00017c1c Testing DDR Read/Write: Exiting Data lines.
+00017c66 (`AF8F
+00017c8a (`ZFAF8F
+00017c9a QFHF
+00017cb0 Testing DDR Deep Power Down.
+00017cd8 Testing DDR Deep Power Down: Entering deep power down.
+00017d10 Testing DDR Deep Power Down: In deep power down.
+00017d44 Testing DDR Deep Power Down: Exiting deep power down.
+00017df0 Testing DDR Read/Write: Entering Own-address algorithm.
+00017e2c Testing DDR Read/Write: Exiting Own-address algorithm.
+00017e9a 8`RFIF@F
+00017ec2 8`RFIF@F
+00017ef8 Testing DDR Self Refresh.
+00017f18 Testing DDR Self Refresh: Write pass.
+00017f44 Testing DDR Self Refresh: Entering self refresh.
+00017f78 Testing DDR Self Refresh: In self refresh.
+00017fa4 Testing DDR Self Refresh: Exiting self refresh.
+00017fd4 Testing DDR Self Refresh: Read pass.
+00018058 Testing DDR Read/Write: Entering Walking-ones algorithm.
+00018098 Testing DDR Read/Write: Walking-ones algorithm : Write Pass.
+000180d8 Testing DDR Read/Write: Walking-ones algorithm : Read Pass.
+00018114 Testing DDR Read/Write: Exiting Walking-ones algorithm.
+00018164 3FRFIF@F
+00018178 JFYF@F
+000181ac SFJFAF
+000181c4 RFIF
+00018200 SPMI Fatal: Timeout while executing SPMI transaction
+00018238 SPMI Fatal: SPMI bus busy
+00018298 Dw8|
+000182be 8|)x
+00018337 &%|m
+00018352 -`%|
+000183f4 boot_flash_dev_sdcc.c
+0001843c boot_flash_dev_sdcc.c
+00018457 hIhIh
+00018481 h!FRh
+000184ac boot_flash_dev_sdcc.c
+000184ec boot_flash_dev_sdcc.c
+0001857d #)F`F
+000185d0  FBF
+000185da ;F)F
+00018611 IRF@F
+0001862c boot_sdcc_hotplug.c
+00018668 boot_flash_dev_sdcc.c
+000186c9 #*FPF
+000186d7 F*FPF
+00018770 XDJF9F
+0001877d #0h!F
+00018792 9FXDJF
+0001879f #0hOD!F
+000187c0 XF:F
+000187c8 0hKF!F
+000187e9 #0hAF
+000187ff HRF9F
+0001880b #0hAF
+0001882c boot_sdcc_hotplug.c
+0001885c `h+h
+00018896 )h#h
+000188e8 "`cha
+00018912 ahjh
+0001891c !h*h
+00018932 "`chIAnh
+0001896e thPF
+00018a1a  0pG
+00018a33 %+H@
+00018a3c HR)F}`
+00018a50 &K!F(F
+00018a69 !(F$
+00018a88 Xh 3
+00018a99 !0F#
+00018ab3 $0F+
+00018af0 ; Build ID: %s
+00018b00 ; Time Stamp unavailable from boot loader.
+00018b2c if OS.FILE(%s)
+00018b3d   d.load.binary %s 0x%lx /noclear
+00018b68 load.cmm
+00018b74 CMM Script
+00018c06 Hh4!HC
+00018cb1 H@hpG
+00018cf5 $ F8
+00018d04 boot_dload_debug.c
+00018de3 O@XO
+00018e5c PMIC_PON.BIN
+00018e6c Pmic PON stat
+00018e7c RST_STAT.BIN
+00018e8c Reset Status Region
+00018ea0 DDRCS0.BIN
+00018eac  DDR CS0 Memory
+00018ebc DDRCS1.BIN
+00018ec8  DDR CS1 Memory 
+00018f7b !RF8F
+00018fbc .FJF1F8F
+00018fd9 !RF8F
+00018fe6 "FQFHF
+00019056 RF8F
+0001907a .FJF1F8F
+00019097 %RF)F8F
+000190a6 "FIFPF
+000190b0 RF)F8F
+00019110 dnand
+0001912c pG[h0
+00019150 pG[h0
+00019202 3FRF!F8F
+00019253 F+F:F F
+000192a4 #F:F1F(F
+000192e0 #F:F1F(F
+0001931c %Fxh*F1F
+0001934f F8x@
+0001936e xh*F1F
+00019397 F8x@
+000193b0 xh*F1F
+000193d9 F9F F
+000193e6 KFBF1F
+000193f2 <F(F
+00019429 $ F8
+00019487 IJF@F
+000194d8 'HJFAF
+0001951c BtIPL: _fl_write : Err : size is over a sector
+0001954c BtIPL: _fl_write : Err : buf_ptr is NULL
+00019580 BtIPL: _fl_read : Err : at sdcc_handle_open
+000195bb Mp5X
+0001960c FOTA_MNG_MAGICID
+00019620 FOTA_MNG_MGCTAIL
+0001965b $ Fp
+00019668 failed to get FOTA MNG
+000196b0 write fota_mng ng
+000196c4 write fota_mng ok
+0001970c not boot from fota
+00019720 boot from orig fota
+00019734 boot from copy fota
+000197d0 du_judge_delta_pos: Err : failed to get FOTA MNG
+00019804 sd update on
+00019814 sd update off
+00019824 fota_sd_update_mode_set: Err : failed to set FOTA MNG
+0001985c fota_sd_update_mode_set:OK
+000199e8 *F!F
+00019a22 Ax:)
+00019b11  r".
+00019b9c hx:(@
+00019ba3 x/(=
+00019bf3 `#F*F@
+00019c1c hx:(
+00019c48 /*.*
+00019c69 F"F(F
+00019d05 hCh 
+00019d19 p h@
+00019d34 fs_ext_hfat.c
+00019d79 !)pY"ip1h
+00019d8a 0hY"
+00019da9 !)pipp
+00019db8 fs_ext_hfat.c
+00019f6d F%F F
+00019f89 H"F1F
+00019fbd F"F(F
+0001a044 romfs
+0001a085 ` Fp
+0001a0a8 ahBi
+0001a0d4 >F4F
+0001a155 I2F@F
+0001a184 fs_rmts_cookie.c
+0001a1bf "!F(F
+0001a1cd h9F@i
+0001a229 "!F(F
+0001a252 BF1F
+0001a2d4 AF F
+0001a365 h9F@iBh F
+0001a394  iAi
+0001a3a2  iha&a
+0001a440 0iAiIj
+0001a44d   `0i
+0001a4b0 aB,F
+0001a4ea ahBi
+0001a508 iB=F
+0001a518 =F'r
+0001a549 ")F F
+0001a56c Ix.)
+0001a5a7 `0Fp
+0001a5d7 "!F(F
+0001a5ee (iAiJl1F
+0001a647 2!F(F
+0001a6d5 `0Fp
+0001a703 i"FKh1F
+0001a718 aB,F
+0001a788 "HLFJF9F
+0001a79f H"Fqh
+0001a7c6 JF'a%`
+0001a7e4 Tq`a(iBi
+0001a831  pGo
+0001a89f H2F9F
+0001a8ba Hx/(
+0001a945 H2F9F
+0001a959 H2Fah
+0001a9a4 TQAF
+0001a9b2  i:F1F
+0001a9fc $p(i
+0001aa43 iCl`F
+0001aa5c "i$1(i$0
+0001aa8f H:FAF
+0001aaa3 H:Fqh
+0001aaac !i(i$0
+0001aacf h i$0
+0001aae5   a(Fp
+0001ab35 !0iBi
+0001ab50 fs_extfs.c
+0001ab94 (u:!iuO
+0001abe6  b9F
+0001ac29 }a<Ih
+0001ac6d h i$0
+0001ac81   a(Fp
+0001acad  ``@
+0001acd2  iJF
+0001acd8 TQAF
+0001ace6  i:F1F
+0001ad6e @5%p
+0001b02f F Fp
+0001b065 GpGO
+0001b0a3 GpGp
+0001b0bb F Fp
+0001b12d F Fp
+0001b181 F Fp
+0001b1b7 ######
+0001b3b9 `PF'
+0001b3c6 9]RxB
+0001b3ee 9]RxB
+0001b4de *F!F
+0001b506 *F!F
+0001b530 3F*F!F
+0001b55c 3F*F!F
+0001b58e ;F2F)F
+0001b5bc 3F*F!F
+0001b5e6 *F!F
+0001b632 *F!F
+0001b6a2 *F!F
+0001b73e 2F)F
+0001b74a 2F)F
+0001b77a ;F2F)F
+0001b7d2 ;F2F)F
+0001b7fe *F!F
+0001b826 *F!F
+0001b845 F"H"KBh
+0001b8eb hjF8F
+0001b978 "F9F
+0001b9b6 SBBC
+0001ba16 (F1F
+0001ba55 `Hh@
+0001baa7 #2F)F F
+0001bab6 )F F
+0001bac8 @hpG-
+0001bafe AXa`H
+0001bb36 EFGF-
+0001bbe0 bhBP
+0001bc0b @#a"`bh"
+0001bc17 @cab`
+0001bc8e 2FiF
+0001bcf1 \!T@
+0001bd08 "\ *
+0001bdc4 +F F
+0001bddf FP` F
+0001be43 "'PH
+0001be4d   `(F
+0001bed6 `i.F
+0001bf35 P!F@
+0001bf76 [FZF!F
+0001bfe4 2FHF
+0001bff1 D0D`a7D
+0001c028 S@`C
+0001c03a !F8F
+0001c0a1 hjF F
+0001c0c8 *F!F
+0001c176 `` F
+0001c19b F:F1F(F
+0001c1ee   xTI
+0001c20a *FiF
+0001c25e *FiF
+0001c307 F9F0F
+0001c42a jF(F
+0001c444 !F(F
+0001c469 F1F(F
+0001c4d7 ")F F
+0001c4f1 0*FH
+0001c5bf  8`>
+0001c60f F9F0F
+0001c75a <g1F
+0001c80c .       
+0001c818 ..      
+0001c858 RFIF8F
+0001c952 0h!h
+0001c9d2 (x.(
+0001c9d8 hx.(
+0001ca2c ({ "
+0001ca6e ;F!h
+0001cabd #!FB
+0001cb22 0h!h
+0001cbaa ({ "
+0001cbec ;F!h
+0001cc1f FBF9F(F
+0001cd1d F8DZF
+0001cd2c RF)F
+0001cd80 (hQF
+0001cdc9 # a"F
+0001ce10 <~ F
+0001ce2e ZF8D
+0001ce3e Hb)F
+0001ce54 RFYF
+0001ce5d j`a`j
+0001cea0 Ha"F
+0001cedc sH"F aIF
+0001cefe @~ga'a
+0001cf08 4~g`
+0001cf15 !HF&r
+0001cf35 h"b"h
+0001cf42 <dRF
+0001cf4e BF)F
+0001cf62 ZF8D
+0001cf72 Hb)F
+0001cf92 RFYF
+0001cfe3 h b h
+0001cff0 <d(h
+0001d015 uGuPF
+0001d074 ga'a
+0001d080 4~g`
+0001d0d7 EJFAF0F
+0001d1a6 *F9F@F
+0001d1e4  h(`
+0001d29c ({ "
+0001d2de 3F!h
+0001d335 hjF0F
+0001d37e =F`i
+0001d424 *FHDQF
+0001d436 bi+FIF F
+0001d46f #QF F
+0001d4a5 D(D`a
+0001d510 "F1F
+0001d53f F9F0F
+0001d6ad ESFJFAF8F
+0001d781 FBF9F(F
+0001d855 FBF9F(F
+0001d8ee JF8D
+0001d939 s(h a
+0001d9a4 fs_extfs.c
+0001d9d0 XGgE
+0001d9e8 Xt<D
+0001da0e \GgE
+0001db23 D"HP
+0001dbc7 RSCB
+0001dce9 xCxC
+0001dd08 fs_cookie.c
+0001dd1f FpGO
+0001dd49  pGAhIh
+0001ddac fs_cookie.c
+0001ddd6  h O
+0001de25 `&F*F!F0F
+0001de5c FSCOOKIEfs_cookie.c
+0001deb0 fs_cookie.c
+0001df04 fs_cookie.c
+0001df65 !A`pG
+0001df71 `pGP
+0001dff0 extfs
+0001e0a3 aaa b
+0001e139  pGO
+0001e190 3F*FAF F
+0001e1b8 fs_util.c
+0001e1dc 3F*F9F F
+0001e207 F5F4F
+0001e2e1 hJ`8
+0001e36c ;hH!u
+0001e378 ;hL!r
+0001e395  '`m
+0001e3cc (x/(
+0001e47b D;F6J
+0001e490 (x/(
+0001e4f6 0x/(
+0001e548 fs_namei.c
+0001e584 nodev
+0001e58d HpGH
+0001e5a8 ,I@B(D
+0001e5b5 D+M<"
+0001e6ff  eap
+0001e72d D!ap
+0001e75e `iCi
+0001e774 `iAiJk
+0001e780 `iAi
+0001e798  i(D
+0001e7dd xBxB
+0001e800 BFPF
+0001e809 FBF!FPF
+0001e815 FBF)FPF
+0001e8ed IBF0F
+0001e906 1F F
+0001e94c fs_rmts_cookie.c
+0001e9b4 ;FXF
+0001e9be ,DDE
+0001e9d0 fs_rmts_cookie.c
+0001ea0e hy)yA
+0001ea54 fs_rmts_cookie.c
+0001eb20 fs_rmts_cookie.c
+0001ebf9 F%|C
+0001ec40 fs_rmts_cookie.c
+0001ec88 romfs
+0001ece5 ipG0
+0001ecf1 F*`W 
+0001ed3a zppGo
+0001ed76 zppGo
+0001ed82 zppGo
+0001ed99  pGo
+0001edc2 zppGo
+0001edda zppGo
+0001ee10 zppGo
+0001ee2d  W!AC
+0001ee46 W#XC
+0001ee60 (h@i
+0001ee75 `:F%`!F a(hCi(F
+0001eed6  jHE
+0001eee0 JFPF
+0001ef07 0'`SF
+0001ef0f   a2F
+0001ef18 !F8h
+0001ef30 W EC
+0001efcb "kF%
+0001efe0 kF(`
+0001eff4 kFh`
+0001f02c kF(a
+0001f03e kFha
+0001f053   p x
+0001f064 num_channels
+0001f074 num_segments
+0001f084 map_ddr_region_count
+0001f09c map_ddr_regions
+0001f0ac bimc_hal_info
+0001f0bc channel_map
+0001f0c8 safe_reset_seg
+0001f0ff GKNO
+0001f13d %BOC
+0001f148 AF(F
+0001f163  8p9H
+0001f1ca AF(F
+0001f205 hAF(F
+0001f228 LF F
+0001f234 boot_sdcc_hotplug.c
+0001f296  C)C
+0001f2c1 F3FQFHF
+0001f486 2F@iP
+0001f4af 5X@i@
+0001f4bf 5X@i@
+0001f668 AhAE?
+0001f6a7  iFq%
+0001f6df "Ch[j
+0001f6f8 @RCh
+0001f70c AhIi
+0001f723 F@H,FiF
+0001f81e AhIi
+0001f847 F@H,FiF
+0001f942 AhIi
+0001f96b F@H,FiF
+0001fa66 AhIi
+0001faf1 "8F\!
+0001fafb FYF@F
+0001fb18 E@N@5CO
+0001fb4c EC!hh
+0001fbdc  iYF#j
+0001fbfa /FBF9F
+0001fc18 EFI PART
+0001fc7d FIh_
+0001fcaf !XxL
+0001fce6 py2y
+0001fd24 #F(F
+0001fd54 V,:[>L
+0001ff25 0pGp
+000201ae Ax:)
+0002028d F&)o
+000202a1 )/2=4&,7= 
+000202b0 #======#
+000202f4 }ppGo
+000202fa |ppG
+0002030b 8pGo
+00020337 Mhx@
+0002037c fs_ext_hfat.c
+00020450 jFHF
+00020463 F>C(
+000204e9 a b`b
+000204f3 b)l!cO
+00020518 hl!F`d
+00020528 %sp%lu
+000205ca xl1Fpd
+000205d8 %sp%lu
+0002062f v&v`v
+00020635 a b`b
+00020640  chl`c
+00020654 %sh%d
+0002069e  v(x`vhx
+000206ad h cO
+000206d4 pl!F`d
+000206e4 %s%c%lu
+00020720 &0:< x 
+00020729 hY!"
+000207a5   pp
+000207b8 fs_hotplug_dev_state.c
+000207e0 `i!F
+00020864 boot_sdcc_hotplug.c
+000208f0 boot_sdcc_hotplug.c
+0002093d `pGPh
+00020943 DP`pG
+00020a54 lb(F
+00020ab8 :FIF
+00020ae0 AF8F
+00020af8 9F F
+00020c6f % F)F|
+00020c7c boot_sdcc_hotplug.c
+00020ca1  pGO
+00020ceb !#FjF
+00020cff !#FjF
+00020d64  ! F
+00020da6 (` F
+00020dac p@ !
+00020e1c fs_hotplug.c
+00020e51 '-H@
+00020e8c 0F/p
+00020ef2 1Fob
+00020f7f  pGO
+00020f97 FpGp
+00020fd7 FpGO
+0002107e hl@x
+000210c4 hh>F`c
+000210d1 chl@j d0F
+0002111f c@j d(Fp
+0002118c fs_hotplug_iter.c
+00021283   r`z
+000212ba  `(F
+000212cf  pGO
+000212f0 ar F
+00021348 (x v(y`v
+000213d5 r(x v(y`v
+0002140a  x/(
+0002142e `x/(
+0002145e 2\h*
+0002146a Rx0:
+00021472 0DGx0?
+00021482 `l:FiF
+000214b8  l)F
+000214d1 `ha F
+00021502 ,09F
+00021590 L! F
+000215dc fs_hotplug_partition.c
+00021630 (` F
+00021636 p@L!
+00021644 fs_hotplug_partition.c
+00021676 1F(F
+00021685 !2F(F
+000216b8 extfs
+000216c0 /mmc1
+0002171b Hp!C
+0002172a AF(F
+00021758 fs_hotplug_poll.c
+00021830 fs_hotplug_poll.c
+0002187d h#a@h
+00021900 boot_sdcc_hotplug.c
+0002194a p"9FKF
+0002196c e")F3F
+00021a17 JRhJCd!
+00021a38 N@s?
+00021a48 Mb@?
+00021b27  pG@
+00021b45  pG@
+00021b91 $ Fp
+00021ba8 .M(`0
+00021bd0 %H=!
+00021c45 "iF00
+00021cb8 gcc_spmi_ser_clk
+00021ccc gcc_spmi_ahb_clk
+00021cfa *FAFN
+00021d54 JF!D.
+00021d92 BFIFd
+00021e9f !;FHF
+00021ee4 :FYF D
+00021f16 ;FZF
+00021f48 IFPF
+00021f54 HFd)
+00022010 1FdE
+00022031  #,o
+00022129  pG0
+0002214f !nF@
+00022185 "1F(F
+000221c0 chkcode
+00022240 bootwork
+0002224f _mL x
+0002228c SPP0
+00022295 F\L@
+000222b6 0Fe`
+000222dd 2a`x
+00022366 @!'Hg
+00022378 D"$H
+000223fc 8!HF
+0002246c Start write protect set
+00022484 End write protect set
+00022531 D)hA
+0002253a pC8`
+00022544 PrimaryGPT
+000225fc AFHF
+0002268c WPG_SIZE is 0x%X sectors. 
+000226a8 LastWpgSec is 0x%X . 
+000226c0 START Get Write-Protect-Status.
+000226e0 Status is %02X . 
+000226f4 eMMC is Write-Protected!!
+00022710 END Get Write-Protect-Status.
+00022730 eMMC is not Write-Protected.
+000227e1 "iF F
+00022830 /mmc1/SDDLFLAG
+00022840 SDLCRCONTransition to the SDDL mode by SDL_CRCON_CODE.
+00022878 RCOFTransition to the SDDL mode by SDL_CRCOF_CODE.
+000229c5 FmF1F@
+000229d7  3F*F
+000229e2 1F8F
+000229fe 2F)F8F
+00022a1d !nF@
+00022a4b "1F(F
+00022aa8 Transition to the SDDL mode by DNAND flasgs.
+00022ad8 LDDSCRCNFFOP-
+00022c22 @!#hj
+00022c58 all_reasons: -------- --------
+00022c78 pon_reason : 00800000(KC_WARM_RESET_REASON_KPDPWR_N)
+00022cb0 all_reasons: %08X %08X
+00022cc8 KC_WARM_RESET_REASON_PS_HOLD
+00022ce8 KC_PON_REASON_HARD_RESET
+00022d04 KC_WARM_RESET_REASON_PMIC_WD
+00022d24 KC_WARM_RESET_REASON_SOFT
+00022d40 KC_PON_REASON_SMPL
+00022d54 KC_PON_REASON_RTC
+00022d68 KC_PON_REASON_CBLPWR_N
+00022d80 KC_PON_REASON_DC_CHG
+00022d98 KC_PON_REASON_USB_CHG
+00022db0 KC_PON_REASON_KPDPWR_N
+00022dc8 Unknown
+00022dd0 pon_reason : %08X(%s)
+00022e9c RAMDMPSDcheck_dump_flag:TRUE
+00022ee4 ERR!check_reset_flag:abnormal reset
+00022f08 check_reset_flag:normal reset
+00022f43 $iF F
+00022f78 ramdump_pwrkey_reset_check:TRUE
+00022fb0 ERR!p
+00022fbb F0h 
+00022fdf $*06=BHNTZ`f
+00023059 I0h(
+00023087 I0h 1
+00023093 I0h01
+0002309f I0h81
+000230ab I0h@1
+000230d3 H{!C
+000230f0 smem_ext.c
+00023105 !nF@
+00023141 "1F(F
+0002316c DENTAL PLAN!
+0002320b `BiB
+000232ba x!hF
+0002339c i@x@
+000234e4 kFJA
+0002355f  )FM
+0002358a  F)F
+000235e4 "F+F8FIF
+00023628 phPE
+0002362f  0wT
+0002368c phPE
+000236b0 MFqiS
+000236ed FaF"F
+00023707 FaF"F
+00023739 i,CD
+0002379b C>CF
+00023810 BFXF
+0002394f CYFm
+00023a43 %JFQF F
+00023a52 JFQF F
+00023b66 lF:F
+00023ba2 *FIFXF
+00023c46 YFPF
+00023c5e YFPF
+00023c80 YFPF
+00023c8a YFPF
+00023d1e  z(B
+00023d54 SPMI Error: ISR - Invalid channel: %d
+00023d89  pGo
+00023da1 `AaD
+00023dc1  pGo
+00023ddd  pGo
+00023e67 GpGo
+00023eed  pGp
+00023f5e Adbh
+00023f6b e"iBe "(
+00023f78 `khb
+00023f83 b l(c`lhc h(`
+00023f97 c m(d`mhd
+00023fa7 d n(e`nhe(l
+00024001 h "Al
+00024045 cajid
+00024051 d!k)e
+00024077 60Fp
+0002411e &FGFO
+00024181 iHF1F
+00024194 ^F\F
+00024211 P6hEC
+00024320 DLOAD key is pushed
+00024334 USB D+ line is grounded
+000243dc ,F Fp
+00024517 LKj!F
+0002453e AhIi
+00024579 !!p8
+000245c0 In %s,result = %d line = %d failed
+00024616 Ix0\
+00024682 Ix0\
+000247a8 ByKy
+000247f7 i;,c
+000247fc Ei;-`
+000248e3  pGp
+00024975 `3h\
+00024a17 `#`0
+00024b2c (` F
+00024b92 jF F
+00024bd2 !h)`"h
+00024c42 jF)F
+00024e21  pGChHh
+00024e41 "(p0F
+00024e4d "hF)
+00024e8c iF0F
+00024f32 iF@F
+00025010 )n(k
+000250c2 )FhF
+000250f8 )FhF
+00025106 BFhF
+00025155 ")FhF
+000251a5 $ Fk
+00025239 "0F{9
+00025249 "0Fu9
+00025275 "0Fo9
+000257d9 "iF F
+000257ed "1FhF
+00025858  `(F
+000259a1 $ Fl
+00025a95 "iF0F
+00025ae8 )FhF
+00025af3 $ F>
+00025b39 "AFhF
+00025b45 "1F@F
+00025b6d "1FhF
+00025b79 ")F0F
+00025b84 iF8F
+00025bad %(F>
+00025bb7 "hF!
+00025bea (hjF9F
+00025d34 battery good, boot up
+00025da0 boot up
+00025da8 smb deinit
+00025e08 Set AC mode and set to 1350ma
+00025e36 ;N:ML6
+00025eb3  hq(
+00025f28 error in charger detectiong
+00025f44 unknown-->shutdown
+00025f58 Couldn't get smb_hw_info, skip enum and smb config
+00025f98 Float
+00025fa0 boot but no charger, shutdown
+00026020 Set AC mode and set to 1350ma
+00026040 Internal charger
+00026089 q!F@F
+00026178 *F1FHF
+00026230 Set USB100 mode
+0002629d I CL1
+000262a8 -->hw ATC
+0002630c Set AC mode and set to 1350ma
+00026374 VBATT
+0002639f $ Fp
+000263c7 $ Fp
+000263ef $ Fp
+00026472 Q`T:
+0002647f !!p8
+000264ad !jF0F
+000264db  (p F|
+000264f4 bx"p
+000264f9 xbpIh
+000265a0 --> Charge init
+000265bf pHpH`A
+0002664c 0q0y`
+000266b4 Set USB500 mode
+000266c4 Enum fail-->HW ATC
+000266d8 Disconnected during enum
+000266f4 ===== enum success =====
+0002675d !;F2F
+00026769 !;F2F
+00026799 $ Fp
+000267c9 F Fp
+000267f1 $ Fp
+00026821 F Fp
+00026849 $ Fp
+00026871 F Fp
+00026899 F Fp
+000268c9 F Fp
+000268f1 $ Fp
+00026954 shut down
+00026964 smb deinit and shutdown
+0002697c smb deinit end
+0002698c qhsusb_al_chg_deinit
+000269c3 $ Fp
+000269fa 4 iF
+00026a6a ;hI!$
+00026a76 ;hM!!
+00026a82 ;hQ!
+00026a8e ;hV!
+00026aca ;hr!
+00026ae0 ;hx!
+00026b00 pm_clk_driver.c
+00026b43 MH`0
+00026b4a +h?!
+00026b56 +h<!
+00026b62 !F@F
+00026b7a +hB!
+00026b94 pm_coincell_driver.c
+00026c39 F*F`F
+00026c45 $ F>
+00026c63 $ F>
+00026c7c !x)@!pp
+00026cb9 $ F8
+00026cdb FQFHF
+00026d39 7(h@
+00026d41  +F:F
+00026d50 (hjF
+00026e5a #F2F
+00026eb4 pm_device_init, WARNING - CHIPINFO is NOT MSM8909
+00026ee8 pm_device_init, TEST - MSM8909 detected
+00026f10 pm_device_init, ERROR DALAttach Failed
+00026f38 pm_device_init, ERROR DALPlatform Failed
+00026f64 /boot/pm8916
+00026f74 pm_device_init, INFO - PM8916 is selected
+00026fa0 /boot/pm8909
+00026fb0 pm_device_init, INFO - PM8909 is selected
+00026fe0 pm_sbl_boot.c
+00027025  pGp
+0002704d # F*
+0002705b `hi a
+0002706b ahj b
+000270c3 `BhJ`
+00027184 Error during device attach
+000271a0 Error during get platinfo
+000271f1 MH`8
+000271fa +hA!
+00027206 +h>!
+0002722e +hD!
+00027248 pm_gpio_driver.c
+00027287 MH`X
+000272a4 +h>!
+000272b0 +hA!
+000272c4 pm_ibb_driver.c
+000272ff MH`X
+0002731c +h@!
+00027328 +hC!
+0002733c pm_lab_driver.c
+000273f6 0p0x
+00027409 #jF9F
+00027420 0p0x
+00027433 #jF9F
+0002744a 0p F
+00027629 ";FAF
+00027866 F2h=
+000278fd MH`8
+00027906 +h@!
+00027912 +h=!
+0002793a +hC!
+00027954 pm_lbc_driver.c
+00027985 FRNC
+000279bc 3hO!D
+000279c8 3hL!A
+00027a1c 3hj!,
+00027a28 3hT!)
+00027a40 3hp!#
+00027a5a 3hv!
+00027ad4 pm_ldo_driver.c
+00027af1  pGL
+00027b14 LJJJJJJJGGG
+00027bca LJJJJJJJGGG
+00027c72 +F"F
+00027d98 pm_app_led.c
+00027dfc *F!F0F
+00027e14 pm_app_led.c
+00027e37 L x(
+00027e45   p`h
+00027ee1 MH`8
+00027eea +h?!
+00027ef6 +h<!
+00027f1e +hB!
+00027f38 pm_lpg_driver.c
+00027f55  pGh
+000280cf F h+
+00028184 pm_utils.c
+000281c7 Caa@
+000281cc %0`iP
+00028219 C`aA
+0002821e %``i8C`a
+000282a9 ";FAF
+000282c8 1FPF
+0002834b ";FAF
+0002835d " hSFIF
+0002836e 1FXF
+000283b9 F8H8N
+000283d6   iF
+000283ee -MH`8
+000283f8 +h>!*
+00028404 +h;!'
+00028442 +hB!
+0002844e +hE!
+000284a8 pm_mpp_driver.c
+0002862f MH`8
+00028638 +hB!
+00028644 +h?!
+0002866c +hE!
+00028684 pm_pbs_client_driver.c
+0002872d !jF F
+00028952 `a@F
+000289ca YF@F
+000289ee YF@F
+00028a34 ^FYF@F
+00028a84 `a@F
+00028af0 PM_PBS_INFO
+00028b0b F,FO
+00028b4a :F1F@F
+00028c08 PBS_GET:%d:0x%X
+00028c44 ?8|(
+00028c6c rf9F
+00028cef "#F@
+00028e1b #jF@
+00028e25 #jF@
+00028e37 #jF@
+00028e51 !!p|
+00028e99 55555
+00028f26 `H@0
+00028f3a [Ht8
+00028f59 F0F@1
+00028f72 MLR<
+00028f78 KLB<
+00028f7e JL2<
+00028f84 HL"<
+00029054 ++++++
+0002913b #jF@
+0002915d !!p8
+000291bf MH`X
+000291dc +h=!
+000291e8 +h@!
+000291fc pm_pwm_driver.c
+00029282 8`(F
+000292a0 NNNNNNNN$'N3NA!*N=NN
+000292b5 NNN-
+0002935a )F0F
+00029365 FiF 
+00029376 :FiFHF
+000293cd MH`8
+000293d6 +h>!
+000293e2 +h;!
+0002940a +hA!
+00029424 pm_rgb_driver.c
+00029478  h9F
+00029555 "1FHF
+00029588 1FHF
+00029595 "1FHF
+000295a3 "1FHF
+000295b1 !CF"FHF
+000296c6 bx x
+000297f0 'H<!
+00029828 PM_SET_VAL:Start
+0002983c PM_SET_VAL:End
+0002984c PASS:%d,0x%X,set:0x%X,get:0x%X
+0002986c VIOLATION:%d,0x%X,set:0x%X,get:0x%X
+00029898 PBS:%d:0x%X,0x%X
+000298ac PM_SET_VAL:Skip
+000299f6 ( Aj
+00029a7c In %s,result = %d line = %d failed
+00029acd '@hB}
+00029af1 h@hB}
+00029b40 In %s,result = %d line = %d failed
+00029b73 F5F8x
+00029bb3 h@hA|
+00029c3d !@hB{
+00029c4d !@hB{
+00029c88 In %s,result = %d line = %d failed
+00029cdc @w9D
+00029f25 F h #
+00029f8b %d$d<2"
+00029fe5 %2$2<
+0002a017 F@hC
+0002a0cb F@hB
+0002a1a5 MH`8
+0002a1ae +hA!
+0002a1ba +h>!
+0002a1e2 +hD!
+0002a1fc pm_smbb_driver.c
+0002a21d  pG8
+0002a2e8 ;h}!i
+0002a494 pm_smps_driver.c
+0002a54c $I F
+0002a590 /boot/pm8994
+0002a5a0 /boot/pmd9x45
+0002a5b0 /boot/pm8916
+0002a5c0 /boot/pm8909
+0002a5d0 /boot/pm8950
+0002a5e4 PMIC:  Initialization failed hProp_target handle retrieval!
+0002a620 /boot/pmic/common
+0002a634 PMIC:  Initialization failed hProp_common handle retrieval!
+0002a694 !qaq
+0002a6d6 `q4F
+0002a70c +hR!
+0002a718 }"kF
+0002a726 +hV!
+0002a744 +h[!
+0002a75a 1F(F
+0002a770 pm_target_information.c
+0002a7e4 :HFF
+0002a81a QF0F
+0002a856 YFh`
+0002a88c $`p8P
+0002a922 +hB!
+0002a92e +h<!
+0002a93a +h?!
+0002a95e +hF!
+0002a978 pm_vib_driver.c
+0002a995 F<NC
+0002a9ca 3hD!/
+0002a9d6 3hA!,
+0002aa22 3h\!
+0002aa2e 3hI!
+0002aa3a 3hN!
+0002aa54 3hb!
+0002aa8c pm_vs_driver.c
+0002aac7 MH`X
+0002aae4 +hB!
+0002aaf0 +hF!
+0002ab04 pm_wled_driver.c
+0002abe0 2FaF
+0002ac14 fs_hotplug_parser.c
+0002ac70 3F:F F)F
+0002ac80 :F F)F
+0002ac9a Ix@x
+0002acb3 G/N0h
+0002acce "F;F
+0002acf7 $HF 
+0002ad0e <F@F
+0002ad28 RFAFHF
+0002ad7c DNAND
+0002adc8  !8F
+0002adfb P8a8i
+0002ae03 Pxaxi
+0002ae71 `8axa
+0002ae77 a=`xh@
+0002ae97 !:FhF
+0002aea1 "hF,
+0002aeba &N "
+0002aec2  61F
+0002aeca "I0"
+0002af3a :FiFL
+0002af58 QA_LOG_MAGIC
+0002af6c KERNEL
+0002af74 KERNEL PANIC
+0002afdc  "iF
+0002b00f  pGO
+0002b01f  !F*x
+0002b03d F Fp
+0002b059 F1F.a
+0002b0c4 haHF
+0002b131 anq.qhx
+0002b163  (pnp
+0002b1fd !"F  
+0002b206 !F0F
+0002b225 L 4 q
+0002b261 !ApL
+0002b285  *F)F
+0002b291 &WO@
+0002b2b9  8p~p
+0002b46f p `O
+0002b4b7 F:F9F
+0002b4cc 1F@F
+0002b504 !h@F
+0002b511 !7q!`
+0002b5b5  %F"F!F
+0002b6b4 ZjO@>C
+0002b6bb hW@>C
+0002b711 qpGT
+0002b77a l0Ah
+0002b7a4 (P)F
+0002b7bd e!Fdg
+0002b81c d! Ffb
+0002b8ac  Feb
+0002b8ea yhIy
+0002ba0b a&@-
+0002ba63 !A`Aj
+0002bb69 #0FE"
+0002bb97 #0FA"
+0002bc9c pGpGp
+0002bd95 M(n 
+0002bda0 (f F
+0002be14 HppG
+0002be35  pG-
+0002be4c DA1O`
+0002bf3d HAppG
+0002bf6d `pG@
+0002bf91 $)F"F0F
+0002bfaf $)F"F0F
+0002c05d `S`O
+0002c0dc :F)F@F
+0002c0ff aa`>
+0002c264 A @!
+0002c37a ]Od7
+0002c3d2 HH(0
+0002c406 ;K(;
+0002c41d %M`6J
+0002c4c5 x!tea
+0002c51c  FAh
+0002c5f9 )*FMEO
+0002c60d HJFAF
+0002c635 H*FAF
+0002c743 Ofhv
+0002c748 f`%h
+0002c7a8 QURB
+0002c7e9 F Fd
+0002c811 F Fd
+0002c89f $ F8
+0002c8b5  pG-
+0002c946 6HiF
+0002c964 (h@j
+0002c974 !h@F
+0002c9b3  @m@
+0002c9ca  hAF
+0002c9d8 QSEE Execution, Start
+0002c9f0 QSEE Execution, Delta
+0002ca10 sbl1_config.c
+0002ca2e *L*M
+0002ca38   )F`"
+0002ca4a $I "
+0002ca58  "!F
+0002cb04 /dev/icbcfg/boot
+0002cb19  pG@i
+0002cb21  pGp
+0002cbd1  pGo
+0002cc9d $ Fp
+0002cca4 KERNEL
+0002ccac MODEM
+0002ccb4 PRONTO
+0002ccbc ADSP
+0002ccc4 VENUS
+0002cccc ANDROID
+0002ccd4 UNKNOWN
+0002cd1c hard reset after saving resetlog 
+0002cd73 +ZEO
+0002cd8e ZFiFHF
+0002cda0 ZFQFHF
+0002cdb3 \2T@
+0002ce02 (h D(``
+0002ce2b "nF1T@
+0002ce40 "F)FHF
+0002ce5a )\1T@
+0002ce6b \rTI
+0002ce74 RFiFHF
+0002ceba (h D(``
+0002cf3c KC ERROR
+0002cf48 ResetLog save, START
+0002cf68 ResetLog save, END
+0002cfe9 y "HF 1
+0002cff9 x0"@F@1
+0002d004 )o@"
+0002d018 rI@"
+0002d026 sI "
+0002d058 CF9F
+0002d07d FqI:F
+0002d1ac 9F `hh``
+0002d1bb `(i ahi`aO
+0002d1ec v3.0.0
+0002d1f8 ResetLog: crash system=%s kind=%s index=%d
+0002d228 ResetLog: crash time=%s
+0002d2a8 sbl1_config.c
+0002d2c3 F2F(F
+0002d32b !2F(F
+0002d35f !2F(F
+0002d3e8 SBL1, End
+0002d3f4 SBL1, Delta
+0002d438 sbl1_mc.c
+0002d4f1 #*I"
+0002d530 sbl1_ddr_init
+0002d540 /dev/icbcfg/boot
+0002d554 pm_driver_init, Start
+0002d570 sbl1_hw.c
+0002d57c pm_driver_init, Delta
+0002d5a0 BIMC_S_DDR0_SHKE_PERIODIC_MRR = 0x%08x
+0002d5ed F1LC
+0002d5fc .N0F
+0002d636 8"iF
+0002d698 sbl1_ddr_set_params, Start
+0002d6bc sbl1_hw.c
+0002d6c8 cpr_init, Start
+0002d6d8 cpr_init, Delta
+0002d6e8 Pre_DDR_clock_init, Start
+0002d704 Pre_DDR_clock_init, Delta
+0002d720 /dev/icbcfg/boot
+0002d734 sbl1_ddr_set_params, Delta
+0002d7c0 Start write protect clr
+0002d7d8 Enter boot Sahara
+0002d808 sbl1_efs_handle_cookies, Start
+0002d828 sbl1_efs_handle_cookies, Delta
+0002d86c sbl1_hw.c
+0002d8ec sbl1_hw.c
+0002d8f8 pm_device_init, Start
+0002d910 pm_device_init, Delta
+0002d9ac sbl1_hw.c
+0002d9b8 clock_init, Start
+0002d9cc clock_init, Delta
+0002da14 #xd!
+0002db3c sbl1_hw.c
+0002db83 0"FAF
+0002db8f "#FAF
+0002db9c "FAF
+0002dbd4 sbl1_mc.c
+0002dc1c $L%H
+0002dc98 Image Load, Start
+0002dcbc (%d Bytes)
+0002dcc8 SEC Image Loaded, Delta
+0002dce0 sbl1_mc.c
+0002dd18 GHHI
+0002dd59 #B">
+0002dd70 <I3H
+0002ddc6 )H)I
+0002de3c GBDS`
+0002de48 sbl1_mc.c
+0002de58 SBL1, Start
+0002ded4 sbl1_mc.c
+0002df55 # J I@j
+0002df73 HHb h
+0002df9d K*F!F0F
+0002dff8 sbl1_mc.c
+0002e00f HT"!F
+0002e025 `(`FabiBb
+0002e038 !kP"
+0002e056  h)h
+0002e090 sbl1_mc.c
+0002e0d4 sbl1_mc.c
+0002e108 sbl1_mc.c
+0002e15d hi`)F
+0002e1b8 sbl1_mc.c
+0002e224 sbl1_config.c
+0002e2a8 sbl1_wait_for_ddr_training, Start
+0002e2cc sbl1_wait_for_ddr_training, Delta
+0002e2f4 sbl1_hw.c
+0002e358  RRE
+0002e51c sbl1_sahara.c
+0002e5f0 sbl1_sahara.c
+0002e617 H,`8
+0002e668 @jpG@ipG( pG
+0002e689 HpGl
+0002e6a8 sbl1_sahara.c
+0002e734 sbl1_sahara.c
+0002e770 sbl1_sahara.c
+0002e7a1  pG\
+0002e7ee 9F0F
+0002e904   pG
+0002e9ee 4O h
+0002e9f8 !F(F
+0002ea8a  h4(
+0002eab4 (hiF
+0002ebda AC8F
+0002ec2a eb(I hQ
+0002ec40  z5F
+0002ed1b FX!MFhF
+0002ed2a wI F
+0002ed36 tHiF
+0002eda2 ZI F
+0002ee4a 2I@FQ
+0002ee56 @BJ`
+0002ee80 %I F
+0002eea0 HC b
+0002eee1 k%jiC
+0002ef68  p*z
+0002ef74 "F(F
+0002ef93 ~a~@
+0002efb6 "F(F
+0002efcb p qHh"r
+0002efdb @ ap
+0002f007 "CyB
+0002f021 zBzB
+0002f034 ) B|
+0002f046   Jw
+0002f058 0 Ju
+0002f070 9 Jt
+0002f088 > Js
+0002f0a0 B Jr
+0002f0ac E J`
+0002f0b7 "J`CxB
+0002f16c Jp@x
+0002f2f9 F@z.h
+0002f307 I0FQ
+0002f322 /q'rgr
+0002f3fe iF h
+0002f408 IF F
+0002f44c RF0F
+0002f45a  hiF
+0002f478 RF0F
+0002f488  hiF
+0002f492 RF0F
+0002f554 #I(F
+0002f560 !I(F
+0002f5a6 (jij
+0002f5ad pHCiF
+0002f5fa iFMF@F
+0002f625 `iF@F
+0002f67a /MNFiF
+0002f6a9 piF@F
+0002f6dc iF@F
+0002f7f2 (!hF
+0002f7fc jF F
+0002f84e _`(F
+0002f85f @`bI
+0002fa16 iF F
+0002fa3a $ iF
+0002fa4a & iF
+0002faa6 ,O FW
+0002fb9d #iF F
+0002fc02 @! F
+0002fc24  phj
+0002fc70  bhk
+0002fc9c !F0F
+0002fcaa iF0F
+0002fcbf j`a0F
+0002fce8 :L x 
+0002fcfb (0F1
+0002fd16 AF0F
+0002fd40  r v
+0002fd8d I0FQ
+0002fdba  a'r
+0002fde5 F/h8F
+0002fe02 AF8F
+0002fe20 (y r
+0002fe28  z v 
+0002fe36  a0F
+0002fe51  (`h`0F
+0002fede `jhC
+0002fee5  3F:FiF
+0002fefb  pG0
+0002ffc2 `jhC
+0002ffc8 3F:F F
+0002ffe5  pG0
+00030061 p(yO
+000300b7 O5FW
+000300f0 @aA`(F
+0003010c MF&`
+00030300 CF:F1F(F
+00030386 1F(F
+000303af I(FQ
+0003041d P.`/q
+0003046b F F/
+0003047e %0@"
+000304b2 9h))
+000304d8 8b0F
+0003052e jF!F8F
+000305be 0` Fp
+000305fc G` F
+00030666 4J F
+00030676 0HiF
+000306a8 #H@!
+000306b0 $!hF
+000306b8 !H@#
+000307a0 )F F
+0003081c (h5(
+00030836 iFhh
+00030893   `A
+00030994 P1HC
+0003099c %@`b
+000309dd $ Fp
+00030b0c jF)F8F
+00030c28 qH(`
+00030c3a 9F0F
+00030cff 2X@Q@
+00030dec BSBP
+00030e88 8"hF
+00030ea4 CF2F9F
+00030ee9 "1FhF
+00030f62  ! F
+00030f6c 0`jF
+00031016 7v9F
+0003102c #i2F6
+00031040 2F)F
+00031048 )FHF
+00031058 #i2F6
+000310f7  QF3F"F
+00031148 x3*FPF
+0003119a KF*F
+000311f6 iF0F
+00031222  `(F
+00031283  pG8
+0003130f !1`!h
+0003132c 7`'`/`
+00031338 !`*h
+00031355  pG-
+0003148c !h)`p
+000314ab & F1F
+000314d7 ")F 
+000314e6 1F F
+0003153c BSBP
+00031592  " F
+000315a2 !F8F
+000315b0 {P:F
+000315d0 !F8F
+000316d6 #F)FHF
+000317a6 KFBF!F
+00031804 KFBF
+00031864 KFBF
+0003188c Y KFBF!F
+00031908 O KFBF)F
+0003193c KFBF
+000319e1  pG-
+00031a5b 0;F*F!F
+00031b5b h@F*h
+00031e4f q:\O
+00031ee8 UNKNOWN
+00031ef0 reset-reason : watchdog bite
+00031f8c UNKNOWN
+00031f94 PWR KEY
+00031fa0 KC ERROR
+00032008 UNKNOWN
+00032010 HW WATCH DOG
+00032024 KC ERROR
+00032042 2FiFL
+00032051 "hF(
+000320d5 F phF
+000320e0 2FiFM
+000320f8 QA_LOG_MAGIC
+00032108 02.00
+0003213b p=F(
+00032398 7hyh
+000323d8 smem.c
+00032575 F0` F
+000325d6 0`xhAX
+00032606 1h)D
+0003267b L i@
+000326f4 smem.c
+00032709 D(`hh
+00032727 /IhT
+000327e9 hpG8
+00032814 SIII
+0003283c SIII
+00032875 "!`O
+0003288c SIII
+000328cf M!F(`
+000328d9 `,ah`
+000328eb L h@
+0003293f "kFU
+00032969 $!Fd
+00032a1b h*DA
+00032a25 %J`Bh
+00032a84 /core/mproc/smem
+00032a98 smem_toc_vers
+00032aa8 smem_partitions
+00032abc $TOC$PRTpGpGpG-
+00032af3 i=@(C
+00032b0d &  @
+00032cee KF1F(F
+00032d0f `IF@F
+00032d2a @!8F
+00032d4e !@"@
+00032d8b HpGo
+00032dc3 !3F(F
+00032dff I:F0F
+00032e0e "F(F
+00032e22 CF"F(F
+00032e48 DNAND
+00032e96 ]] -
+00032fcf $'F6
+000330ad aBkJa
+000330bf  pGp
+0003314e @x.(
+00033177 hahP
+0003326f ")F0F
+00033445 FpG-
+00033790 CDT version:%d,Platform ID:%d,Major ID:%d,Minor ID:%d,Subtype:%d
+000337f4 MR1=0x%x, MR2=0x%x, MR3=0x%x, MR4=0x%x, MR5=0x%x, MR6=0x%x, MR7=0x%x, MR8=0x%x
+00033894 QC_IMAGE_VERSION_STRING=BOOT.BF.3.1.2.C2-00016
+000338c3 IMAGE_VARIANT_STRING=DAASANAZA
+000338e2 OEM_IMAGE_VERSION_STRING=96578d527068
+00033908 OEM_IMAGE_UUID_STRING=Q_SENTINEL_{9B9BD131-7A79-488C-932D-5ECDE2E2498D}_20180712_0255
+0003395e 8909A-DAASANAZA-40000000
+00033978 boot_raw_partition_ramdump.c
+00033995 FIRST_BOOT_SUM_WAS_SAVED
+000339b0 /mmc1/delta.bin
+000339c0 /mmc1/sdupdate
+000339d0 (Feature not supported)
+00033afc CHIP_CLK_INDEX
+00033b0b CHIP_QUP_BASE_ADDR
+00033b1e CHIP_APPS_CLK_FREQ_KHZ
+00033b35 CHIP_GPIO_CONFIG_ARR
+00033b4a SW_ENABLE_INTERRUPTS
+00033b5f icb_config_data
+00033b6f num_channels
+00033b7c num_segments
+00033b89 map_ddr_region_count
+00033b9e map_ddr_regions
+00033bae bimc_hal_info
+00033bbc channel_map
+00033bc8 safe_reset_seg
+00033bd7 pmic_arb_base_addr
+00033bea owner
+00033bf0 UartMainPortPhy
+00033c00 GpioRxData
+00033c0b GpioTxData
+00033c16 GpioRfrN
+00033c1f GpioCtsN
+00033c28 UartBase
+00033c31 IsLoopback
+00033c3c BitRate
+00033c44 ClockIdIndex
+00033c51 DalEnv
+00033c58 TargetCfg
+00033c62 VADC_BSP
+00033c6b ADC_BOOT_BSP
+00033c78 TSENS_BOOT_BSP
+00033c87 BOOT_TEMP_CHECK_BSP
+00033c9b smem_toc_vers
+00033ca9 smem_partitions
+00033cb9 DEFAULT_FREQUENCY
+00033ccb QTIMER_BASE
+00033cd7 QTIMER_FRAME
+00033ce4 QTIMER_AC_BASE
+00033cf3 ChipIdOverride
+00033d02 HWREVNUM_PHYS_ADDR
+00033d15 HWREVNUM_OFFSET
+00033d25 PARTNUM_BMSK
+00033d32 PARTNUM_SHFT
+00033d3f VERSION_ID_BMSK
+00033d4f VERSION_ID_SHFT
+00033d5f QUALCOMM_MFG_ID_BMSK
+00033d74 QUALCOMM_MFG_ID_SHFT
+00033d89 SOC_HW_VERSION_PHYS_ADDR
+00033da2 SOC_HW_VERSION_OFFSET
+00033db8 MAJOR_VERSION_BMSK
+00033dcb MAJOR_VERSION_SHFT
+00033dde MINOR_VERSION_BMSK
+00033df1 MINOR_VERSION_SHFT
+00033e04 FOUNDRY_PHYS_ADDR
+00033e16 FOUNDRY_OFFSET
+00033e25 FOUNDRY_BMSK
+00033e32 FOUNDRY_SHFT
+00033e3f SERIALNUM_OFFSET
+00033e50 SERIALNUM_BMSK
+00033e5f SERIALNUM_SHFT
+00033e6e tlmm_base
+00033e78 tlmm_offset
+00033e84 tlmm_total_gpio
+00033e94 tlmm_sleep
+00033e9f tlmm_ports
+00033eac /core/buses/uart/1
+000354d6  SHA1
+000354dc DEBUG
+000354e2 SW_ID
+000354e8 HW_ID
+000354ee SHA256
+0003555d CRASH_DUMP
+00035591 Q`omm
+00035cec fs_hotplug_api.c
+00035d60 No battery presence is detected
+000361bc PMIC:  Initialization failed to identify PMIC device!  PMIC Model listed as: %d.
+000365e0 oem_pm_smb_enable_volatile_access
+00036602 pm_smb_enable_volatile_access
+00036620 pm_smb_enable_aicl
+00036633 pm_smb_enable_charging
+0003664a pm_smb_set_icl_mode
+0003665e pm_smb_set_icl
+0003666d pm_smb_set_ibat_fast
+000369d9 %$%a%b%V%U%c%Q%W%]%\%[%
+000369f3 %4%,%
+000369fb %<%^%_%Z%T%i%f%`%P%l%g%h%d%e%Y%X%R%S%k%j%
+00036a50 )"a"
+00036a56 e"d" #!#
+00036b05  n;^
+00036bc5 Qkkbal
+00036cd3 i]Wb
+00036e13 9a&g
+00036e1c MGiI
+00036e21 wn>Jj
+00036e63 #.zf
+00036e71 +o*7
+00036ed2 |"HR
+00036ee9 %;#9VZ#
+00036f10 s4k$
+00036f4e F&nKv
+00036f67 'Jb1
+00036f84 =6$(
+00036f91 EE(h
+00036fc3 ) I9
+00037026 8-j+
+00037050 S}R.
+0003706d 't/>
+00037086 x0zlH
+000370ae ?1^E
+000370cd `42.
+00037123 4-qd5
+00037188 GZl8
+000371b0 cs+9
+000371c6 A:Z%q
+00037249 b{>)
+00037271 K<?X
+00037288 B c0
+000372a8 s2R"
+000372c4 b$C4 
+000372e4 S6r&
+0003736d >2.Q
+0003739d P%@Fpg`
+000373bf RwbVr
+000373dc ftGd$T
+000373fc Wfvv
+00037401 F4VL
+00037414 DXeH
+00037434 uJTZ7j
+00037457 ld\EL
+00037475 n6~UNt^
+000378bf US]CQ
+000378d2 ^(BM
+000378e1 kZ;&
+00037ba4 0123456789ABCDEF@0X
+00037bb8 0123456789abcdef@0x
+00037bdd QSEE Image Loaded, Delta
+00037bf6 APPSBL Image Loaded, Delta
+00037c11 RPM Image Loaded, Delta
+00037c29 OCIMEM
+00037c30 DATARAM.BIN
+00037c3c CODERAM.BIN
+00037c48 MSGRAM.BIN
+00037c53 OCIMEM.BIN
+00037c5e RPM MSG RAM region
+00037c71 RPM Data RAM region
+00037c85 RPM Code RAM region
+00037c99 PBL, Delta
+00037ca4 PBL, End
+00037cad PBL, Start
+00037cb8 bootable_media_detect_success, Start
+00037cdd auth_hash_seg_exit, Start
+00037cf7 auth_hash_seg_entry, Start
+00037d12 elf_loader_entry, Start
+00037d2a bootable_media_detect_entry, Start
+00037d4d elf_segs_hash_verify_entry, Start
+00037d6f PrimaryGPT
+00037d7a system
+00037d81 userdata
+00037d8a cache
+00037d90 sysprop
+00037d98 persist
+00037da0 /core/buses/uart/1
+00037db3 /core/buses/uart/2
+00037dc6 /boot/pm8916
+00037dd3 /boot/pm8909
+00037de0 DALDEVICEID_VADC
+00037df1 DALDEVICEID_SPMI_DEVICE
+00037e09 QAdc
+00037e0e QBootTempCheck
+00037e1d /core/mproc/smem
+00037e2e /boot/pmic/common
+00037e40 QTimer
+00037e47 QTsens
+00037e4e /dev/icbcfg/boot
+00037e5f /core/buses/uart
+00037e72 mmc1
+00037e77 sys_boot
+00037e80 boot_flash_trans_sdcc
+00037e96 boot_flash_trans_sdcc_factory
+00037eb4 boot_flash_dev_sdcc
+00037ec8 BATT_ID
+00037ed0 PA_THERM
+00037ed9 PMIC_THERM
+00037ee4 BATT_THERM
+00037eef VCOIN
+00037ef5 USB_IN
+00037efc CHG_TEMP
+00037f05 VPH_PWR
+00037f0d VBATT
+00037f13 XO_THERM_MV
+00037f1f VREF1
+00037f25 VREF2
+00037f33 MDM9240
+00037f3b MDM9340
+00037f43 MDM9640
+00037f4b MSM8952
+00037f53 MDM9245
+00037f5b MDM9645
+00037f63 APQ8016
+00037f6b MSM8116
+00037f73 MSM8216
+00037f7b MSM8616
+00037f83 MSM8916
+00037f8b APQ8036
+00037f93 MSM8236
+00037f9b MSM8636
+00037fa3 MSM8936
+00037fab APQ8056
+00037fb3 MSM8956
+00037fbb APQ8076
+00037fc3 MSM8976
+00037fcb MSM8208
+00037fd3 APQ8009
+00037fdb MSM8209
+00037fe3 MDM9209
+00037feb MDM9309
+00037ff3 MSM8609
+00037ffb MDM9609
+00038003 MSM8909
+0003800b APQ8039
+00038013 MSM8939
+0003801b UNKNOWN
+00038023 /hdev/dev.null
+00038032 BDEV_DEVNULL_DRIVER
+00038046 BDEV_SD_DRIVER
+00038055 /hdev/sdc1
+00038060 /hdev/sdc2
+0003806b /hdev/sdc3
+00038076 /hdev/sdc4
+000388a3   @@ 0@@ @@B P
+000388b3  `@@ p@B 
+000388e1 A@ "
+000388eb  @A@ P
+000388f3  `A` pA@ 
+00038921 B@  B@ 0B@ @
+0003892f  PBb `
+00038963   C@ 0C@ @
+00038b48 0:RPM
+00038b5c 0:aboot
+00038b70 0:TZ
+0003965b Format: Log Type - Time(microsec) - Message - Optional Info
+00039697 Log Type: B - Since Boot(Power On Reset),  D - Delta,  S - Statistic
+000396dc  OVERFLOW
+0003da58 AT24C128C
+0003dbe0 AT24C128BN
+0003dd68 AT24C128BN
+0003e211  pGB
+0003e316 !h(F
+0003e31f G h)F
+0003e3dc boot_a53.c
+0003e437 Hx!C
+0003e464 boot_a53.c
+0003e4ec pGpGpG
+0003e589 D`h7F
+0003e592  #AF
+0003e5a9 P`` j 
+0003e5b5 P b j
+0003e5d2  #AF
+0003e5e9 P`` j 
+0003e5f5 P b j
+0003e635 O1F8F
+0003e651 O1F8F
+0003e65c 1F8F
+0003e6c3 0)I8D
+0003e6dd F1F(F
+0003e7c9 mLiB
+0003e7d7 C"CJaBn
+0003e8e5 k!lA
+0003e8f3 jakA
+0003e9f9 D5IE
+0003ea11 F9F0F
+0003ea8d u*hA
+0003eaa6 *`)iA
+0003eaae )a*nC
+0003eae4 2F)F F
+0003eb02 :F1F(F
+0003eb0c "F1F(F
+0003eb16 :F1F(F
+0003eb34 ;F2F)F F
+0003eb54 "F1F(F
+0003eb5e :F1F(F
+0003eb68 1F(F
+0003eb70 :F1F(F
+0003ec14 ghNH
+0003ec50 LP``
+0003ec69 P``:J
+0003ec77  JFAF
+0003ec81  JFAF
+0003ec91  KF*FAF
+0003ecb1  JFAF
+0003ecc0 g``jo
+0003ecc8 `b$H0D
+0003ece8 @p```h 
+0003ecf0 @p``
+0003ed1f  *FAF
+0003ed29  *FAF
+0003ed33  *FAF
+0003ee75 c"k"
+0003ee7b 2"c"l
+0003ee81 C2D"d
+0003ef18 bY K
+0003ef77 C0D d k@
+0003efc7 l(FaF
+0003f027 J)F0F
+0003f030 )F0F
+0003f038 )F0F
+0003f063 ?L0"
+0003f087 5&H X
+0003f0f3 0 c k 
+0003f0fb 0 c o
+0003f10c QFHF
+0003f17a 9F0F
+0003f3bb ")F8`
+0003f3cf  )F8`
+0003f3e3 @)F8`
+0003f3f7 `)F8`
+0003f45d PPPPP
+0003f496 #e"f
+0003f5b9 0yIB
+0003f5c2 (`vI
+0003f5d0 8`sK 3
+0003f5e8 mK03
+0003f62c #mCCX
+0003f6e1 `2h"
+0003f6e9 C0`}
+0003f787 `9h!
+0003f825 `pG 
+0003f844 "F1F8F
+0003f84e "F1F8F
+0003f8f9 bCF2F)F F
+0003f937 D`jo
+0003f946 `b jO
+0003f95e  b j
+0003f970 `b jO
+0003f988  b j@
+0003f9ab  2F?#AF
+0003f9bd %2F?#AFHF
+0003f9d4 ?#2FAFHF
+0003f9e8 `b`jo
+0003f9fe  jNI 
+0003fa07 C b j@
+0003fa14  jJI 
+0003fa1d C b j@
+0003fa32 `byn
+0003fa67 #2FAF
+0003fb23 p```jo
+0003fd2d 1HCB
+0003fdd1 C,@!C
+0003fe8d Y6L @B
+0003fee1 &0C=CB
+0003feef X4Cw
+0004001b %,F.F/F
+000400aa )I "
+0004010d h"Fhh
+0004015c boot_extern_ddr_interface.c
+000401c5 FpGpG
+00040221  "F1F
+0004028f  "F1F
+00040301  ;F"F1F
+0004036f  "F1F
+0004038d F8!hF
+000404e3 apGPi
+000404ea PapG
+00040503 F !hF
+00040533 ppm(
+0004056b p "iF@F
+0004057d H@hpG
+000405b6 0"iF F
+0004061d M,a(h@
+00040624 hh"F
+0004065f !)`am
+0004067f  0pp
+000406c2 1hGh)DKh
+000406e6 KmGm
+0004070a #FJF
+00040730 uDdE
+00040774 Interface %d: select ddr_paramas entry %d , manufacture_name %d
+000407b4 Interface %d: not found ddr_params in ddr_device_table
+000407f5 jpG$0"
+000407fd  pGp
+00040827 haa i
+00040889  pG-
+00040893 F%F F
+000408d7  :F!F
+000408ed !;F"F
+000408fd  :F)F
+0004095c mh%P[
+000409dd RDD$0"
+000409f2 *I(H
+000409f7 `*I)H
+000409fd `+I)H
+00040a03 `+I*H
+00040a0c q *IH`+H)I
+00040a22 A`(I
+00040a42 Aa$I
+00040a62 Ab I
+00040a8d IA`8!
+00040c28 K K t
+00040c30 K K x
+00040c70 d K 
+00040e00 pp00@
+00041018 P"" P
+00041090 K0K0t
+00041098 K0K0x
+000410b8 d K@

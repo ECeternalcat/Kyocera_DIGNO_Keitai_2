@@ -1,0 +1,2651 @@
+00001072 A]vw
+00001130 ycl@t
+0000114b 2Jr8
+00001180 ?G(\
+000011e1 California1&0$
+000011f6 Generated Test Attestation CA1
+0000121e SecTools1
+00001231 San Diego0
+0000123e 180409074339Z
+0000124d 380404074339Z0
+00001276 SecTools Test User1
+00001293 San Diego1
+000012a7 SecTools1
+000012ba California1"0 
+000012cf 01 0000000000000009 SW_ID1"0 
+000012f3 02 0000000000000000 HW_ID1
+00001317 04 0000 OEM_ID1
+00001330 05 000000A8 SW_SIZE1
+0000134e 06 0000 MODEL_ID1
+00001369 07 0001 SHA2561"0 
+00001382 03 0000000000000002 DEBUG0
+0000142f \`3SZ
+00001499 }c?R
+000014c0 z0x0:
+000014cb 3010/
+000014d5 )http://crl.qdst.com/crls/qctdevattest.crl0
+000015d5 l1,Q
+00001626 (4ia@
+00001689 Generated Test Root CA1
+000016aa San Diego1
+000016be SecTools1
+000016d1 California1
+000016e6 CDMA Technologies100.
+00001701 'General Use Test Key (for testing only)0
+0000172d 180409074339Z
+0000173c 380404074339Z0q1
+00001763 California1&0$
+00001778 Generated Test Attestation CA1
+000017a0 SecTools1
+000017b3 San Diego0
+00001801 PNGL2
+0000180e J)p!
+0000181c 5[AD
+00001838 fQ6a
+00001875 m%~l]
+000018c3 @$R&PJ
+000018e1 `0^0
+00001989 7Y]O
+000019bb +k/-{
+000019c8 8]+~
+000019fb j`s*
+00001a29 P}45
+00001a43 x5UP5
+00001a90 Generated Test Root CA1
+00001ab1 San Diego1
+00001ac5 SecTools1
+00001ad8 California1
+00001aed CDMA Technologies100.
+00001b08 'General Use Test Key (for testing only)0
+00001b34 180409074339Z
+00001b43 380404074339Z0
+00001b6b Generated Test Root CA1
+00001b8c San Diego1
+00001ba0 SecTools1
+00001bb3 California1
+00001bc8 CDMA Technologies100.
+00001be3 'General Use Test Key (for testing only)0
+00001c39 UQW93
+00001c5c 1!Q}^Y
+00001c67 Q5lE
+00001c6e .9ml
+00001cf1 m!Ev
+00001d30 <0:0
+00001e5a ? S!
+0002b4f3 H,.B
+0002b5bb D#.B
+0002df00 Montgomery multiplication for ARMv4, CRYPTOGAMS by <appro@openssl.org>
+00046860 SHA1 block transform for ARMv4, CRYPTOGAMS by <appro@openssl.org>
+0004691f vRQ>
+0004694e 8STs
+00046988 LwH'
+00047a58 SHA256 block transform for ARMv4, CRYPTOGAMS by <appro@openssl.org>
+00047af6 @ #!
+00047bd0 !1C "
+00049058 target_pause_for_battery_charge
+00049078 mmc init failed!
+0004908c ASSERT FAILED at (%s:%d): %s
+000490ac target/msm8909/init.c
+000490c8 Going down for shutdown.
+000490e4 reboot_device
+000490f4 Failed to halt pmic arbiter: %d
+00049118 Rebooting failed
+0004912c Platform type: %u is not supported
+00049150 WARN: Invalid input param
+0004916c WARN: Cannot get flash partition table
+00049194 WARN: Cannot get partition index for %s
+000491c0 root=
+000491c8 DEBUG: cmdline has root=
+000491e4  root=
+000491ec  root=/dev/mtdblock%d
+00049204 %s : pon_reason is %d cold_boot:%d
+0004922c Error: ssd partition not found
+0004924c Error: invalid ssd partition size
+00049270 Error: allocating memory for ssd buffer
+0004929c Error: cannot read data
+000492b8 target_init()
+000492c8 Error reading the partition table info
+000492f0 target/msm8909/meminfo.c
+0004930c smem_ram_ptable_init_v1()
+00049328 Failed to add secondary banks memory addresses
+00049358 %s: Failed to restore MDP security configs
+00049384 Not able to enable the pll
+000493a0 %s(%d)
+000493a8 none
+000493b0 Selected %s: Skip panel configuration
+000493d8 sim_video_panel
+000493e8 sim_cmd_panel
+000493f8 [disp]panel detected
+00049410 [disp]panel not detect
+00049428 target_panel_clock
+0004943c qup_blsp_i2c_init failed 
+00049458 target/msm8909/aboot_swic.c
+00049474 qup_i2c_xfer error %d
+0004948c swic_exit from aboot: I2C Write failure
+000494b8 swic_exit from aboot: I2C Read failure
+00049510 qcom,mdss_dsi_kc_jdi_fwvga_video
+00049534 dsi:0:
+0004953c qcom,mdss-dsi-panel
+00049550 DISPLAY_1
+000495ac platform_init()
+000495c0 platform/msm8909/platform.c
+000495dc (ptn_entry.start & (MB-1)) == 0
+000495fc usb_iface_clk
+0004960c failed to set usb_iface_clk ret = %d
+00049634 platform/msm8909/acpuclock.c
+00049654 usb_core_clk
+00049664 failed to set usb_core_clk ret = %d
+0004968c failed to set usb_iface_clk after async ret = %d
+000496c0 sdc%u_iface_clk
+000496d0 failed to set sdc1_iface_clk ret = %d
+000496f8 sdc%u_core_clk
+00049708 sdc frequency (%u) is not supported
+00049730 failed to set %s ret = %d
+0004974c uart%u_iface_clk
+00049760 uart%u_core_clk
+00049770 ce%u_src_clk
+00049780 failed to set ce%u_src_clk ret = %d
+000497a8 ce%u_core_clk
+000497b8 failed to set ce%u_core_clk ret = %d
+000497e0 ce%u_ahb_clk
+000497f0 failed to set ce%u_ahb_clk ret = %d
+00049818 ce%u_axi_clk
+00049828 failed to set ce%u_axi_clk ret = %d
+00049850 mdp_ahb_clk
+0004985c failed to set mdp_ahb_clk ret = %d
+00049880 mdss_mdp_clk_src
+00049894 failed to set mdp_clk_src ret = %d
+000498b8 mdss_vsync_clk
+000498c8 failed to set mdss vsync clk ret = %d
+000498f0 mdss_mdp_clk
+00049900 failed to set mdp_clk ret = %d
+00049920 mdss_axi_clk
+00049930 failed to set mdss_axi_clk ret = %d
+00049958 mdss_esc0_clk
+00049968 failed to set esc0_clk ret = %d
+0004998c Incorrect BLSP-%d or QUP-%d configuration
+000499b8 blsp1_qup5_ahb_iface_clk
+000499d4 Failed to enable %s clock
+000499f0 gcc_blsp1_qup5_i2c_apps_clk
+00049a0c Failed to get %s
+00049a20 Failed to enable %s
+00049a38 sdc1_iface_clk
+00049a48 sdc1_core_clk
+00049a58 sdc2_iface_clk
+00049a68 sdc2_core_clk
+00049a78 uart1_iface_clk
+00049a88 uart1_core_clk
+00049a98 ce1_core_clk
+00049aa8 ce1_src_clk
+00049ab4 blsp1_qup1_ahb_iface_clk
+00049ad0 gcc_blsp1_qup1_i2c_apps_clk_src
+00049af0 gcc_blsp1_qup1_i2c_apps_clk
+00049b0c blsp1_qup2_ahb_iface_clk
+00049b28 gcc_blsp1_qup2_i2c_apps_clk_src
+00049b48 gcc_blsp1_qup2_i2c_apps_clk
+00049b64 gcc_blsp1_qup5_i2c_apps_clk_src
+00049b84 vsync_clk_src
+00049b94 dsi_esc0_clk_src
+00049ba8 gcc_ce1_axi_clk
+00049bb8 gcc_ce1_ahb_clk
+00049bc8 gcc_ce1_clk
+00049bd4 ce1_clk_src
+00049be0 gcc_usb_hs_ahb_clk
+00049bf4 gcc_usb_hs_system_clk
+00049c0c gcc_blsp1_ahb_clk
+00049c20 gcc_blsp1_uart1_apps_clk
+00049c3c gcc_sdcc2_ahb_clk
+00049c50 gcc_sdcc2_apps_clk
+00049c64 sdc2_clk
+00049c70 gcc_sdcc1_ahb_clk
+00049c84 gcc_sdcc1_apps_clk
+00049c98 sdc1_clk
+00049ca4 gpll1_clk_src
+00049cb4 gpll0_clk_src
+00049cc4 cxo_clk_src
+00049cd0 Incorrect QUP id %d
+00049ce8 platform/msm8909/gpio.c
+00049d00 Incorrect BLSP id %d
+00049d18 HALT: reboot 
+00049d28 HALT: reboot_device failed
+00049d44 HALT: spinning forever...
+00049d60 LK: kc_smem_init ret error=NULL
+00049d84 ERROR: Unknown smem ram ptable version: %u
+00049db0 platform/msm_shared/smem_ptable.c
+00049dd4 Failed to read ptable hdr (%d)
+00049df4 smem_ptable.len <= SMEM_PTABLE_MAX_PARTS
+00049e20 Unknown ptable version (%d)
+00049e3c Failed to read ptable (%d)
+00049e58 smem ptable found: ver: %d len: %d
+00049e7c 0:APPS
+00049e84 ERROR: Wrong smem_ram_ptable version: %u
+00049eb0 NONE
+00049eb8 sbl1
+00049ec0 sbl2
+00049ec8 sbl3
+00049ed8 aboot
+00049ee0 boot
+00049ee8 modem_st1
+00049ef4 modem_st2
+00049f00 efs2
+00049f08 recovery
+00049f14 misc
+00049f1c GPT Header size is too small
+00049f3c GPT Header size is too large
+00049f5c Header crc mismatch crc_val = %u with crc_val_org = %u
+00049f94 GPT first usable LBA mismatch
+00049fb4 Invalid first_usable_lba
+00049fd0 Invalid last_usable_lba
+00049fec Invalid parition entry size
+0004a00c Invalid maximum partition count
+0004a030 Failed to Allocate memory to read partition table
+0004a064 Starting LBA mismatch
+0004a07c GPT: Could not read primary gpt from mmc
+0004a0a8 Partition entires crc mismatch crc_val= %u with crc_val_org= %u
+0004a0ec GPT: FAILED to write the partition entry array
+0004a11c MBR signature does not match.
+0004a13c Error allocating memory while reading partition table
+0004a174 Could not read partition from mmc
+0004a198 platform/msm_shared/partition_parser.c
+0004a1c0 partition_entries
+0004a1d4 MMC Boot: MBR read failed!
+0004a1f0 GPT: (WARNING) Primary signature invalid
+0004a21c card_size_sec > 0
+0004a230 GPT: Could not read backup gpt from mmc
+0004a25c GPT: Primary and backup signatures invalid
+0004a288 partition_count < NUM_PARTITIONS
+0004a2ac GPT: mmc read card failed reading partition entries.
+0004a2e4 MMC Boot: GPT read failed!
+0004a300 NULL partition
+0004a310 Failed to write mbr partition
+0004a330 Failed to write EBR block to sector 0x%X
+0004a35c Failed to re-read mbr partition.
+0004a380 GPT: Primary signature invalid cannot write GPT
+0004a3b4 GPT: Backup signature invalid cannot write GPT
+0004a3e4 Failed to erase the eMMC card
+0004a404 Failed to write Protective MBR
+0004a424 Failed to write GPT header
+0004a440 Failed to write GPT backup header
+0004a464 GPT: Could not write GPT Partition entries array
+0004a498 Re-reading the GPT Partition Table
+0004a4bc GPT: Partition Table written
+0004a4dc Re-Flash all the partitions
+0004a4fc Failed to write MBR block to mmc.
+0004a520 MBR written to mmc successfully
+0004a544 Writing MBR partition
+0004a55c Writing GPT partition
+0004a574 Invalid partition name passed
+0004a594 Error unable to find partition : [%s]
+0004a5bc modem
+0004a5c8 system
+0004a5d0 userdata
+0004a5dc persist
+0004a5e4 cache
+0004a5ec tombstones
+0004a5f8 bad bs id: %u, max: %u
+0004a610 platform/msm_shared/boot_stats.c
+0004a6b5  n;^
+0004a775 Qkkbal
+0004a883 i]Wb
+0004a9c3 9a&g
+0004a9cc MGiI
+0004a9d1 wn>Jj
+0004aa13 #.zf
+0004aa21 +o*7
+0004aa33 -platform/msm_shared/rpm-smd.c
+0004aa54 *kdata
+0004aa5c Received ERROR ACK 
+0004aa74 smd_data
+0004aa80 Clock disable
+0004aa90 smd_write
+0004aa9c %s: DTR is off
+0004aaac %s: len is greater than fifo sz
+0004aad0 %s: channel is not in OPEN state 
+0004aaf4 platform/msm_shared/smd.c
+0004ab10 ch->port_info
+0004ab20 smd_channel_alloc_entry
+0004ab38 Waiting for the RPM to populate smd channel table
+0004ab6c ERROR reading smem channel alloc tbl
+0004ab94 Apps timed out waiting for RPM-->APPS channel entry
+0004abcc Channel alloc freed
+0004abe4 smd_read
+0004abf0 enabled watchdog
+0004ac04 disabled watchdog
+0004ac18 Error: sdhci reset failed for: %x
+0004ac3c Error: Invalid UHS mode: %x
+0004ac5c platform/msm_shared/sdhci.c
+0004ac78 Bus width is invalid: %u
+0004ac94 cmd->data.data_ptr
+0004aca8 IS_CACHE_LINE_ALIGNED(cmd->data.data_ptr)
+0004acd4 Error: CMD or DAT lines were never freed
+0004ad00 Invalid response type for the command
+0004ad28 Error allocating memory
+0004ad44 Error: Command never completed
+0004ad64 Error: Transfer never completed
+0004ad88 Error: Command timeout error
+0004ada8 Error: Command CRC error
+0004adc4 Error: CMD end bit error
+0004ade0 Error: Command Index error
+0004adfc Error: DATA time out error
+0004ae18 Error: DATA CRC error
+0004ae30 Error: DATA end bit error
+0004ae4c Error: Current limit error
+0004ae68 Error: Auto CMD12 error
+0004ae84 Error: ADMA error
+0004af58 sdhci_msm_init_dll
+0004af6c %s: Failed to get DLL lock: 0x%08x
+0004af90 %s: clk_out_en timed out: %08x
+0004afb0 Error: Calibration done in CDC status not set
+0004afe0 CDC error set during calibration: %x
+0004b008 Error: DLL lock for hs400 operation is not set
+0004b038 platform/msm_shared/sdhci_msm.c
+0004b058 tuning_data
+0004b064 Failed in selecting the tuning phase
+0004b08c Failed to get tuned phase
+0004b0e8 sdhci_msm_config_dll
+0004b1c0 CMD6 send failed
+0004b1d4 Get card status failed
+0004b1ec Switch cmd failed. Card not in tran state %x
+0004b21c Switch cmd failed. Switch Error.
+0004b240 Switch cmd failed
+0004b254 Failed Sending CMD55
+0004b26c Attempting to read or write beyond the Device capacity
+0004b2a4 The misaligned address did not match the block length used
+0004b2e0 The transferred bytes does not match the block length
+0004b318 Attempt to program a write protected block
+0004b344 Device error occurred, which is not related to the host command
+0004b388 A generic Device error
+0004b3a0 MMC card is not in TRAN state
+0004b3c0 Failed to send stop command
+0004b3e0 Switch cmd returned failure %d
+0004b400 Failure to set DDR mode for Card(RCA:%x)
+0004b42c Failure to set wide bus for Card(RCA:%x)
+0004b458 Tuning for hs200 failed
+0004b474 platform/msm_shared/mmc_sdhci.c
+0004b494 card->ext_csd
+0004b4a4 Bus width is not 8-bit, cannot switch to hs400: %u
+0004b4d8 Failure Setting HS200 mode %s
+0004b4fc Error adjusting interface speed!:%s
+0004b524 Failure setting DDR mode:%s
+0004b544 Switch cmd returned failure %s
+0004b568 Tuning for hs400 failed
+0004b584 The response for CMD8 does not match the supplied value
+0004b5c0 Error: CMD8 response timed out
+0004b5e0 Failed sending App command
+0004b5fc Failure sending ACMD41
+0004b614 Error: ACMD41 response timed out
+0004b638 Error allocating mmc device
+0004b658 Error Initializing MMC host : %u
+0004b67c Failure resetting MMC cards!
+0004b69c Failed to initialize SD card
+0004b6bc Failed to set HS for SD card
+0004b6dc Error adjusting interface speed!
+0004b700 Failure getting card's ExtCSD information!
+0004b72c Failed to set bus width for host controller
+0004b75c Failure to set HS400 mode for Card(RCA:%x)
+0004b788 Failure to set HS200 mode for Card(RCA:%x)
+0004b7b4 SDHC Running in High Speed mode
+0004b7d8 Failure to enalbe HS mode for Card(RCA:%x)
+0004b804 Failed to set bus width for the card
+0004b82c Failed to enable RST_n_FUNCTION
+0004b850 Failed detecting MMC/SDC @ slot%d
+0004b874 Done initialization of the card
+0004b898 *** Toshiba_extCSD[66]=0xED
+0004b8b4 *** SWITCH ERROR
+0004b8c8 *** SUCCESS
+0004b8d4 *** Toshiba Mode2
+0004b8e8 *** Toshiba Mode2 alpha
+0004b900 *** Toshiba unknown mode
+0004b91c *** Not Toshiba eMMC
+0004b934 Failure getting OCR response from MMC Card
+0004b960 MMC card failed to respond, try for SD card
+0004b990 Failure getting card's CID number!
+0004b9b4 Failure getting card's RCA!
+0004b9d4 Failure getting card's CSD information!
+0004ba00 Failure selecting the Card with RCA: %x
+0004ba2c Failure getting card's SCR register
+0004ba54 Failed to get SSR from the card
+0004ba78 SDHC Running in HS400 mode
+0004ba94 SDHC Running in HS200 mode
+0004bab0 SDHC Running in DDR mode
+0004bacc Card has busy status set. Init did not complete
+0004bb00 Requested length is less than min erase group size
+0004bb34 The erase group overlaps the max requested for erase
+0004bb6c Address for CMD35 is out of range
+0004bb90 Address for CMD36 is out of range
+0004bbb4 Failed to get card status after erase
+0004bbdc Write Protect set for the region, only partial space was erased
+0004bc20 Card status check timed out after sending erase command
+0004bc5c Failed to send erase grp start address
+0004bc84 Failed to send erase grp end address
+0004bcac Failed to erase the specified partition
+0004bcd8 Failed to get status of write protect bits
+0004bd04 Failed to Disable PERM WP
+0004bd20 Failed to read ext csd for the card
+0004bd48 Power on protection is disabled, cannot be set
+0004bd78 Length is less than min WP size, WP was not set
+0004bdac Failed to set power on WP for user
+0004bdd0 Address for CMD28/29 is out of range
+0004bdf8 Failed to get card status afterapplying write protect
+0004be30 Card status timed out after sending write protect command
+0004be6c card deselect error: %s
+0004be88 card sleep error: %s
+0004bea0 Failed mmc_power_off_notification Short
+0004becc mmc_power_off_notification Successful Short for uninit!
+0004bf08 Failed mmc_power_off_notification Long
+0004bf30 mmc_power_off_notification Successful Long for shutdown!
+0004bf6c PrimaryGPT
+0004bf78 Failed to set Temp WP for user
+0004bf98 Failed to set Perm EN 0 for user
+0004bfbc Failed to set Power EN 0 for user
+0004bfe0 mmc_set_hs400_mode
+0004bff4 platform/msm_shared/mmc_wrapper.c
+0004c018 !(data_addr % block_size)
+0004c034 Failed Writing block @ %x
+0004c050 Error: UFS write failed writing to block: %llu
+0004c080 !(data_len % block_size)
+0004c09c Failed Reading block @ %x
+0004c0b8 Error: UFS read failed writing to block: %llu
+0004c0e8 erasing 0x%x:0x%x
+0004c0fc Erase Fail: Erase size: %u is bigger than scratch region:%u
+0004c13c failed to erase the partition: %x
+0004c160 !(addr % block_size)
+0004c178 !(len % block_size)
+0004c18c Erasing card: 0x%x:0x%x
+0004c1a8 SDHCI unit erase not required
+0004c1c8 MMC erase failed
+0004c1dc mmc_erase_card: UFS erase failed
+0004c200 max_luns
+0004c20c Error reading the partition table info for lun %d
+0004c38b xM/MT
+0004c414 MUs&Z
+0004c41b :H:S
+0004c44f 7#E+
+0004c4d7 California1
+0004c4ec Mountain View1
+0004c504 Android1
+0004c516 Android1
+0004c528 Android1"0 
+0004c540 android@android.com0
+0004c557 141106190740Z
+0004c566 420324190740Z0
+0004c58e California1
+0004c5a3 Mountain View1
+0004c5bb Android1
+0004c5cd Android1
+0004c5df Android1"0 
+0004c5f7 android@android.com0
+0004c62d xM/MT
+0004c6b6 MUs&Z
+0004c6bd :H:S
+0004c6f1 7#E+
+0004c731 P0N0
+0004c81d yoN2
+0004c86e ?8n?<6
+0004c8a7 keystore
+0004c8bd *x'(
+0004c8e9 3$u=
+0004c925 LZEe
+0004c932 KVXD
+0004ca10 keystore
+0004ca1c boot_verifier: verification failure due to target name mismatch
+0004ca60 boot_verifier: image length is different. (%d vs %d)
+0004ca98 boot_verifier: Calloc failed during verification
+0004cacc boot_verifier: Signature length is invalid.
+0004cafc boot_verifier: Reading digest failed
+0004cb24 boot_verifier: Digest length error.
+0004cb4c boot_verifier: Image verification failed.
+0004cb78 boot_verifier: Device is in ORANGE boot state.
+0004cba8 boot_verifier: Skipping boot verification.
+0004cbd4 boot_verifier: Error while reading singature length.
+0004cc0c boot_verifier: oem keystore length is invalid.
+0004cc3c boot_verifier: No keystore partition found
+0004cc68 boot_verifier: Cannot read user keystore
+0004cc94 boot_verifier: user keystore length is invalid.
+0004ccc8 boot_verifier: Keystore verification failed!
+0004ccf8 boot_verifier: Keystore verification success!
+0004cd28 boot_verifier: Device is in GREEN boot state.
+0004cd58 boot_verifier: Device is in YELLOW boot state.
+0004cd88 boot_verifier: Device is in RED boot state.
+0004cdb8 boot_verifier: keystore length is invalid.
+0004cde4 KEYSTORE
+0004cdf0 version
+0004cdf8 mykeybag
+0004ce08 KEYSTORE_INNER
+0004ce18 KEYBAG
+0004ce20 mykey
+0004ce28 algorithm_id
+0004ce38 key_material
+0004ce48 VERIFIED_BOOT_SIG
+0004ce5c certificate
+0004ce68 algor
+0004ce70 auth_attr
+0004ce7c AUTH_ATTR
+0004ce88 target
+0004ceec GIC CPU mask not found
+0004cf04 %s unimplemented
+0004cf18 platform/msm_shared/qgic.c
+0004cf34 vector < NR_IRQS
+0004cf48 Invalid interrupt type change requested
+0004cf74 gic_platform_fiq
+0004cf88 Alert!! clock list not defined!
+0004cfac Alert!! Requested clock "%s" is not supported!
+0004cfdc Can't find clock with id: %s
+0004cffc Clock set rate failed.
+0004d014 Clock enable failed.
+0004d02c platform/msm_shared/clock_lib2.c
+0004d050 rclk->set_rate
+0004d060 Android Bootloader - UART_DM Initialized!!!
+0004d090 platform/msm_shared/uart_dm.c
+0004d0b0 port < ARRAY_SIZE(port_lookup)
+0004d0d0 platform/msm_shared/board.c
+0004d0ec Minor socinfo format detected: %u.%u
+0004d114 Unsupported board info format %u.%u
+0004d160 platform/msm_shared/spmi.c
+0004d17c chnl_tbl
+0004d188 PMIC arbiter error, no command provided
+0004d1b4 SPMI write command failure: 
+0004d1d3 cmd_id = %u, error = %u
+0004d1ec SPMI read command failure: 
+0004d20a cmd_id = %u, error = %u
+0004d224 Unexpected interrupt : val %u
+0004d244 Size exceeds max size for a descriptor(0x7FFF)
+0004d274 platform/msm_shared/bam.c
+0004d290 !((uint32_t)PA((addr_t)bam->pipe[pipe_num].fifo.head & 0x7))
+0004d2d0 ispow2(bam->pipe[pipe_num].fifo.size)
+0004d2f8 Max allowed desc is one less than the fifo length
+0004d32c Wrong params for BAM transfer 
+0004d34c Please allocate the FIFO for the BAM pipe %d
+0004d37c Can't lock and unlock in the same desc
+0004d3a4 EOT flag set on the CMD desc
+0004d3c4 len of the desc exceeds max length %d > %d
+0004d3f0 Data transfer exceeds desc fifo length.
+0004d4dc Nand Flash error. Status = %d
+0004d4fc Could not read bad block value
+0004d51c NAND Erase error: Block address belongs to bad block: %d
+0004d558 Failed to write CW %d for page: %d
+0004d57c QPIC:NANDc BAM Read FIFO init error
+0004d5a4 QPIC: NANDc: BAM Write FIFO init error
+0004d5cc QPIC:NANDc BAM CMD FIFO init error
+0004d5f0 Read ID cmd status failed
+0004d60c platform/msm_shared/qpic_nand.c
+0004d62c flash->block_size
+0004d640 flash->page_size
+0004d654 flash->cws_per_page <= QPIC_NAND_MAX_CWS_IN_PAGE
+0004d688 Failed to allocate memory for spare bytes
+0004d6b4 Failed to allocate memory for bad block table
+0004d6e4 Failed to allocate memory for page reads or writes
+0004d718 NAND device is not supported: nandid: 0x%xmaker=0x%02x device=0x%02x
+0004d760 nandid: 0x%x maker=0x%02x device=0x%02x page_size=%d
+0004d798 spare_size=%d block_size=%d num_blocks=%d
+0004d7c4 flash_ptable == NULL && new_ptable != NULL
+0004d7f0 Read request start not at page boundary: %d
+0004d820 NAND page read failed. page: %x status %x
+0004d84c flash_read_image: failed (%d errors)
+0004d874 Erase operation failed 
+0004d890 flash_write_image: out of space
+0004d8b4 flash_write_image: image undersized (%d < %d)
+0004d8e4 flash_write_image: bad block @ %d
+0004d908 flash_write_image: write failure @ page %d (src %d)
+0004d940 flash_write_image: erase failure @ page %d
+0004d96c flash_write_image: restart write @ page %d (src %d)
+0004d9a4 flash_write_image: success
+0004d9c0 %s:SCM call is not supported
+0004d9e0 ASSERT FAILED at (%s:%d): %s
+0004da00 platform/msm_shared/scm.c
+0004da1c indir_arg
+0004da28 SCM call: 0x%x failed with :%x
+0004da48 Secure Config failed
+0004da60 ssd_image_is_encrypted call failed
+0004da84 ret == 0
+0004da90 decrypt_scm_v2: failed status %d
+0004dab4 decrypt_scm_v2: case default: failed status %d
+0004dae4 Successfully loaded the keystore 
+0004db08 Loading keystore failed status %d 
+0004db2c scm_call failed 
+0004db40 Failed to Save kernel hash
+0004db5c in_buf != NULL
+0004db6c out_buf != NULL
+0004db7c Failed to call Cipher DIP SCM
+0004db9c Failed in Cipher DIP SCM call
+0004dbbc Failed to call SCM_SVC_FUSE.SCM_QFPROM_READ_ROW_ID SCM
+0004dbf4 Jumping to kernel via monitor
+0004dc14 Failed to jump to kernel
+0004dc34 Secure canary SCM failed: %x
+0004dc54 scm_call for random failed !!!
+0004dc74 Failed to set XPU violations as fatal errors: %u
+0004dca8 Configured XPU violations to be fatal errors
+0004dcd8 scm call is_secure_boot_enable failed
+0004dd00 Failed to write to boot misc: %d
+0004dd24 Failed to disable the wdog debug 
+0004dd48 ERROR: Unsupported version (%d) in dt node check 
+0004dd7c platform/msm_shared/dev_tree.c
+0004dd9c dt_node_member
+0004ddac dt_node_member->dt_entry_m
+0004ddc8 ERROR: Couldn't find the suitable DTB!
+0004ddf0 Integer over in fdt header %s
+0004de14 Out of memory
+0004de24 Tags addresses overlap with aboot addresses.
+0004de58 model
+0004de60 model does not exist in device tree
+0004de88 qcom,pmic-id
+0004de98 qcom,board-id
+0004dea8 qcom,pmic-id(%d) or qcom,board-id(%d) in device tree is not a multiple of (%d %d)
+0004defc qcom,board-id in device tree is (%d) not a multiple of (%d)
+0004df3c qcom,msm-id
+0004df48 qcom,msm-id entry not found
+0004df68 qcom,msm-id in device tree is (%d) not a multiple of (%d)
+0004dfa4 board_data
+0004dfb0 platform_data
+0004dfc0 pmic_data
+0004dfcc dt_entry_array
+0004dfdc Best match DTB tags %u/%08x/0x%08x/%x/%x/%x/%x/%x/%x/%x
+0004e018 Using pmic info 0x%0x/0x%x/0x%x/0x%0x for device 0x%0x/0x%x/0x%x/0x%0x
+0004e060 DTB offset is incorrect, kernel image does not have appended DTB
+0004e0a4 ERROR: Bad magic in device tree table 
+0004e0cc ERROR: Unsupported version (%d) in DT table 
+0004e0fc ERROR: Bad parameter passed to %s 
+0004e120 DTB Total entry: %d, DTB version: %d
+0004e148 Using DTB entry 0x%08x/%08x/0x%08x/%u for device 0x%08x/%08x/0x%08x/%u
+0004e190 ERROR: Unable to find suitable device tree for device (%u/0x%08x/0x%08x/%u)
+0004e1e4 Failed to add the memory information addr: %d
+0004e214 Failed to add the memory information size: %d
+0004e244 Could not find memory node.
+0004e264 #address-cells
+0004e274 Using default #addr_cell_size: %u
+0004e298 Error finding the #address-cells property
+0004e2c4 #size-cells
+0004e2d0 Using default #size_cell_size: %u
+0004e2f4 Error finding the #size-cells property
+0004e31c Could not find #address-cells and #size-cells properties: ret %d
+0004e360 ERROR: Could not set prop reg for memory node
+0004e390 ERROR: Could not append prop reg for memory node
+0004e3c4 Error: Fdt addresses overlap with aboot addresses.
+0004e3f8 Failed to move/resize dtb buffer: %d
+0004e420 /memory
+0004e428 ERROR: Cannot update memory node
+0004e44c /chosen
+0004e454 Could not find chosen node.
+0004e474 bootargs
+0004e480 ERROR: Cannot update chosen node [bootargs]
+0004e4b0 linux,initrd-start
+0004e4c4 ERROR: Cannot update chosen node [linux,initrd-start]
+0004e4fc linux,initrd-end
+0004e510 ERROR: Cannot update chosen node [linux,initrd-end]
+0004e548 Invalid device tree header 
+0004e568 dev_tree_get_entry_info
+0004e580 fdt_check_header_ext
+0004e5cb [do_sha_update returns error from crypto_send_data
+0004e600 do_sha_update returns error from crypto_get_digest
+0004e634 do_sha_update returns error %d
+0004e654 crypto_sha256 returns error %d
+0004e674 Could not allocate fifo buffer
+0004e694 CRYPTO_WRITE_REG: Reg write failed. reg addr = %x
+0004e6c8 Could not allocate output dump buffer
+0004e6f0 Could not allocate ce array buffer
+0004e714 CRYPTO: BAM Read FIFO init error
+0004e738 CRYPTO: BAM Write FIFO init error
+0004e75c CRYPTO: BAM init error
+0004e774 crypto_set_sha_ctx invalid auth algorithm
+0004e7a0 Authentication alg config failed.
+0004e7c4 Data start not aligned at burst length.
+0004e7f0 CRYPTO_ADD_DESC: Adding desc failed
+0004e818 Crypto send data failed
+0004e834 crypto_get_digest status error
+0004e854 status = %x status2 = %x
+0004e870 ERROR: Boot Invalid, RSA_KEY is NULL!
+0004e898 ERROR: Calloc failed during verification
+0004e8c4 ERROR: Image Invalid, X509_Certificate is NULL!
+0004e8f8 ERROR: Boot Invalid, PUB_KEY is NULL!
+0004e920 ERROR: Image Invalid! signature check failed! ret %d
+0004e958 ERROR: Image Invalid! Please use another image!
+0004e98c HW doesn't support READs > 256 bytes
+0004e9b4 dev_addr is NULL, that means i2c_qup_init failed...
+0004e9ec QUP: I2C status flags :0x%x 
+0004ea0c QUP: QUP status flags :0x%x
+0004ea2c QUP Busy:Trying to recover
+0004ea48 I2C slave addr:0x%x not connected
+0004ea6c QUP data xfer error %d
+0004ea84 Error waiting for write ready
+0004eaa4 Config LVDS_PANEL.
+0004eab8 Config MIPI_VIDEO_PANEL.
+0004ead4 Config MIPI_CMD_PANEL.
+0004eaec Config LCDC PANEL.
+0004eb00 Config HDMI PANEL.
+0004eb14 Config EDP PANEL.
+0004eb28 Turn on LVDS PANEL.
+0004eb40 Turn on MIPI_VIDEO_PANEL.
+0004eb5c Turn on MIPI_CMD_PANEL.
+0004eb78 Turn on LCDC PANEL.
+0004eb90 Turn on HDMI PANEL.
+0004eba8 Turn on EDP PANEL.
+0004ebbc Turn off LVDS PANEL.
+0004ebd4 Turn off MIPI_VIDEO_PANEL.
+0004ebf0 Turn off MIPI_CMD_PANEL.
+0004ec0c Turn off LCDC PANEL.
+0004ec24 Turn off EDP PANEL.
+0004ec3c Continuous splash enabled, keeping panel alive.
+0004ec74 Panel CMD: command mode dma test failed
+0004eca0 Panel CMD: Did not recieve video mode done interrupt
+0004ecd8 [disp]panel_hw_check() fail
+0004ecf4 dsi host init error
+0004ed0c pre_init_func error
+0004ed24 dsi panel init error
+0004ed3c unsupported dst format
+0004ed54 Video lane test failed
+0004ed6c Video lane tested successfully
+0004ed90 DSI1 PHY REGULATOR NOT READY,exceeded polling TIMEOUT!
+0004ee18 unable to get loop filter resistance. vco=%d
+0004ee48 r0  0x%08x r1  0x%08x r2  0x%08x r3  0x%08x
+0004ee78 r4  0x%08x r5  0x%08x r6  0x%08x r7  0x%08x
+0004eea8 r8  0x%08x r9  0x%08x r10 0x%08x r11 0x%08x
+0004eed8 r12 0x%08x usp 0x%08x ulr 0x%08x pc  0x%08x
+0004ef08 spsr 0x%08x
+0004ef18 %c%s r13 0x%08x r14 0x%08x
+0004ef48 bottom of stack at 0x%08x:
+0004ef64 unhandled syscall, halting
+0004ef80 undefined abort, halting
+0004ef9c data abort, halting
+0004efb4 prefetch abort, halting
+0004efd4 APPSBL, Start
+0004efe4 welcome to lk
+0004eff4 bootstrap2
+0004f000 somehow fell through thread_exit()
+0004f024 bootstrap
+0004f030 idle
+0004f038 dump_thread: t %p (%s)
+0004f051 state %d, priority %d, remaining quantum %d, critical section %d
+0004f095 stack %p, stack_size %zd
+0004f0b1 entry %p, arg %p
+0004f0c5 wait queue %p, wait queue ret %d
+0004f0e9 tls:
+0004f0f0 timer %p already in list
+0004f10c starting app %s
+0004f120 %lld
+0004f128 recoveryfs
+0004f134  androidboot.emmc=true
+0004f14c  androidboot.serialno=
+0004f164  gpt
+0004f16c  androidboot.mode=
+0004f180  quiet
+0004f188  androidboot.alarmboot=true
+0004f1a4  androidboot.mode=kccharger
+0004f1c0  androidboot.authorized_kernel=true
+0004f1e4  androidboot.baseband=apq
+0004f200  androidboot.baseband=msm
+0004f21c  androidboot.baseband=csfb
+0004f238  androidboot.baseband=svlte2a
+0004f258  androidboot.baseband=mdm
+0004f274  androidboot.baseband=mdm2
+0004f290  androidboot.baseband=sglte
+0004f2ac  androidboot.baseband=sglte2
+0004f2cc  androidboot.baseband=dsda
+0004f2e8  androidboot.baseband=dsda2
+0004f304 mdss_mdp
+0004f310  qpnp-power-on.warm_boot=1
+0004f330  led_stat=
+0004f33c Invalid Kernel Cmdline Size.
+0004f35c  lowtempmode=
+0004f36c  maxcpus=
+0004f378 app/aboot/aboot.c
+0004f38c cmdline_final != NULL
+0004f3a4 cmdline: %s
+0004f3b4 Updating device tree: start
+0004f3d4 ERROR: Updating Device Tree Failed 
+0004f3fc Updating device tree: done
+0004f418 devinfo
+0004f420 Failed to write protect dev info
+0004f444 APPSBL, End
+0004f450 booting linux @ %p, ramdisk @ %p (%d), tags/device tree @ %p
+0004f490 Device is unlocked! Skipping verification...
+0004f4c0 Keystore verification failed! Continuing anyways...
+0004f4f8 ERROR: Cannot write device info
+0004f51c Authenticating boot image (%d): start
+0004f544 /recovery
+0004f550 Authenticating fota_ua image
+0004f570 /fota_ua
+0004f57c /boot
+0004f584 Authenticating boot image: done return value = %d
+0004f5b8 Device verification failed. Rebooting into recovery.
+0004f5f0 Recovery image verification failed. Asserting..
+0004f624 Device is tampered. Asserting..
+0004f648 bootselect
+0004f654 Unable to locate /bootselect partition
+0004f67c partition /bootselect doesn't exist
+0004f6a8 mmc read failure /bootselect %d
+0004f6cc Signature: 0x%08x or version: 0x%08x mismatched of /bootselect
+0004f70c failed to get ffbm cookie
+0004f728 ANDROID!
+0004f734 Unified boot method!
+0004f74c boot_linux_from_emmc: find fota partition
+0004f778 fota
+0004f780 ERROR: No fota partition found
+0004f7a0 boot_linux_from_emmc: find fotabk partition
+0004f7d0 fotabk
+0004f7d8 ERROR: No fotabk partition found
+0004f7fc booting boot.img
+0004f810 ERROR: No boot partition found
+0004f830 booting recovery.img
+0004f848 ERROR: No recovery partition found
+0004f86c ERROR: Cannot read boot image header
+0004f894 ERROR: Invalid boot image header
+0004f8b8 ERROR: Invalid page size
+0004f8d4 kernel/ramdisk addresses overlap with aboot addresses.
+0004f90c FOTA : write protect clr
+0004f928 use_signed_kernel=%d, is_unlocked=%d, is_tampered=%d.
+0004f960 signed kernel
+0004f970 Boot image buffer address overlaps with aboot addresses.
+0004f9ac ERROR: Cannot read boot image
+0004f9cc Loading boot image (%d): done
+0004f9ec ERROR: Cannot read boot image signature
+0004fa18 ERROR: Cannot validate Device Tree Table 
+0004fa44 ERROR: Device Tree Blob cannot be found
+0004fa70 ERROR: Appended Device Tree Blob not found
+0004fa9c unsigned kernel
+0004faac ERROR: Getting device tree address failed
+0004fad8 Device tree addresses overlap with aboot addresses.
+0004fb10 Loading boot image (%d): start
+0004fb30 Signature read buffer address overlaps with aboot addresses.
+0004fb70 ERROR: Cannot read device info
+0004fb90 ANDROID-BOOT!
+0004fba0 ERROR: Partition table not found
+0004fbc4 ERROR: Invalid boot image pagesize. Device pagesize: %d, Image pagesize: %d
+0004fc14 ERROR: Cannot read kernel image
+0004fc38 ERROR: Cannot read ramdisk image
+0004fc5c ERROR: Cannot read the Device Tree Table
+0004fc88 ERROR: Cannot read device tree
+0004fca8 Neither '%s' nor '%s' partition found
+0004fcd0 Reading MMC failed
+0004fce4 PW Key,Check Init
+0004fcf8 PW Key,Judge
+0004fd08 VIB flag is ON
+0004fd18 LED flag is ON
+0004fd28 VIB OFF
+0004fd30 LED OFF
+0004fd38 Screen display is skipped in order to boot only by USB supply.
+0004fd78 error in emmc_recovery_init
+0004fd98 ERROR: Could not do normal boot. Reverting to fastboot mode.
+0004fdd8 Failed aboot_init
+0004fdec reset_device_info called.
+0004fe08 set_device_root called.
+0004fe20 unlock device to use this command
+0004fe44 invalid bootimage header
+0004fe60 bootimage: incomplete or not signed
+0004fe84 dtb not found
+0004fe94 partition table doesn't exist
+0004feb4 unknown partition name
+0004fecc failed to erase partition
+0004fee8 unlock device to erase keystore
+0004ff08 Partition table doesn't exist
+0004ff28 failed to erase partition
+0004ff44 device is locked. Cannot erase
+0004ff64 cannot flash this partition in verified state
+0004ff94 frp-unlock
+0004ffa0 Secret key is invalid, please update the bootloader with secret key
+0004ffe4 Attempt to write partition image.
+00050008 failed to write partition
+00050024 unlock device to flash keystore
+00050044 image is not a keystore file
+00050064 image is not a boot image
+00050080 size too large
+00050090 flash write failure
+000500a4 size too low
+000500b4 buffer overreads occured due to invalid sparse header
+000500ec chunk header size mismatch
+00050108 sparse header size mismatch
+00050124 Bogus size sparse and chunk header
+00050148 Chunk data size exceeds partition size
+00050170 Bogus chunk size for chunk type Raw
+00050194 Bogus size for RAW chunk type
+000501b4 Bogus chunk size for chunk type FILL
+000501dc Malloc failed for: CHUNK_TYPE_FILL
+00050200 Chunk data size for fill type exceeds partition size
+00050238 bogus size for chunk DONT CARE type
+0005025c Bogus chunk size for chunk type Dont Care
+00050288 bogus size for chunk CRC type
+000502a8 integer overflow occured
+000502c4 Unkown chunk type: %x
+000502dc Unknown chunk type
+000502f0 Wrote %d blocks, expected to write %d blocks
+00050320 sparse image write failure
+00050340 ERROR: Encryption Failure
+0005035c ERROR: scm_protect_keystore Failed
+00050380 ERROR: Decryption Failure
+0005039c ERROR: Invalid secure image
+000503bc INVALID SVC Version
+000503d4 device is locked. Cannot flash images
+000503fc UBI#
+00050404 writing %d bytes to '%s'
+00050420 partition '%s' updated
+00050438 rebooting the device
+00050450 Enabling charger screen check
+00050470 Disabling charger screen check
+00050490 Selecting display panel %s
+000504ac oem unlock is not allowed
+000504c8 oem unlock is been issued
+000504e4 Need wipe userdata. Do 'fastboot oem unlock-go'
+00050514 recovery
+0005051d --wipe_data
+0005052d Device tampered: %s
+00050545 Device unlocked: %s
+0005055d Charger screen enabled: %s
+00050579 Display panel: %s
+0005058c SPLASH!!
+00050598 splash
+000505a0 ERROR: splash Partition not found
+000505c4 ERROR: Boot image header invalid
+000505e8 Logo config doesn't match with fb config. Fall back to default logo
+00050630 ERROR: Cannot read splash image from partition
+00050660 ERROR: splash Partition table not found
+0005068c ERROR: splash Partition invalid
+000506b0 ERROR: Cannot read splash image header
+000506d8 ERROR: Splash image header invalid
+000506fc Logo config doesn't match with fb config. Fall back default logo
+00050740 product
+00050748 MSM8909
+00050750 kernel
+00050758 serialno
+00050764 Invalid partition index
+00050780 Invalid partition name %s
+0005079d  0x%llx
+000507a8 partition size name truncated
+000507c8 partition type name truncated
+000507e9 0x%x
+000507f0 max-download-size
+00050804 charger-screen-enabled
+0005081c display-panel
+0005082c CDSSIKOOERROR: No misc partition found
+00050854 ERROR: Cannot read recovery_header
+00050878 ERROR: flash write fail!
+00050894 ERROR: No cache partition found
+000508b8 MSM-RADIO-UPDATE
+000508cc ERROR: Cannot read radio image
+000508ec ERROR: No %s partition found
+0005090c Partition writen successfully!
+0005092c ERROR: unable to read shared memory for apps boot info %d
+00050968 boot flag %x update status %x
+00050988 Recovery command: %d %s
+000509a4 boot-recovery
+000509b4 RADIO
+000509bc radio update success
+000509d4 OKAY
+000509dc radio update failed
+000509f4 failed-update
+00050a04 update-radio
+00050a14 start radio update
+00050a28 FOTA
+00050a30 FOTA partition written successfully!
+00050a58 app/aboot/recovery.c
+00050a74 partition %s doesn't exist
+00050a90 mmc read failure %s %d
+00050aa8 reset-device-info
+00050abc root-detect
+00050ac8 mmc write failure %s %d
+00050ae4 No '%s' partition found
+00050b00 Write request out of '%s' boundaries
+00050b28 Writing MMC failed
+00050b3c Partition table not found
+00050b58 Writing flash failed
+00050b70 Invalid size argument passed to get_ffbm
+00050b9c Failed to alloc buffer for ffbm cookie
+00050bc4 Read request out of '%s' boundaries
+00050bec Misc partition not supported for NAND targets.
+00050c1c Invalid string in misc partition
+00050c40 Error reading MISC partition
+00050c60 ffbm-
+00050c68 du_mmcblk_read: Err : addr is not sector aligned: 0x%08X
+00050ca4 du_mmcblk_read: Err : size is not a block : 0x%08X
+00050cd8 fotamng
+00050ce0 du_mmcblk_read: Err : addr is not in valid range : 0x%08X
+00050d1c du_mmcblk_read: Err : No fotamng partition found
+00050d50 du_mmcblk_read: Err : Cannot read the block
+00050d80 du_flash_read: Err : buffer_ptr is null
+00050dac du_flash_read: Err : size is 0
+00050dcc du_flash_read: Err : failed to allocate
+00050df4 du_flash_read: Err : mmcblk error : rtn %d
+00050e20 du_check_fota_mng_magicid: Err : du_mng_ptr is NULL
+00050e58 FOTA_MNG_MAGICID
+00050e6c du_check_fota_mng_magicid: Err : magic number is incorrect %0.16s
+00050eb0 du_check_fota_mng_magicid: Err : tail magic number is incorrect %0.16s
+00050ef8 FOTA_MNG_MGCTAIL
+00050f0c du_get_fota_mng: Err : failed to read ORIG FOTA MNG (addr = 0x%08x
+00050f54 du_get_fota_mng: Err : ORIG FOTA MNG is corrupted
+00050f88 du_get_fota_mng: Err : failed to read COPY FOTA MNG
+00050fc0 du_get_fota_mng: Err : COPY FOTA MNG is corrupted
+00050ff4  androidboot.fota_ua_mode=sddl
+00051014  androidboot.sddl_sumc_flag=false
+00051038  androidboot.sddl_sumc_flag=true
+0005105c  androidboot.sddl_poff_flag=true
+00051080  androidboot.sddl_poff_flag=false
+000510a4 boot_into_fota_ua_mode: Err : failed to get FOTA MNG
+000510dc boot_into_fota_ua_mode: du_mng_ptr->step[0x%08x] = 0x%08x
+00051118  androidboot.fota_ua_mode=fota
+00051138 du_mmcblk_write: Err : addr is not sector aligned: 0x%08X
+00051174 du_mmcblk_write: Err : size is not a block : 0x%08X
+000511ac du_mmcblk_write: Err : addr is not in valid range : 0x%08X
+000511e8 du_mmcblk_write: Err : No fotamng partition found
+0005121c du_mmcblk_write: Err : Cannot read the block
+0005124c du_flash_write: Err : buffer_ptr is null
+00051278 du_flash_write: Err : size is 0
+0005129c du_flash_write: Err : failed to allocate
+000512c8 du_flash_write: Err : mmcblk error : rtn %d
+000512f8 du_set_fota_mng: Err : failed to allocate memory for FOTA MNG
+00051338 du_set_fota_mng: Err : failed to read COPY FOTA MNG
+00051370 du_set_fota_mng: Err : failed to write COPY FOTA MNG
+000513a8 du_set_fota_mng: Err : failed to write ORIG FOTA MNG
+000513e0 fota_sd_update_mode_set: Err : failed to get FOTA MNG
+00051418 fota_sd_update_mode_set: Err : failed to set FOTA MNG
+00051450 fota_sd_update_mode_set:OK
+0005146c smem alloc faile
+00051480 PW ON from offcharge flag
+0005149c PW key not pressed
+000514b0 PW ON pw key
+000514c0 PW ON from off charge
+000514d8 reset start
+000514e4 off charge start
+000514f8 PW OFF from ABOOT
+0005150c dev/fbcon/fbcon.c
+00051520 _config
+00051528 unknown framebuffer pixel format
+0005154c NULL configuration, image cannot be displayed
+0005157c mdss_edp_panel_power
+000515dc LDO control enable failed
+000515f8 %s: panel enable failed
+00051614 %s: panel disable failed
+00051630 %s: ldo control disable failed
+00051650 panel reset failed
+00051664 panel reset disable failed
+00051680 Clock calculation failed 
+0005169c enable
+000516a4 disable
+000516ac Backlight %s failed
+000516c4 0:edp:
+000516cc 0:dsi:0:
+000516d8 qcom,mdss_dsi_sim_cmd_1
+000516f0 qcom,mdss_dsi_sim_cmd_0
+00051708 qcom,mdss_dsi_sim_cmd
+00051720 qcom,mdss_dsi_sim_video_1
+0005173c qcom,mdss_dsi_sim_video_0
+00051758 qcom,mdss_dsi_sim_video
+00051770  mdss_mdp3.panel=
+00051784 sim_dualdsi_video_panel
+0005179c sim_dualdsi_cmd_panel
+000517b4 panel node or dsi ctrl not present
+000517d8 display command line buffer is small
+00051800 slave node not present in dual dsi case
+00051834 DSI panel init failed!
+0005184c Target panel init not found!
+00051890 Not able to calculate posdiv1
+000518b0 pm8x41_get_is_cold_boot
+000518c8 LDO pointer is invalid: %p
+000518e4 dev/pmic/pm8x41/pm8x41.c
+00051908 %s: Warm boot
+00051918 %s: cold boot
+00051928 Error: Current value for USB are not in permissible range
+00051964 Error: Current value for BAT are not in permissible range
+000519a0 Error: Voltage values are not in permissible range
+000519d4 Error getting battery Voltage
+000519f4 Error: Getting battery voltage based Soc
+00051a20 Cutoff is greater than VDD max, Voltage based soc can't be calculated
+00051a68 Error: The MPP pin number is unavailable
+00051a94 Error getting battery Therm
+00051ab8 %9lld
+00051ac0 0x%08lx: 
+00051acc %08x %08x %08x %08x |
+00051aec 0x%02hhx 
+00051af8 [%u] 
+00051b00 panic (caller %p): 
+00051b14 stack smashing detected.
+00051b30 bootwork
+00051b3c @BOOTLOG
+00051b4a APPSBL      
+00051b5c invalid input size
+00051b70 invalid input alignment
+00051b8c <null>
+00051b94 0123456789abcdef0123456789ABCDEFphandle
+00051bbc linux,phandle
+00051bcc /aliases
+00051bd8 compatible
+00051be4 lib/ptable/ptable.c
+00051bf8 ptable
+00051c00 ptable && ptable->count < MAX_PTABLE_PARTS
+00051c2c ptn %d name='%s' start=%08x len=%08x flags=%08x type=%s Writable=%s
+00051c7c Apps
+00051c84 Modem
+00051c8c lib/openssl/crypto/bio/b_print.c
+00051cb0 *sbuffer != ((void *)0) || buffer != ((void *)0)
+00051ce4 *sbuffer != ((void *)0)
+00051cfc *sbuffer != ((void *)0) || *buffer != ((void *)0)
+00051d34 0123456789ABCDEF
+00051d48 0123456789abcdef
+00051d5c <NULL>
+00051d64 doapr()
+00051d6c lib/openssl/crypto/cryptlib.c
+00051d8c dynamic
+00051d94 ERROR
+00051d9c %s(%d): OpenSSL internal error, assertion failed: %s
+00051dd4 pointer != NULL
+00051de4 <<ERROR>>
+00051df4 ex_data
+00051dfc x509
+00051e04 x509_info
+00051e10 x509_pkey
+00051e1c x509_crl
+00051e28 x509_req
+00051e3c evp_pkey
+00051e48 x509_store
+00051e54 ssl_ctx
+00051e5c ssl_cert
+00051e68 ssl_session
+00051e74 ssl_sess_cert
+00051e88 ssl_method
+00051e94 rand
+00051e9c rand2
+00051ea4 debug_malloc
+00051eb8 gethostbyname
+00051ec8 getservbyname
+00051ed8 readdir
+00051ee0 RSA_blinding
+00051ef4 debug_malloc2
+00051f08 dynlock
+00051f10 engine
+00051f1c ecdsa
+00051f28 ecdh
+00051f34 ec_pre_comp
+00051f40 store
+00051f48 comp
+00051f50 fips
+00051f58 fips2
+00051f60 lib/openssl/crypto/mem_dbg.c
+00051f80 %ld bytes leaked in %d chunks
+00051fa0 lib/openssl/crypto/ex_data.c
+00051fc0 lib/openssl/crypto/asn1/a_bitstr.c
+00051fe4 lib/openssl/crypto/asn1/a_int.c
+00052004 '()+,-./:=?
+00052010 lib/openssl/crypto/asn1/a_mbstr.c
+00052038 minsize=
+00052044 maxsize=
+00052050 lib/openssl/crypto/asn1/a_object.c
+00052074 NULL
+0005207c <INVALID>
+000520c4 ASN1_TIME
+000520d0 lib/openssl/crypto/asn1/asn1_lib.c
+000520f8 address=
+00052104  offset=
+00052110 lib/openssl/crypto/asn1/tasn_enc.c
+00052134 Openssl LK: removing qsort dependency in tasn_enc
+00052168 lib/openssl/crypto/asn1/tasn_dec.c
+0005218c Field=
+00052194 , Type=
+0005219c Type=
+00052224 lib/openssl/crypto/asn1/tasn_new.c
+00052344 ASN1_SET_ANY
+00052354 ASN1_SEQUENCE_ANY
+00052368 ASN1_OCTET_STRING_NDEF
+00052380 ASN1_FBOOLEAN
+00052390 ASN1_TBOOLEAN
+000523a0 ASN1_BOOLEAN
+000523b0 DIRECTORYSTRING
+000523c0 DISPLAYTEXT
+000523cc ASN1_PRINTABLE
+000523dc ASN1_SEQUENCE
+000523ec ASN1_ANY
+000523f8 ASN1_BMPSTRING
+00052408 ASN1_UNIVERSALSTRING
+00052420 ASN1_VISIBLESTRING
+00052434 ASN1_GENERALIZEDTIME
+0005244c ASN1_UTCTIME
+0005245c ASN1_GENERALSTRING
+00052470 ASN1_IA5STRING
+00052480 ASN1_T61STRING
+00052490 ASN1_PRINTABLESTRING
+000524a8 ASN1_UTF8STRING
+000524b8 ASN1_OBJECT
+000524c4 ASN1_NULL
+000524d0 ASN1_OCTET_STRING
+000524e4 ASN1_BIT_STRING
+000524f4 ASN1_ENUMERATED
+00052504 ASN1_INTEGER
+00052584 lib/openssl/crypto/asn1/tasn_utl.c
+000525a8 X509_ALGORS
+000525b4 X509_ALGOR
+000525c0 algorithm
+000525cc parameter
+0005266c X509_ATTRIBUTE
+0005267c object
+00052684 value.set
+00052690 value.single
+000526f4 BIGNUM
+00052754 X509_EXTENSIONS
+00052764 Extension
+00052770 X509_EXTENSION
+00052780 critical
+0005278c value
+000527e0 lib/openssl/crypto/asn1/x_name.c
+00052804 X509_NAME
+00052810 X509_NAME_INTERNAL
+00052824 X509_NAME_ENTRIES
+00052838 RDNS
+00052840 X509_NAME_ENTRY
+00052924 lib/openssl/crypto/asn1/x_pubkey.c
+00052948 X509_PUBKEY
+00052954 public_key
+000529bc X509_SIG
+000529c8 digest
+000529ec X509_VAL
+000529f8 notBefore
+00052a04 notAfter
+00052b74 X509
+00052b7c cert_info
+00052b88 sig_alg
+00052b90 signature
+00052b9c X509_CINF
+00052ba8 serialNumber
+00052bb8 issuer
+00052bc0 validity
+00052bcc subject
+00052bd4 issuerUID
+00052be0 subjectUID
+00052c20 X509_CERT_PAIR
+00052c30 forward
+00052c38 reverse
+00052c40 X509_CERT_AUX
+00052c50 trust
+00052c58 reject
+00052c60 alias
+00052c68 keyid
+00052c70 other
+00052cdc lib/openssl/crypto/bn/bn_add.c
+00052cfc lib/openssl/crypto/bn/bn_asm.c
+00052d1c num >= 0
+00052d28 n >= 0
+00052d30 (i == 32) || (h <= (unsigned int)1<<i)
+00052d58 lib/openssl/crypto/bn/bn_ctx.c
+00052d78 lib/openssl/crypto/bn/bn_div.c
+00052d98 lib/openssl/crypto/bn/bn_exp.c
+00052db8 lib/openssl/crypto/bn/bn_gcd.c
+00052dd8 lib/openssl/crypto/bn/bn_lib.c
+00052df8 bn(%d,%d)
+00052f1c lib/openssl/crypto/bn/bn_mont.c
+00052f3c lib/openssl/crypto/bn/bn_mul.c
+00052f5c cl >= 0
+00052f64 j <= al || j <= bl
+00052f78 lib/openssl/crypto/bn/bn_print.c
+00052f9c %09u
+00052fa4 lib/openssl/crypto/buffer/buffer.c
+00052ff4 lib/openssl/crypto/err/err.c
+00053014 int_thread_get (err.c)
+0005302c int_err_get (err.c)
+00053044 unknown
+0005304c lib(%lu)
+00053058 func(%lu)
+00053064 reason(%lu)
+00053070 error:%08lX:%s:%s:%s
+00053088 system lib
+00053094 BN lib
+0005309c RSA lib
+000530a4 DH lib
+000530ac EVP lib
+000530b4 BUF lib
+000530bc OBJ lib
+000530c4 PEM lib
+000530cc DSA lib
+000530d4 X509 lib
+000530e0 ASN1 lib
+000530ec CONF lib
+000530f8 CRYPTO lib
+00053104 EC lib
+0005310c SSL lib
+00053114 BIO lib
+0005311c PKCS7 lib
+00053128 X509V3 lib
+00053134 PKCS12 lib
+00053140 RAND lib
+0005314c DSO lib
+00053154 ENGINE lib
+00053160 OCSP lib
+0005316c TS lib
+00053174 nested asn1 error
+00053188 bad asn1 object header
+000531a0 bad get asn1 object call
+000531bc expecting an asn1 sequence
+000531d8 asn1 length mismatch
+000531f0 missing asn1 eos
+00053204 fatal
+0005320c malloc failure
+0005321c called a function you should not call
+00053244 passed a null parameter
+0005325c internal error
+0005326c called a function that was disabled at compile-time
+000532a0 fopen
+000532a8 connect
+000532b0 socket
+000532b8 ioctlsocket
+000532c4 bind
+000532cc listen
+000532d4 accept
+000532dc opendir
+000532e4 fread
+000532ec unknown library
+000532fc system library
+0005330c bignum routines
+0005331c rsa routines
+0005332c Diffie-Hellman routines
+00053344 digital envelope routines
+00053360 memory buffer routines
+00053378 object identifier routines
+00053394 PEM routines
+000533a4 dsa routines
+000533b4 x509 certificate routines
+000533d0 asn1 encoding routines
+000533e8 configuration file routines
+00053404 common libcrypto routines
+00053420 elliptic curve routines
+00053438 SSL routines
+00053448 BIO routines
+00053458 PKCS7 routines
+00053468 X509 V3 routines
+0005347c PKCS12 routines
+0005348c random number generator
+000534a4 DSO support routines
+000534bc time stamp routines
+000534d0 engine routines
+000534e0 OCSP routines
+000534f0 FIPS routines
+00053500 CMS routines
+00053510 HMAC routines
+00053520 lib/openssl/crypto/evp/p_lib.c
+00053540 %s algorithm "%s" unsupported
+00053560 Public Key
+0005356c Private Key
+00053578 Parameters
+00053584 lib/openssl/crypto/lhash/lhash.c
+000544d7 Ag*g*
+00054792 g+g+
+0005a020 lib/openssl/crypto/objects/obj_dat.c
+0005a048 .%lu
+0005a050 UNDEF
+0005a058 undefined
+0005a064 rsadsi
+0005a06c RSA Data Security, Inc.
+0005a084 pkcs
+0005a08c RSA Data Security, Inc. PKCS
+0005a0b8 rsaEncryption
+0005a0c8 RSA-MD2
+0005a0d0 md2WithRSAEncryption
+0005a0e8 RSA-MD5
+0005a0f0 md5WithRSAEncryption
+0005a108 PBE-MD2-DES
+0005a114 pbeWithMD2AndDES-CBC
+0005a12c PBE-MD5-DES
+0005a138 pbeWithMD5AndDES-CBC
+0005a150 X500
+0005a158 directory services (X.500)
+0005a178 commonName
+0005a184 countryName
+0005a190 localityName
+0005a1a4 stateOrProvinceName
+0005a1b8 organizationName
+0005a1d0 organizationalUnitName
+0005a1e8 pkcs7
+0005a1f0 pkcs7-data
+0005a1fc pkcs7-signedData
+0005a210 pkcs7-envelopedData
+0005a224 pkcs7-signedAndEnvelopedData
+0005a244 pkcs7-digestData
+0005a258 pkcs7-encryptedData
+0005a26c pkcs3
+0005a274 dhKeyAgreement
+0005a284 DES-ECB
+0005a28c des-ecb
+0005a294 DES-CFB
+0005a29c des-cfb
+0005a2a4 DES-CBC
+0005a2ac des-cbc
+0005a2b4 DES-EDE
+0005a2bc des-ede
+0005a2c4 DES-EDE3
+0005a2d0 des-ede3
+0005a2dc IDEA-CBC
+0005a2e8 idea-cbc
+0005a2f4 IDEA-CFB
+0005a300 idea-cfb
+0005a30c IDEA-ECB
+0005a318 idea-ecb
+0005a324 rc2-cbc
+0005a32c RC2-ECB
+0005a334 rc2-ecb
+0005a33c RC2-CFB
+0005a344 rc2-cfb
+0005a34c RC2-OFB
+0005a354 rc2-ofb
+0005a360 RSA-SHA
+0005a368 shaWithRSAEncryption
+0005a380 DES-EDE-CBC
+0005a38c des-ede-cbc
+0005a398 DES-EDE3-CBC
+0005a3a8 des-ede3-cbc
+0005a3b8 DES-OFB
+0005a3c0 des-ofb
+0005a3c8 IDEA-OFB
+0005a3d4 idea-ofb
+0005a3e0 pkcs9
+0005a3e8 emailAddress
+0005a3f8 unstructuredName
+0005a40c contentType
+0005a418 messageDigest
+0005a428 signingTime
+0005a434 countersignature
+0005a448 challengePassword
+0005a45c unstructuredAddress
+0005a470 extendedCertificateAttributes
+0005a490 Netscape
+0005a49c Netscape Communications Corp.
+0005a4bc nsCertExt
+0005a4c8 Netscape Certificate Extension
+0005a4e8 nsDataType
+0005a4f4 Netscape Data Type
+0005a508 DES-EDE-CFB
+0005a514 des-ede-cfb
+0005a520 DES-EDE3-CFB
+0005a530 des-ede3-cfb
+0005a540 DES-EDE-OFB
+0005a54c des-ede-ofb
+0005a558 DES-EDE3-OFB
+0005a568 des-ede3-ofb
+0005a578 RSA-SHA1
+0005a584 sha1WithRSAEncryption
+0005a59c DSA-SHA
+0005a5a4 dsaWithSHA
+0005a5b0 DSA-old
+0005a5b8 dsaEncryption-old
+0005a5cc PBE-SHA1-RC2-64
+0005a5dc pbeWithSHA1AndRC2-CBC
+0005a5f4 PBKDF2
+0005a5fc DSA-SHA1-old
+0005a60c dsaWithSHA1-old
+0005a61c nsCertType
+0005a628 Netscape Cert Type
+0005a63c nsBaseUrl
+0005a648 Netscape Base Url
+0005a65c nsRevocationUrl
+0005a66c Netscape Revocation Url
+0005a684 nsCaRevocationUrl
+0005a698 Netscape CA Revocation Url
+0005a6b4 nsRenewalUrl
+0005a6c4 Netscape Renewal Url
+0005a6dc nsCaPolicyUrl
+0005a6ec Netscape CA Policy Url
+0005a704 nsSslServerName
+0005a714 Netscape SSL Server Name
+0005a730 nsComment
+0005a73c Netscape Comment
+0005a750 nsCertSequence
+0005a760 Netscape Certificate Sequence
+0005a780 DESX-CBC
+0005a78c desx-cbc
+0005a798 id-ce
+0005a7a0 subjectKeyIdentifier
+0005a7b8 X509v3 Subject Key Identifier
+0005a7d8 keyUsage
+0005a7e4 X509v3 Key Usage
+0005a7f8 privateKeyUsagePeriod
+0005a810 X509v3 Private Key Usage Period
+0005a830 subjectAltName
+0005a840 X509v3 Subject Alternative Name
+0005a860 issuerAltName
+0005a870 X509v3 Issuer Alternative Name
+0005a890 basicConstraints
+0005a8a4 X509v3 Basic Constraints
+0005a8c0 crlNumber
+0005a8cc X509v3 CRL Number
+0005a8e0 certificatePolicies
+0005a8f4 X509v3 Certificate Policies
+0005a910 authorityKeyIdentifier
+0005a928 X509v3 Authority Key Identifier
+0005a948 BF-CBC
+0005a950 bf-cbc
+0005a958 BF-ECB
+0005a960 bf-ecb
+0005a968 BF-CFB
+0005a970 bf-cfb
+0005a978 BF-OFB
+0005a980 bf-ofb
+0005a988 mdc2
+0005a990 RSA-MDC2
+0005a99c mdc2WithRSA
+0005a9a8 RC4-40
+0005a9b0 rc4-40
+0005a9b8 RC2-40-CBC
+0005a9c4 rc2-40-cbc
+0005a9d4 givenName
+0005a9e4 surname
+0005a9ec initials
+0005a9f8 crlDistributionPoints
+0005aa10 X509v3 CRL Distribution Points
+0005aa30 RSA-NP-MD5
+0005aa3c md5WithRSA
+0005aa48 title
+0005aa50 description
+0005aa5c CAST5-CBC
+0005aa68 cast5-cbc
+0005aa74 CAST5-ECB
+0005aa80 cast5-ecb
+0005aa8c CAST5-CFB
+0005aa98 cast5-cfb
+0005aaa4 CAST5-OFB
+0005aab0 cast5-ofb
+0005aabc pbeWithMD5AndCast5CBC
+0005aad4 DSA-SHA1
+0005aae0 dsaWithSHA1
+0005aaec MD5-SHA1
+0005aaf8 md5-sha1
+0005ab04 RSA-SHA1-2
+0005ab10 sha1WithRSA
+0005ab20 dsaEncryption
+0005ab30 ripemd160
+0005ab3c RSA-RIPEMD160
+0005ab4c ripemd160WithRSA
+0005ab60 RC5-CBC
+0005ab68 rc5-cbc
+0005ab70 RC5-ECB
+0005ab78 rc5-ecb
+0005ab80 RC5-CFB
+0005ab88 rc5-cfb
+0005ab90 RC5-OFB
+0005ab98 rc5-ofb
+0005aba4 run length compression
+0005abbc ZLIB
+0005abc4 zlib compression
+0005abd8 extendedKeyUsage
+0005abec X509v3 Extended Key Usage
+0005ac08 PKIX
+0005ac10 id-kp
+0005ac18 serverAuth
+0005ac24 TLS Web Server Authentication
+0005ac44 clientAuth
+0005ac50 TLS Web Client Authentication
+0005ac70 codeSigning
+0005ac7c Code Signing
+0005ac8c emailProtection
+0005ac9c E-mail Protection
+0005acb0 timeStamping
+0005acc0 Time Stamping
+0005acd0 msCodeInd
+0005acdc Microsoft Individual Code Signing
+0005ad00 msCodeCom
+0005ad0c Microsoft Commercial Code Signing
+0005ad30 msCTLSign
+0005ad3c Microsoft Trust List Signing
+0005ad5c msSGC
+0005ad64 Microsoft Server Gated Crypto
+0005ad84 msEFS
+0005ad8c Microsoft Encrypted File System
+0005adac nsSGC
+0005adb4 Netscape Server Gated Crypto
+0005add4 deltaCRL
+0005ade0 X509v3 Delta CRL Indicator
+0005adfc CRLReason
+0005ae08 X509v3 CRL Reason Code
+0005ae20 invalidityDate
+0005ae30 Invalidity Date
+0005ae40 SXNetID
+0005ae48 Strong Extranet ID
+0005ae5c PBE-SHA1-RC4-128
+0005ae70 pbeWithSHA1And128BitRC4
+0005ae88 PBE-SHA1-RC4-40
+0005ae98 pbeWithSHA1And40BitRC4
+0005aeb0 PBE-SHA1-3DES
+0005aec0 pbeWithSHA1And3-KeyTripleDES-CBC
+0005aee4 PBE-SHA1-2DES
+0005aef4 pbeWithSHA1And2-KeyTripleDES-CBC
+0005af18 PBE-SHA1-RC2-128
+0005af2c pbeWithSHA1And128BitRC2-CBC
+0005af48 PBE-SHA1-RC2-40
+0005af58 pbeWithSHA1And40BitRC2-CBC
+0005af74 keyBag
+0005af7c pkcs8ShroudedKeyBag
+0005af90 certBag
+0005af98 crlBag
+0005afa0 secretBag
+0005afac safeContentsBag
+0005afbc friendlyName
+0005afcc localKeyID
+0005afd8 x509Certificate
+0005afe8 sdsiCertificate
+0005aff8 x509Crl
+0005b000 PBES2
+0005b008 PBMAC1
+0005b010 hmacWithSHA1
+0005b020 id-qt-cps
+0005b02c Policy Qualifier CPS
+0005b044 id-qt-unotice
+0005b054 Policy Qualifier User Notice
+0005b074 RC2-64-CBC
+0005b080 rc2-64-cbc
+0005b08c SMIME-CAPS
+0005b098 S/MIME Capabilities
+0005b0ac PBE-MD2-RC2-64
+0005b0bc pbeWithMD2AndRC2-CBC
+0005b0d4 PBE-MD5-RC2-64
+0005b0e4 pbeWithMD5AndRC2-CBC
+0005b0fc PBE-SHA1-DES
+0005b10c pbeWithSHA1AndDES-CBC
+0005b124 msExtReq
+0005b130 Microsoft Extension Request
+0005b14c extReq
+0005b154 Extension Request
+0005b168 dnQualifier
+0005b174 id-pe
+0005b17c id-ad
+0005b184 authorityInfoAccess
+0005b198 Authority Information Access
+0005b1b8 OCSP
+0005b1c0 caIssuers
+0005b1cc CA Issuers
+0005b1d8 OCSPSigning
+0005b1e4 OCSP Signing
+0005b1fc member-body
+0005b208 ISO Member Body
+0005b218 ISO-US
+0005b220 ISO US Member Body
+0005b234 X9-57
+0005b23c X9.57
+0005b244 X9cm
+0005b24c X9.57 CM ?
+0005b258 pkcs1
+0005b260 pkcs5
+0005b268 SMIME
+0005b270 S/MIME
+0005b278 id-smime-mod
+0005b288 id-smime-ct
+0005b294 id-smime-aa
+0005b2a0 id-smime-alg
+0005b2b0 id-smime-cd
+0005b2bc id-smime-spq
+0005b2cc id-smime-cti
+0005b2dc id-smime-mod-cms
+0005b2f0 id-smime-mod-ess
+0005b304 id-smime-mod-oid
+0005b318 id-smime-mod-msg-v3
+0005b32c id-smime-mod-ets-eSignature-88
+0005b34c id-smime-mod-ets-eSignature-97
+0005b36c id-smime-mod-ets-eSigPolicy-88
+0005b38c id-smime-mod-ets-eSigPolicy-97
+0005b3ac id-smime-ct-receipt
+0005b3c0 id-smime-ct-authData
+0005b3d8 id-smime-ct-publishCert
+0005b3f0 id-smime-ct-TSTInfo
+0005b404 id-smime-ct-TDTInfo
+0005b418 id-smime-ct-contentInfo
+0005b430 id-smime-ct-DVCSRequestData
+0005b44c id-smime-ct-DVCSResponseData
+0005b46c id-smime-aa-receiptRequest
+0005b488 id-smime-aa-securityLabel
+0005b4a4 id-smime-aa-mlExpandHistory
+0005b4c0 id-smime-aa-contentHint
+0005b4d8 id-smime-aa-msgSigDigest
+0005b4f4 id-smime-aa-encapContentType
+0005b514 id-smime-aa-contentIdentifier
+0005b534 id-smime-aa-macValue
+0005b54c id-smime-aa-equivalentLabels
+0005b56c id-smime-aa-contentReference
+0005b58c id-smime-aa-encrypKeyPref
+0005b5a8 id-smime-aa-signingCertificate
+0005b5c8 id-smime-aa-smimeEncryptCerts
+0005b5e8 id-smime-aa-timeStampToken
+0005b604 id-smime-aa-ets-sigPolicyId
+0005b620 id-smime-aa-ets-commitmentType
+0005b640 id-smime-aa-ets-signerLocation
+0005b660 id-smime-aa-ets-signerAttr
+0005b67c id-smime-aa-ets-otherSigCert
+0005b69c id-smime-aa-ets-contentTimestamp
+0005b6c0 id-smime-aa-ets-CertificateRefs
+0005b6e0 id-smime-aa-ets-RevocationRefs
+0005b700 id-smime-aa-ets-certValues
+0005b71c id-smime-aa-ets-revocationValues
+0005b740 id-smime-aa-ets-escTimeStamp
+0005b760 id-smime-aa-ets-certCRLTimestamp
+0005b784 id-smime-aa-ets-archiveTimeStamp
+0005b7a8 id-smime-aa-signatureType
+0005b7c4 id-smime-aa-dvcs-dvc
+0005b7dc id-smime-alg-ESDHwith3DES
+0005b7f8 id-smime-alg-ESDHwithRC2
+0005b814 id-smime-alg-3DESwrap
+0005b82c id-smime-alg-RC2wrap
+0005b844 id-smime-alg-ESDH
+0005b858 id-smime-alg-CMS3DESwrap
+0005b874 id-smime-alg-CMSRC2wrap
+0005b88c id-smime-cd-ldap
+0005b8a0 id-smime-spq-ets-sqt-uri
+0005b8bc id-smime-spq-ets-sqt-unotice
+0005b8dc id-smime-cti-ets-proofOfOrigin
+0005b8fc id-smime-cti-ets-proofOfReceipt
+0005b91c id-smime-cti-ets-proofOfDelivery
+0005b940 id-smime-cti-ets-proofOfSender
+0005b960 id-smime-cti-ets-proofOfApproval
+0005b984 id-smime-cti-ets-proofOfCreation
+0005b9ac id-pkix-mod
+0005b9b8 id-qt
+0005b9c0 id-it
+0005b9c8 id-pkip
+0005b9d0 id-alg
+0005b9d8 id-cmc
+0005b9e0 id-on
+0005b9e8 id-pda
+0005b9f0 id-aca
+0005b9f8 id-qcs
+0005ba00 id-cct
+0005ba08 id-pkix1-explicit-88
+0005ba20 id-pkix1-implicit-88
+0005ba38 id-pkix1-explicit-93
+0005ba50 id-pkix1-implicit-93
+0005ba68 id-mod-crmf
+0005ba74 id-mod-cmc
+0005ba80 id-mod-kea-profile-88
+0005ba98 id-mod-kea-profile-93
+0005bab0 id-mod-cmp
+0005babc id-mod-qualified-cert-88
+0005bad8 id-mod-qualified-cert-93
+0005baf4 id-mod-attribute-cert
+0005bb0c id-mod-timestamp-protocol
+0005bb28 id-mod-ocsp
+0005bb34 id-mod-dvcs
+0005bb40 id-mod-cmp2000
+0005bb50 biometricInfo
+0005bb60 Biometric Info
+0005bb70 qcStatements
+0005bb80 ac-auditEntity
+0005bb90 ac-targeting
+0005bba0 aaControls
+0005bbac sbgp-ipAddrBlock
+0005bbc0 sbgp-autonomousSysNum
+0005bbd8 sbgp-routerIdentifier
+0005bbf0 textNotice
+0005bbfc ipsecEndSystem
+0005bc0c IPSec End System
+0005bc20 ipsecTunnel
+0005bc2c IPSec Tunnel
+0005bc3c ipsecUser
+0005bc48 IPSec User
+0005bc54 DVCS
+0005bc5c dvcs
+0005bc64 id-it-caProtEncCert
+0005bc78 id-it-signKeyPairTypes
+0005bc90 id-it-encKeyPairTypes
+0005bca8 id-it-preferredSymmAlg
+0005bcc0 id-it-caKeyUpdateInfo
+0005bcd8 id-it-currentCRL
+0005bcec id-it-unsupportedOIDs
+0005bd04 id-it-subscriptionRequest
+0005bd20 id-it-subscriptionResponse
+0005bd3c id-it-keyPairParamReq
+0005bd54 id-it-keyPairParamRep
+0005bd6c id-it-revPassphrase
+0005bd80 id-it-implicitConfirm
+0005bd98 id-it-confirmWaitTime
+0005bdb0 id-it-origPKIMessage
+0005bdc8 id-regCtrl
+0005bdd4 id-regInfo
+0005bde0 id-regCtrl-regToken
+0005bdf4 id-regCtrl-authenticator
+0005be10 id-regCtrl-pkiPublicationInfo
+0005be30 id-regCtrl-pkiArchiveOptions
+0005be50 id-regCtrl-oldCertID
+0005be68 id-regCtrl-protocolEncrKey
+0005be84 id-regInfo-utf8Pairs
+0005be9c id-regInfo-certReq
+0005beb0 id-alg-des40
+0005bec0 id-alg-noSignature
+0005bed4 id-alg-dh-sig-hmac-sha1
+0005beec id-alg-dh-pop
+0005befc id-cmc-statusInfo
+0005bf10 id-cmc-identification
+0005bf28 id-cmc-identityProof
+0005bf40 id-cmc-dataReturn
+0005bf54 id-cmc-transactionId
+0005bf6c id-cmc-senderNonce
+0005bf80 id-cmc-recipientNonce
+0005bf98 id-cmc-addExtensions
+0005bfb0 id-cmc-encryptedPOP
+0005bfc4 id-cmc-decryptedPOP
+0005bfd8 id-cmc-lraPOPWitness
+0005bff0 id-cmc-getCert
+0005c000 id-cmc-getCRL
+0005c010 id-cmc-revokeRequest
+0005c028 id-cmc-regInfo
+0005c038 id-cmc-responseInfo
+0005c04c id-cmc-queryPending
+0005c060 id-cmc-popLinkRandom
+0005c078 id-cmc-popLinkWitness
+0005c090 id-cmc-confirmCertAcceptance
+0005c0b0 id-on-personalData
+0005c0c4 id-pda-dateOfBirth
+0005c0d8 id-pda-placeOfBirth
+0005c0ec id-pda-gender
+0005c0fc id-pda-countryOfCitizenship
+0005c118 id-pda-countryOfResidence
+0005c134 id-aca-authenticationInfo
+0005c150 id-aca-accessIdentity
+0005c168 id-aca-chargingIdentity
+0005c180 id-aca-group
+0005c190 id-aca-role
+0005c19c id-qcs-pkixQCSyntax-v1
+0005c1b4 id-cct-crs
+0005c1c0 id-cct-PKIData
+0005c1d0 id-cct-PKIResponse
+0005c1e4 ad_timestamping
+0005c1f4 AD Time Stamping
+0005c208 AD_DVCS
+0005c210 ad dvcs
+0005c218 basicOCSPResponse
+0005c22c Basic OCSP Response
+0005c240 OCSP Nonce
+0005c24c CrlID
+0005c254 OCSP CRL ID
+0005c260 acceptableResponses
+0005c274 Acceptable OCSP Responses
+0005c290 noCheck
+0005c298 OCSP No Check
+0005c2a8 archiveCutoff
+0005c2b8 OCSP Archive Cutoff
+0005c2cc serviceLocator
+0005c2dc OCSP Service Locator
+0005c2f4 extendedStatus
+0005c304 Extended OCSP Status
+0005c31c valid
+0005c324 path
+0005c32c trustRoot
+0005c338 Trust Root
+0005c344 rsaSignature
+0005c354 X500algorithms
+0005c364 directory services - algorithms
+0005c394 IANA
+0005c39c iana
+0005c3a4 directory
+0005c3b0 Directory
+0005c3bc mgmt
+0005c3c4 Management
+0005c3d0 experimental
+0005c3e0 Experimental
+0005c3f0 private
+0005c3f8 Private
+0005c400 security
+0005c40c Security
+0005c418 snmpv2
+0005c420 SNMPv2
+0005c428 Mail
+0005c430 enterprises
+0005c43c Enterprises
+0005c448 dcobject
+0005c454 dcObject
+0005c464 domainComponent
+0005c474 domain
+0005c47c Domain
+0005c484 selected-attribute-types
+0005c4a0 Selected Attribute Types
+0005c4bc clearance
+0005c4c8 RSA-MD4
+0005c4d0 md4WithRSAEncryption
+0005c4e8 ac-proxying
+0005c4f4 subjectInfoAccess
+0005c508 Subject Information Access
+0005c524 id-aca-encAttrs
+0005c534 role
+0005c53c policyConstraints
+0005c550 X509v3 Policy Constraints
+0005c56c targetInformation
+0005c580 X509v3 AC Targeting
+0005c594 noRevAvail
+0005c5a0 X509v3 No Revocation Available
+0005c5c0 ansi-X9-62
+0005c5cc ANSI X9.62
+0005c5d8 prime-field
+0005c5e4 characteristic-two-field
+0005c600 id-ecPublicKey
+0005c610 prime192v1
+0005c61c prime192v2
+0005c628 prime192v3
+0005c634 prime239v1
+0005c640 prime239v2
+0005c64c prime239v3
+0005c658 prime256v1
+0005c664 ecdsa-with-SHA1
+0005c674 CSPName
+0005c67c Microsoft CSP Name
+0005c690 AES-128-ECB
+0005c69c aes-128-ecb
+0005c6a8 AES-128-CBC
+0005c6b4 aes-128-cbc
+0005c6c0 AES-128-OFB
+0005c6cc aes-128-ofb
+0005c6d8 AES-128-CFB
+0005c6e4 aes-128-cfb
+0005c6f0 AES-192-ECB
+0005c6fc aes-192-ecb
+0005c708 AES-192-CBC
+0005c714 aes-192-cbc
+0005c720 AES-192-OFB
+0005c72c aes-192-ofb
+0005c738 AES-192-CFB
+0005c744 aes-192-cfb
+0005c750 AES-256-ECB
+0005c75c aes-256-ecb
+0005c768 AES-256-CBC
+0005c774 aes-256-cbc
+0005c780 AES-256-OFB
+0005c78c aes-256-ofb
+0005c798 AES-256-CFB
+0005c7a4 aes-256-cfb
+0005c7b0 holdInstructionCode
+0005c7c4 Hold Instruction Code
+0005c7dc holdInstructionNone
+0005c7f0 Hold Instruction None
+0005c808 holdInstructionCallIssuer
+0005c824 Hold Instruction Call Issuer
+0005c844 holdInstructionReject
+0005c85c Hold Instruction Reject
+0005c87c pilot
+0005c884 pilotAttributeType
+0005c898 pilotAttributeSyntax
+0005c8b0 pilotObjectClass
+0005c8c4 pilotGroups
+0005c8d0 iA5StringSyntax
+0005c8e0 caseIgnoreIA5StringSyntax
+0005c8fc pilotObject
+0005c908 pilotPerson
+0005c914 account
+0005c91c document
+0005c928 room
+0005c930 documentSeries
+0005c940 rFC822localPart
+0005c950 dNSDomain
+0005c95c domainRelatedObject
+0005c970 friendlyCountry
+0005c980 simpleSecurityObject
+0005c998 pilotOrganization
+0005c9ac pilotDSA
+0005c9b8 qualityLabelledData
+0005c9d0 userId
+0005c9d8 textEncodedORAddress
+0005c9f0 mail
+0005c9f8 rfc822Mailbox
+0005ca08 info
+0005ca10 favouriteDrink
+0005ca20 roomNumber
+0005ca2c photo
+0005ca34 userClass
+0005ca40 host
+0005ca48 manager
+0005ca50 documentIdentifier
+0005ca64 documentTitle
+0005ca74 documentVersion
+0005ca84 documentAuthor
+0005ca94 documentLocation
+0005caa8 homeTelephoneNumber
+0005cabc secretary
+0005cac8 otherMailbox
+0005cad8 lastModifiedTime
+0005caec lastModifiedBy
+0005cafc aRecord
+0005cb04 pilotAttributeType27
+0005cb1c mXRecord
+0005cb28 nSRecord
+0005cb34 sOARecord
+0005cb40 cNAMERecord
+0005cb4c associatedDomain
+0005cb60 associatedName
+0005cb70 homePostalAddress
+0005cb84 personalTitle
+0005cb94 mobileTelephoneNumber
+0005cbac pagerTelephoneNumber
+0005cbc4 friendlyCountryName
+0005cbd8 organizationalStatus
+0005cbf0 janetMailbox
+0005cc00 mailPreferenceOption
+0005cc18 buildingName
+0005cc28 dSAQuality
+0005cc34 singleLevelQuality
+0005cc48 subtreeMinimumQuality
+0005cc60 subtreeMaximumQuality
+0005cc78 personalSignature
+0005cc8c dITRedirect
+0005cc98 audio
+0005cca0 documentPublisher
+0005ccb4 x500UniqueIdentifier
+0005cccc mime-mhs
+0005ccd8 MIME MHS
+0005cce4 mime-mhs-headings
+0005ccf8 mime-mhs-bodies
+0005cd08 id-hex-partial-message
+0005cd20 id-hex-multipart-message
+0005cd3c generationQualifier
+0005cd50 pseudonym
+0005cd5c id-set
+0005cd64 Secure Electronic Transactions
+0005cd84 set-ctype
+0005cd90 content types
+0005cda0 set-msgExt
+0005cdac message extensions
+0005cdc0 set-attr
+0005cdcc set-policy
+0005cdd8 set-certExt
+0005cde4 certificate extensions
+0005cdfc set-brand
+0005ce08 setct-PANData
+0005ce18 setct-PANToken
+0005ce28 setct-PANOnly
+0005ce38 setct-OIData
+0005ce48 setct-PI
+0005ce54 setct-PIData
+0005ce64 setct-PIDataUnsigned
+0005ce7c setct-HODInput
+0005ce8c setct-AuthResBaggage
+0005cea4 setct-AuthRevReqBaggage
+0005cebc setct-AuthRevResBaggage
+0005ced4 setct-CapTokenSeq
+0005cee8 setct-PInitResData
+0005cefc setct-PI-TBS
+0005cf0c setct-PResData
+0005cf1c setct-AuthReqTBS
+0005cf30 setct-AuthResTBS
+0005cf44 setct-AuthResTBSX
+0005cf58 setct-AuthTokenTBS
+0005cf6c setct-CapTokenData
+0005cf80 setct-CapTokenTBS
+0005cf94 setct-AcqCardCodeMsg
+0005cfac setct-AuthRevReqTBS
+0005cfc0 setct-AuthRevResData
+0005cfd8 setct-AuthRevResTBS
+0005cfec setct-CapReqTBS
+0005cffc setct-CapReqTBSX
+0005d010 setct-CapResData
+0005d024 setct-CapRevReqTBS
+0005d038 setct-CapRevReqTBSX
+0005d04c setct-CapRevResData
+0005d060 setct-CredReqTBS
+0005d074 setct-CredReqTBSX
+0005d088 setct-CredResData
+0005d09c setct-CredRevReqTBS
+0005d0b0 setct-CredRevReqTBSX
+0005d0c8 setct-CredRevResData
+0005d0e0 setct-PCertReqData
+0005d0f4 setct-PCertResTBS
+0005d108 setct-BatchAdminReqData
+0005d120 setct-BatchAdminResData
+0005d138 setct-CardCInitResTBS
+0005d150 setct-MeAqCInitResTBS
+0005d168 setct-RegFormResTBS
+0005d17c setct-CertReqData
+0005d190 setct-CertReqTBS
+0005d1a4 setct-CertResData
+0005d1b8 setct-CertInqReqTBS
+0005d1cc setct-ErrorTBS
+0005d1dc setct-PIDualSignedTBE
+0005d1f4 setct-PIUnsignedTBE
+0005d208 setct-AuthReqTBE
+0005d21c setct-AuthResTBE
+0005d230 setct-AuthResTBEX
+0005d244 setct-AuthTokenTBE
+0005d258 setct-CapTokenTBE
+0005d26c setct-CapTokenTBEX
+0005d280 setct-AcqCardCodeMsgTBE
+0005d298 setct-AuthRevReqTBE
+0005d2ac setct-AuthRevResTBE
+0005d2c0 setct-AuthRevResTBEB
+0005d2d8 setct-CapReqTBE
+0005d2e8 setct-CapReqTBEX
+0005d2fc setct-CapResTBE
+0005d30c setct-CapRevReqTBE
+0005d320 setct-CapRevReqTBEX
+0005d334 setct-CapRevResTBE
+0005d348 setct-CredReqTBE
+0005d35c setct-CredReqTBEX
+0005d370 setct-CredResTBE
+0005d384 setct-CredRevReqTBE
+0005d398 setct-CredRevReqTBEX
+0005d3b0 setct-CredRevResTBE
+0005d3c4 setct-BatchAdminReqTBE
+0005d3dc setct-BatchAdminResTBE
+0005d3f4 setct-RegFormReqTBE
+0005d408 setct-CertReqTBE
+0005d41c setct-CertReqTBEX
+0005d430 setct-CertResTBE
+0005d444 setct-CRLNotificationTBS
+0005d460 setct-CRLNotificationResTBS
+0005d47c setct-BCIDistributionTBS
+0005d498 setext-genCrypt
+0005d4a8 generic cryptogram
+0005d4bc setext-miAuth
+0005d4cc merchant initiated auth
+0005d4e4 setext-pinSecure
+0005d4f8 setext-pinAny
+0005d508 setext-track2
+0005d518 setext-cv
+0005d524 additional verification
+0005d53c set-policy-root
+0005d54c setCext-hashedRoot
+0005d560 setCext-certType
+0005d574 setCext-merchData
+0005d588 setCext-cCertRequired
+0005d5a0 setCext-tunneling
+0005d5b4 setCext-setExt
+0005d5c4 setCext-setQualf
+0005d5d8 setCext-PGWYcapabilities
+0005d5f4 setCext-TokenIdentifier
+0005d60c setCext-Track2Data
+0005d620 setCext-TokenType
+0005d634 setCext-IssuerCapabilities
+0005d650 setAttr-Cert
+0005d660 setAttr-PGWYcap
+0005d670 payment gateway capabilities
+0005d690 setAttr-TokenType
+0005d6a4 setAttr-IssCap
+0005d6b4 issuer capabilities
+0005d6c8 set-rootKeyThumb
+0005d6dc set-addPolicy
+0005d6ec setAttr-Token-EMV
+0005d700 setAttr-Token-B0Prime
+0005d718 setAttr-IssCap-CVM
+0005d72c setAttr-IssCap-T2
+0005d740 setAttr-IssCap-Sig
+0005d754 setAttr-GenCryptgrm
+0005d768 generate cryptogram
+0005d77c setAttr-T2Enc
+0005d78c encrypted track 2
+0005d7a0 setAttr-T2cleartxt
+0005d7b4 cleartext track 2
+0005d7c8 setAttr-TokICCsig
+0005d7dc ICC or token signature
+0005d7f4 setAttr-SecDevSig
+0005d808 secure device signature
+0005d820 set-brand-IATA-ATA
+0005d834 set-brand-Diners
+0005d848 set-brand-AmericanExpress
+0005d864 set-brand-JCB
+0005d874 set-brand-Visa
+0005d884 set-brand-MasterCard
+0005d89c set-brand-Novus
+0005d8ac DES-CDMF
+0005d8b8 des-cdmf
+0005d8c4 rsaOAEPEncryptionSET
+0005d8dc ITU-T
+0005d8e4 itu-t
+0005d8ec JOINT-ISO-ITU-T
+0005d8fc joint-iso-itu-t
+0005d90c international-organizations
+0005d928 International Organizations
+0005d944 msSmartcardLogin
+0005d958 Microsoft Smartcardlogin
+0005d974 msUPN
+0005d97c Microsoft Universal Principal Name
+0005d9a0 AES-128-CFB1
+0005d9b0 aes-128-cfb1
+0005d9c0 AES-192-CFB1
+0005d9d0 aes-192-cfb1
+0005d9e0 AES-256-CFB1
+0005d9f0 aes-256-cfb1
+0005da00 AES-128-CFB8
+0005da10 aes-128-cfb8
+0005da20 AES-192-CFB8
+0005da30 aes-192-cfb8
+0005da40 AES-256-CFB8
+0005da50 aes-256-cfb8
+0005da60 DES-CFB1
+0005da6c des-cfb1
+0005da78 DES-CFB8
+0005da84 des-cfb8
+0005da90 DES-EDE3-CFB1
+0005daa0 des-ede3-cfb1
+0005dab0 DES-EDE3-CFB8
+0005dac0 des-ede3-cfb8
+0005dad0 street
+0005dad8 streetAddress
+0005dae8 postalCode
+0005daf4 id-ppl
+0005dafc proxyCertInfo
+0005db0c Proxy Certificate Information
+0005db2c id-ppl-anyLanguage
+0005db40 Any language
+0005db50 id-ppl-inheritAll
+0005db64 Inherit all
+0005db70 nameConstraints
+0005db80 X509v3 Name Constraints
+0005db98 id-ppl-independent
+0005dbac Independent
+0005dbb8 RSA-SHA256
+0005dbc4 sha256WithRSAEncryption
+0005dbdc RSA-SHA384
+0005dbe8 sha384WithRSAEncryption
+0005dc00 RSA-SHA512
+0005dc0c sha512WithRSAEncryption
+0005dc24 RSA-SHA224
+0005dc30 sha224WithRSAEncryption
+0005dc48 sha256
+0005dc50 sha384
+0005dc58 sha512
+0005dc60 sha224
+0005dc68 identified-organization
+0005dc80 certicom-arc
+0005dc94 wap-wsg
+0005dc9c id-characteristic-two-basis
+0005dcb8 onBasis
+0005dcc0 tpBasis
+0005dcc8 ppBasis
+0005dcd0 c2pnb163v1
+0005dcdc c2pnb163v2
+0005dce8 c2pnb163v3
+0005dcf4 c2pnb176v1
+0005dd00 c2tnb191v1
+0005dd0c c2tnb191v2
+0005dd18 c2tnb191v3
+0005dd24 c2onb191v4
+0005dd30 c2onb191v5
+0005dd3c c2pnb208w1
+0005dd48 c2tnb239v1
+0005dd54 c2tnb239v2
+0005dd60 c2tnb239v3
+0005dd6c c2onb239v4
+0005dd78 c2onb239v5
+0005dd84 c2pnb272w1
+0005dd90 c2pnb304w1
+0005dd9c c2tnb359v1
+0005dda8 c2pnb368w1
+0005ddb4 c2tnb431r1
+0005ddc0 secp112r1
+0005ddcc secp112r2
+0005ddd8 secp128r1
+0005dde4 secp128r2
+0005ddf0 secp160k1
+0005ddfc secp160r1
+0005de08 secp160r2
+0005de14 secp192k1
+0005de20 secp224k1
+0005de2c secp224r1
+0005de38 secp256k1
+0005de44 secp384r1
+0005de50 secp521r1
+0005de5c sect113r1
+0005de68 sect113r2
+0005de74 sect131r1
+0005de80 sect131r2
+0005de8c sect163k1
+0005de98 sect163r1
+0005dea4 sect163r2
+0005deb0 sect193r1
+0005debc sect193r2
+0005dec8 sect233k1
+0005ded4 sect233r1
+0005dee0 sect239k1
+0005deec sect283k1
+0005def8 sect283r1
+0005df04 sect409k1
+0005df10 sect409r1
+0005df1c sect571k1
+0005df28 sect571r1
+0005df34 wap-wsg-idm-ecid-wtls1
+0005df4c wap-wsg-idm-ecid-wtls3
+0005df64 wap-wsg-idm-ecid-wtls4
+0005df7c wap-wsg-idm-ecid-wtls5
+0005df94 wap-wsg-idm-ecid-wtls6
+0005dfac wap-wsg-idm-ecid-wtls7
+0005dfc4 wap-wsg-idm-ecid-wtls8
+0005dfdc wap-wsg-idm-ecid-wtls9
+0005dff4 wap-wsg-idm-ecid-wtls10
+0005e00c wap-wsg-idm-ecid-wtls11
+0005e024 wap-wsg-idm-ecid-wtls12
+0005e03c anyPolicy
+0005e048 X509v3 Any Policy
+0005e05c policyMappings
+0005e06c X509v3 Policy Mappings
+0005e084 inhibitAnyPolicy
+0005e098 X509v3 Inhibit Any Policy
+0005e0b4 Oakley-EC2N-3
+0005e0c4 ipsec3
+0005e0cc Oakley-EC2N-4
+0005e0dc ipsec4
+0005e0e4 CAMELLIA-128-CBC
+0005e0f8 camellia-128-cbc
+0005e10c CAMELLIA-192-CBC
+0005e120 camellia-192-cbc
+0005e134 CAMELLIA-256-CBC
+0005e148 camellia-256-cbc
+0005e15c CAMELLIA-128-ECB
+0005e170 camellia-128-ecb
+0005e184 CAMELLIA-192-ECB
+0005e198 camellia-192-ecb
+0005e1ac CAMELLIA-256-ECB
+0005e1c0 camellia-256-ecb
+0005e1d4 CAMELLIA-128-CFB
+0005e1e8 camellia-128-cfb
+0005e1fc CAMELLIA-192-CFB
+0005e210 camellia-192-cfb
+0005e224 CAMELLIA-256-CFB
+0005e238 camellia-256-cfb
+0005e24c CAMELLIA-128-CFB1
+0005e260 camellia-128-cfb1
+0005e274 CAMELLIA-192-CFB1
+0005e288 camellia-192-cfb1
+0005e29c CAMELLIA-256-CFB1
+0005e2b0 camellia-256-cfb1
+0005e2c4 CAMELLIA-128-CFB8
+0005e2d8 camellia-128-cfb8
+0005e2ec CAMELLIA-192-CFB8
+0005e300 camellia-192-cfb8
+0005e314 CAMELLIA-256-CFB8
+0005e328 camellia-256-cfb8
+0005e33c CAMELLIA-128-OFB
+0005e350 camellia-128-ofb
+0005e364 CAMELLIA-192-OFB
+0005e378 camellia-192-ofb
+0005e38c CAMELLIA-256-OFB
+0005e3a0 camellia-256-ofb
+0005e3b4 subjectDirectoryAttributes
+0005e3d0 X509v3 Subject Directory Attributes
+0005e3f4 issuingDistributionPoint
+0005e410 X509v3 Issuing Distrubution Point
+0005e434 certificateIssuer
+0005e448 X509v3 Certificate Issuer
+0005e464 KISA
+0005e46c kisa
+0005e474 SEED-ECB
+0005e480 seed-ecb
+0005e48c SEED-CBC
+0005e498 seed-cbc
+0005e4a4 SEED-OFB
+0005e4b0 seed-ofb
+0005e4bc SEED-CFB
+0005e4c8 seed-cfb
+0005e4d4 HMAC-MD5
+0005e4e0 hmac-md5
+0005e4ec HMAC-SHA1
+0005e4f8 hmac-sha1
+0005e504 id-PasswordBasedMAC
+0005e518 password based MAC
+0005e52c id-DHBasedMac
+0005e53c Diffie-Hellman based MAC
+0005e558 id-it-suppLangTags
+0005e56c caRepository
+0005e57c CA Repository
+0005e58c id-smime-ct-compressedData
+0005e5a8 id-ct-asciiTextWithCRLF
+0005e5c0 id-aes128-wrap
+0005e5d0 id-aes192-wrap
+0005e5e0 id-aes256-wrap
+0005e5f0 ecdsa-with-Recommended
+0005e608 ecdsa-with-Specified
+0005e620 ecdsa-with-SHA224
+0005e634 ecdsa-with-SHA256
+0005e648 ecdsa-with-SHA384
+0005e65c ecdsa-with-SHA512
+0005e670 hmacWithMD5
+0005e67c hmacWithSHA224
+0005e68c hmacWithSHA256
+0005e69c hmacWithSHA384
+0005e6ac hmacWithSHA512
+0005e6bc dsa_with_SHA224
+0005e6cc dsa_with_SHA256
+0005e6dc whirlpool
+0005e6e8 cryptopro
+0005e6f4 cryptocom
+0005e700 id-GostR3411-94-with-GostR3410-2001
+0005e724 GOST R 34.11-94 with GOST R 34.10-2001
+0005e74c id-GostR3411-94-with-GostR3410-94
+0005e770 GOST R 34.11-94 with GOST R 34.10-94
+0005e798 md_gost94
+0005e7a4 GOST R 34.11-94
+0005e7b4 id-HMACGostR3411-94
+0005e7c8 HMAC GOST 34.11-94
+0005e7dc gost2001
+0005e7e8 GOST R 34.10-2001
+0005e7fc gost94
+0005e804 GOST R 34.10-94
+0005e814 gost89
+0005e81c GOST 28147-89
+0005e82c gost89-cnt
+0005e838 gost-mac
+0005e844 GOST 28147-89 MAC
+0005e858 prf-gostr3411-94
+0005e86c GOST R 34.11-94 PRF
+0005e880 id-GostR3410-2001DH
+0005e894 GOST R 34.10-2001 DH
+0005e8ac id-GostR3410-94DH
+0005e8c0 GOST R 34.10-94 DH
+0005e8d4 id-Gost28147-89-CryptoPro-KeyMeshing
+0005e8fc id-Gost28147-89-None-KeyMeshing
+0005e91c id-GostR3411-94-TestParamSet
+0005e93c id-GostR3411-94-CryptoProParamSet
+0005e960 id-Gost28147-89-TestParamSet
+0005e980 id-Gost28147-89-CryptoPro-A-ParamSet
+0005e9a8 id-Gost28147-89-CryptoPro-B-ParamSet
+0005e9d0 id-Gost28147-89-CryptoPro-C-ParamSet
+0005e9f8 id-Gost28147-89-CryptoPro-D-ParamSet
+0005ea20 id-Gost28147-89-CryptoPro-Oscar-1-1-ParamSet
+0005ea50 id-Gost28147-89-CryptoPro-Oscar-1-0-ParamSet
+0005ea80 id-Gost28147-89-CryptoPro-RIC-1-ParamSet
+0005eaac id-GostR3410-94-TestParamSet
+0005eacc id-GostR3410-94-CryptoPro-A-ParamSet
+0005eaf4 id-GostR3410-94-CryptoPro-B-ParamSet
+0005eb1c id-GostR3410-94-CryptoPro-C-ParamSet
+0005eb44 id-GostR3410-94-CryptoPro-D-ParamSet
+0005eb6c id-GostR3410-94-CryptoPro-XchA-ParamSet
+0005eb94 id-GostR3410-94-CryptoPro-XchB-ParamSet
+0005ebbc id-GostR3410-94-CryptoPro-XchC-ParamSet
+0005ebe4 id-GostR3410-2001-TestParamSet
+0005ec04 id-GostR3410-2001-CryptoPro-A-ParamSet
+0005ec2c id-GostR3410-2001-CryptoPro-B-ParamSet
+0005ec54 id-GostR3410-2001-CryptoPro-C-ParamSet
+0005ec7c id-GostR3410-2001-CryptoPro-XchA-ParamSet
+0005eca8 id-GostR3410-2001-CryptoPro-XchB-ParamSet
+0005ecd4 id-GostR3410-94-a
+0005ece8 id-GostR3410-94-aBis
+0005ed00 id-GostR3410-94-b
+0005ed14 id-GostR3410-94-bBis
+0005ed2c id-Gost28147-89-cc
+0005ed40 GOST 28147-89 Cryptocom ParamSet
+0005ed64 gost94cc
+0005ed70 GOST 34.10-94 Cryptocom
+0005ed88 gost2001cc
+0005ed94 GOST 34.10-2001 Cryptocom
+0005edb0 id-GostR3411-94-with-GostR3410-94-cc
+0005edd8 GOST R 34.11-94 with GOST R 34.10-94 Cryptocom
+0005ee08 id-GostR3411-94-with-GostR3410-2001-cc
+0005ee30 GOST R 34.11-94 with GOST R 34.10-2001 Cryptocom
+0005ee64 id-GostR3410-2001-ParamSet-cc
+0005ee84 GOST R 3410-2001 Parameter Set Cryptocom
+0005eeb0 HMAC
+0005eeb8 hmac
+0005eec0 LocalKeySet
+0005eecc Microsoft Local Key set
+0005eee4 freshestCRL
+0005eef0 X509v3 Freshest CRL
+0005ef04 id-on-permanentIdentifier
+0005ef20 Permanent Identifier
+0005ef38 searchGuide
+0005ef44 businessCategory
+0005ef58 postalAddress
+0005ef68 postOfficeBox
+0005ef78 physicalDeliveryOfficeName
+0005ef94 telephoneNumber
+0005efa4 telexNumber
+0005efb0 teletexTerminalIdentifier
+0005efcc facsimileTelephoneNumber
+0005efe8 x121Address
+0005eff4 internationaliSDNNumber
+0005f00c registeredAddress
+0005f020 destinationIndicator
+0005f038 preferredDeliveryMethod
+0005f050 presentationAddress
+0005f064 supportedApplicationContext
+0005f080 owner
+0005f088 roleOccupant
+0005f098 seeAlso
+0005f0a0 userPassword
+0005f0b0 userCertificate
+0005f0c0 cACertificate
+0005f0d0 authorityRevocationList
+0005f0e8 certificateRevocationList
+0005f104 crossCertificatePair
+0005f11c enhancedSearchGuide
+0005f130 protocolInformation
+0005f144 distinguishedName
+0005f158 uniqueMember
+0005f168 houseIdentifier
+0005f178 supportedAlgorithms
+0005f18c deltaRevocationList
+0005f1a0 dmdName
+0005fec8 lib/openssl/crypto/objects/obj_lib.c
+0005ff24 dmp1
+0005ff2c dmq1
+0005ff34 iqmp
+0005ff64 lib/openssl/crypto/rsa/rsa_eay.c
+0005ff88 Openssl LK: Removed rand dependency in rsa_eay.c
+0005ffbc Eric Young's PKCS#1 RSA
+0005ffd4 lib/openssl/crypto/rsa/rsa_lib.c
+0005fff8 lib/openssl/crypto/rsa/rsa_none.c
+0006001c lib/openssl/crypto/rsa/rsa_pk1.c
+00060040 Openssl LK: Removing rand dependency in rsa_pk1.c
+00060074 lib/openssl/crypto/rsa/rsa_x931.c
+00060098 lib/openssl/crypto/stack/stack.c
+000600bc NO X509_NAME
+000600cc lib/openssl/crypto/x509/x509_obj.c
+000600f0 0123456789ABCDEF
+0006015c AUTHORITY_KEYID
+0006016c serial
+0006022c %*sCPS: %s
+00060238 %*sUser Notice:
+0006024c %*sOrganization: %s
+00060264 %*sNumber%s: 
+00060278 %*sExplicit Text: %s
+00060290 %*sUnknown Qualifier: 
+000602a8 %*sPolicy: 
+000602b4 lib/openssl/crypto/x509v3/v3_cpols.c
+000602dc section:
+000602e8 ,name:
+000602f0 ,value:
+000602f8 ia5org
+00060300 policyIdentifier
+00060318 userNotice
+00060324 explicitText
+00060334 organization
+00060344 noticeNumbers
+00060354 Non Critical
+00060364 %*s%s
+0006036c %*sNo Qualifiers
+00060380 NOTICEREF
+0006038c noticenos
+00060398 USERNOTICE
+000603a4 noticeref
+000603b0 exptext
+000603b8 POLICYQUALINFO
+000603c8 pqualid
+000603d0 d.cpsuri
+000603dc d.usernotice
+000603ec d.other
+000603f4 POLICYINFO
+00060400 policyid
+0006040c qualifiers
+00060418 CERTIFICATEPOLICIES
+00060568 %*s%s:
+00060574 <EMPTY>
+00060584 %*sFull Name:
+00060594 %*sRelative Name:
+000605ac Reasons
+000605b4 %*sCRL Issuer:
+000605c4 %*sOnly User Certificates
+000605e0 %*sOnly CA Certificates
+000605fc %*sIndirect CRL
+00060610 Only Some Reasons
+00060624 %*sOnly Attribute Certificates
+00060644 %*s<EMPTY>
+00060650 lib/openssl/crypto/x509v3/v3_crld.c
+00060674 fullname
+00060680 relativename
+00060690 CRLissuer
+0006069c onlyuser
+000606a8 onlyCA
+000606b0 onlyAA
+000606b8 indirectCRL
+000606c4 onlysomereasons
+000606d4 ISSUING_DIST_POINT
+000606e8 distpoint
+000606f4 onlyattr
+00060700 CRL_DIST_POINTS
+00060710 CRLDistributionPoints
+00060728 DIST_POINT_NAME
+00060738 name.fullname
+00060748 name.relativename
+0006075c Unused
+00060764 unused
+0006076c Key Compromise
+0006077c keyCompromise
+0006078c CA Compromise
+0006079c CACompromise
+000607ac Affiliation Changed
+000607c0 affiliationChanged
+000607d4 Superseded
+000607e0 superseded
+000607ec Cessation Of Operation
+00060804 cessationOfOperation
+0006081c Certificate Hold
+00060830 certificateHold
+00060840 Privilege Withdrawn
+00060854 privilegeWithdrawn
+00060868 AA Compromise
+00060878 AACompromise
+000609a4 GENERAL_NAMES
+000609b4 GeneralNames
+000609c4 GENERAL_NAME
+000609d4 d.otherName
+000609e0 d.rfc822Name
+000609f0 d.dNSName
+000609fc d.x400Address
+00060a0c d.directoryName
+00060a1c d.ediPartyName
+00060a2c d.uniformResourceIdentifier
+00060a48 d.iPAddress
+00060a54 d.registeredID
+00060a64 EDIPARTYNAME
+00060a74 nameAssigner
+00060a84 partyName
+00060a90 OTHERNAME
+00060a9c type_id
+00060b70 permitted
+00060b7c excluded
+00060b88 lib/openssl/crypto/x509v3/v3_ncons.c
+00060bb0 %*s%s:
+00060bbc %d.%d.%d.%d/%d.%d.%d.%d
+00060bd8 IP Address:<invalid>
+00060bf0 Permitted
+00060bfc Excluded
+00060c08 NAME_CONSTRAINTS
+00060c1c permittedSubtrees
+00060c30 excludedSubtrees
+00060c44 GENERAL_SUBTREE
+00060c54 base
+00060c5c minimum
+00060c64 maximum
+000610dc ldoa
+000610e4 swen
+00061108 ldoa
+00061110 swen
+00061134 ldoa
+0006113c swen
+00061160 ldoa
+00061168 swen
+0006118c ldoa
+00061194 swen
+000611b8 ldoa
+000611c0 swen
+000611e4 ldoa
+000611ec swen
+00061210 ldoa
+00061218 swen
+000620f8 RLOG
+00063138 keystore
+000631ac config
+000631c0  androidboot.mode=kcpermissive kcdroidboot.mode=f-ksg
+000633c0 ANDROID-BOOT!
+00063488  7!K"g#g$g%g&
+000634c8 Log type: B - since boot(excluding boot rom).  D - delta
+0006350c Format: Log Type - Time(microsec) - Message

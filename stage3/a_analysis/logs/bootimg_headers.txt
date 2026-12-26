@@ -1,0 +1,28 @@
+=== boot ===
+magic=b'ANDROID!' kernel_size=6866624 kernel_addr=0x80008000 ramdisk_size=686344 ramdisk_addr=0x81000000 second_size=0 tags=0x80000100 page_size=2048 field40=0x64c800 os_version=0x0
+cmdline=console=ttyHSL0,115200,n8 no_console_suspend=1 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x3F ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci lpm_levels.sleep_disabled=1 earlyprintk extra=''
+kernel_off=0x800 ramdisk_off=0x68d000 second_off=0x735000 used_end=0x735000 part_size=0x1000000
+kernel first bytes: 0000a0e10000a0e1 ramdisk first bytes: 1f8b080000000000 second first bytes: 
+ramdisk decompressed size 1376512 magic b'070701'
+kernel not gzip at start 0000a0e10000a0e10000a0e10000a0e1
+=== recovery ===
+magic=b'ANDROID!' kernel_size=6866624 kernel_addr=0x80008000 ramdisk_size=1139547 ramdisk_addr=0x81000000 second_size=0 tags=0x80000100 page_size=2048 field40=0x64c800 os_version=0x0
+cmdline=console=ttyHSL0,115200,n8 no_console_suspend=1 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x3F ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci lpm_levels.sleep_disabled=1 earlyprintk extra=''
+kernel_off=0x800 ramdisk_off=0x68d000 second_off=0x7a3800 used_end=0x7a3800 part_size=0x1000000
+kernel first bytes: 0000a0e10000a0e1 ramdisk first bytes: 1f8b080000000000 second first bytes: 
+ramdisk decompressed size 1916160 magic b'070701'
+kernel not gzip at start 0000a0e10000a0e10000a0e10000a0e1
+=== fota ===
+magic=b'ANDROID!' kernel_size=6866624 kernel_addr=0x80008000 ramdisk_size=2314884 ramdisk_addr=0x82000000 second_size=0 tags=0x81e00000 page_size=2048 field40=0x64c800 os_version=0x0
+cmdline=console=ttyHSL0,115200,n8 no_console_suspend=1 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x3F ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci lpm_levels.sleep_disabled=1 earlyprintk extra=''
+kernel_off=0x800 ramdisk_off=0x68d000 second_off=0x8c2800 used_end=0x8c2800 part_size=0x1000000
+kernel first bytes: 0000a0e10000a0e1 ramdisk first bytes: 1f8b080000000000 second first bytes: 
+ramdisk decompressed size 4516864 magic b'070701'
+kernel not gzip at start 0000a0e10000a0e10000a0e10000a0e1
+=== fotabk ===
+magic=b'ANDROID!' kernel_size=6866616 kernel_addr=0x80008000 ramdisk_size=2314881 ramdisk_addr=0x82000000 second_size=0 tags=0x81e00000 page_size=2048 field40=0x64c800 os_version=0x0
+cmdline=console=ttyHSL0,115200,n8 no_console_suspend=1 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x3F ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci lpm_levels.sleep_disabled=1 earlyprintk extra=''
+kernel_off=0x800 ramdisk_off=0x68d000 second_off=0x8c2800 used_end=0x8c2800 part_size=0x1000000
+kernel first bytes: 0000a0e10000a0e1 ramdisk first bytes: 1f8b080000000000 second first bytes: 
+ramdisk decompressed size 4516864 magic b'070701'
+kernel not gzip at start 0000a0e10000a0e10000a0e10000a0e1

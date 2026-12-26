@@ -1,0 +1,6107 @@
+ELF
+/@L
+z2b
+Mp;
+s:"
+A]vw
+6)_M
+"R-
+or	
+Dja
+kWk
+rTM
+5#NGb
+DN]TN
+>:n
+0q1
+US1
+California1&0$
+Generated Test Attestation CA1
+SecTools1
+	San Diego0
+180711175935Z
+380706175935Z0
+US1
+SecTools Test User1
+	San Diego1
+SecTools1
+California1"0 
+01 0000000000000009 SW_ID1"0 
+02 0000000000000000 HW_ID1
+04 0000 OEM_ID1
+05 000000A8 SW_SIZE1
+06 0000 MODEL_ID1
+07 0001 SHA2561"0 
+03 0000000000000002 DEBUG0
+."rg
+m^G
+<&:d
+&zv"
+:((
+O[x
+ZjtD
+dX>aR
+[#_jK
+6v=
+`.,
+CO]
+z0x0:
+3010/
+)http://crl.qdst.com/crls/qctdevattest.crl0
+tU:M
+~z>
+;zEx1
+0[R
+MMKX
+q`C
+%Ez
+5Zw&
+9er
+xY]Y
+US1
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+180711175935Z
+380706175935Z0q1
+US1
+California1&0$
+Generated Test Attestation CA1
+SecTools1
+	San Diego0
+L[S
+cs]
+r7f
+j8)
+Lim]
+S@J\Z
+yuQ&
+4]m
+qf.(vLAc
+`0^0
+9^5?
+X--
+p42
+	?/
+,j4
+Ic7
+vg@^`
+~3.
+KPj
+`vG
+#km
+US1
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+180711175935Z
+380706175935Z0
+US1
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+Nf@)
+8SP
+Wa:
+0F]2-A?h
+Q7&r
+C4&/2Q
+Jm;
+e*9mr
+<0:0
+9^5?
+cD0r
+V1r'
+[8h
+/YXx~
+kbus3BKt#
+gOH
+g?H
+goH
+d?H
+d/H
+g?H
+g/H
+0@-
+gOH
+d/H
+g?H
+g?H
+0@-
+gOH
+g?H
+J0@
+0@-
+gOH
+g?H
+f7G
+J0@
+g?H
+g?H
+0@-
+gOH
+d?H
+d/H
+gOH
+e?H
+gOH
+g?H
+e/H
+gOH
+d/H
+g?H
+g?H
+p@-
+gOH
+p@-
+gOH
+0@-
+gOH
+g_H
+g?H
+gOH
+s @
+p0@
+p@-
+gOH
+R!B
+g?H
+d?H
+d/H
+g?H
+goH
+d?H
+d/H
+g?H
+0@-
+gOH
+0@-
+gOH
+g_H
+goH
+gOH
+g?H
+p@-
+g_H
+ #H
+g?H
+0@-
+gOH
+e?H
+e?H
+p@-
+g_H
+$1@
+eOH
+d?H
+d/H
+g?H
+e?H
+p@-
+gOH
+g?H
+gOH
+p@-
+gOH
+e?H
+e?H
+ 0	
+e?H
+e?H
+e?H
+gOH
+gOH
+g?H
+gOH
+g?H
+J @
+g?H
+g?H
+d?H
+d/H
+d/H
+g?H
+g?H
+g?H
+g?H
+0@-
+gOH
+d/H
+d?H
+d/H
+g_H
+d/H
+d?H
+d/H
+d?H
+d/H
+p@-
+gOH
+d/H
+d/H
+d?H
+d/H
+d?H
+d/H
+p@-
+g_H
+d/H
+d/H
+d/H
+d/H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+g_H
+d/H
+d/H
+d/H
+d/H
+p@-
+gOH
+0@-
+gOH
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+gOH
+gOH
+0@-
+gOH
+d?H
+d/H
+gOH
+gOH
+d?H
+d/H
+0@-
+gOH
+d/H
+d/H
+d?H
+d/H
+g?H
+0@-
+g/H
+g?H
+g?H
+0@-
+gOH
+d?H
+d/H
+d?H
+d/H
+e?H
+g/H
+0@-
+g?H
+gOH
+f?H
+p@-
+gOH
+f?H
+gOH
+f_H
+gOH
+p2`
+(3`
+83`
+H3`
+X3`
+h3`
+x3`
+d?H
+d/H
+g_H
+fOH
+^3N
+d?H
+d/H
+e?H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+fOH
+goH
+^3N
+0@-
+gOH
+f_H
+d?H
+d/H
+g?H
+f?H
+g?H
+f/H
+g?H
+f/H
+gOH
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+ =`
+D=`
+h<`
+h=`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+@>`
+h<`
+h<`
+d>`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+h<`
+0<`
+goH
+goH
+e?H
+I0B
+R4E
+g?H
+g?H
+gOH
+goH
+g?H
+g?H
+gOH
+g_H
+g?H
+g_H
+dOH
+d?H
+d/H
+d/H
+gOH
+d?H
+d/H
+g?H
+g?H
+0@-
+gOH
+g?H
+0@-
+gOH
+g?H
+g/H
+g?H
+g?H
+g/H
+g/H
+g?H
+gOH
+d?H
+d/H
+g?H
+g?H
+gOH
+d/H
+gOH
+d?H
+d/H
+g?H
+g?H
+gOH
+gOH
+d0@
+g?H
+d?H
+d/H
+gOH
+g?H
+p@-
+gOH
+g_H
+g?H
+g?H
+gOH
+p_`
+L_`
+,_`
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+0@-
+gOH
+p@-
+gOH
+g?H
+g/H
+g_H
+8e`
+te`
+de`
+d?H
+d/H
+gOH
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+p@-
+g_H
+gOH
+goH
+goH
+p@-
+g_H
+g?H
+g?H
+gOH
+d/H
+d?H
+s+L
+d?H
+d/H
+g?H
+gOH
+gOH
+0@-
+gOH
+gOH
+gOH
+0@-
+gOH
+gOH
+gOH
+gOH
+gOH
+d?H
+d/H
+gOH
+gOH
+gOH
+g_H
+g?H
+g_H
+0< 
+52!
+d/H
+d?H
+	 C
+	 C
+d?H
+d?H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+gOH
+gOH
+goH
+gOH
+gOH
+goH
+gOH
+e_H
+g?H
+g?H
+g?H
+g?H
+g?H
+gOH
+gOH
+gOH
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+gOH
+p@-
+gOH
+0@-
+gOH
+0@-
+e/H
+g?H
+gOH
+,0!
+d/H
+gOH
+e?H
+e?H
+d?H
+g/H
+g?H
+e/H
+e/H
+e/H
+e/H
+goH
+e?H
+d?H
+d/H
+d/H
+g?H
+d?H
+g?H
+g?H
+g?H
+e/H
+g?H
+e/H
+0@-
+gOH
+p@-
+gOH
+g?H
+g?H
+d/H
+g?H
+g?H
+g_H
+eOH
+g?H
+d?H
+d/H
+eOH
+g_H
+g?H
+g?H
+g?H
+g/H
+g?H
+g/H
+gOH
+gOH
+g?H
+g?H
+g/H
+g?H
+g?H
+g/H
+g/H
+g?H
+g?H
+bpA
+gOH
+g?H
+g?H
+g?H
+g/H
+g?H
+0@-
+g?H
+g/H
+gOH
+g?H
+g?H
+g?H
+g?H
+0@-
+gOH
+gOH
+gOH
+g?H
+g/H
+g?H
+gOH
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+ `@
+g_H
+d?H
+d/H
+0@-
+g/H
+g?H
+g?H
+goH
+g_H
+g/H
+g?H
+d?H
+d/H
+g?H
+gOH
+g?H
+g?H
+e/H
+g?H
+e/H
+g?H
+e/H
+g?H
+e/H
+g?H
+e/H
+g?H
+e/H
+g?H
+e/H
+g?H
+e/H
+goH
+d?H
+d/H
+gOH
+e_H
+d?H
+d/H
+e_H
+e_H
+g?H
+e/H
+g?H
+gOH
+LQd
+p@-
+gOH
+g?H
+g/H
+g?H
+g_H
+d?H
+d/H
+g?H
+g_H
+g/H
+g/H
+g?H
+p@-
+gOH
+g?H
+g/H
+g?H
+g?H
+g?H
+p@-
+goH
+p@-
+gOH
+g?H
+goH
+d?H
+d/H
+d?H
+d/H
+goH
+g?H
+g?H
+gOH
+0@-
+gOH
+gOH
+gOH
+0@-
+gOH
+gOH
+gOH
+g_H
+0@-
+gOH
+g?H
+g/H
+gOH
+g_H
+g_H
+gOH
+gOH
+g_H
+gOH
+g_H
+goH
+g/H
+g?H
+gOH
+g?H
+g/H
+g?H
+goH
+goH
+goH
+g?H
+g?H
+g_H
+g?H
+gOH
+g?H
+0@-
+gOH
+g?H
+gOH
+g/H
+goH
+g_H
+g/H
+g/H
+g/H
+gOH
+d_H
+d?H
+d/H
+g/H
+g?H
+g/H
+g_H
+g_H
+g?H
+g?H
+g?H
+g?H
+g/H
+gOH
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+g?H
+g/H
+g?H
+g/H
+g?H
+g/H
+gOH
+p@-
+gOH
+g_H
+d?H
+d/H
+gOH
+gOH
+gOH
+gOH
+g_H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+0H-
+g?H
+g?H
+g?H
+d?H
+d/H
+g?H
+g?H
+H K
+h?H
+P0K
+H0K
+g?H
+g?H
+H K
+T0K
+h?H
+\0K
+d K
+H K
+T0K
+g?H
+g?H
+H K
+h?H
+H0K
+h?H
+H0K
+g?H
+g?H
+P K
+g?H
+g?H
+h?H
+g?H
+g?H
+P0K
+d?H
+d/H
+g?H
+g?H
+H K
+h?H
+P0K
+H0K
+g?H
+g?H
+g?H
+g?H
+H K
+\0K
+h?H
+P0K
+H K
+\0K
+g?H
+g?H
+H K
+T0K
+h?H
+H K
+T0K
+g?H
+g?H
+H K
+T0K
+h?H
+H K
+T0K
+g?H
+g?H
+g?H
+0@-
+g_H
+gOH
+d?H
+d/H
+d?H
+d/H
+0@-
+g_H
+goH
+goH
+d/H
+d/H
+d/H
+d/H
+d?H
+d/H
+d/H
+d?H
+d/H
+d?H
+d/H
+d?H
+d/H
+p@-
+goH
+D4E
+goH
+gOH
+d/H
+g?H
+d/H
+d/H
+d/H
+d/H
+d/H
+d/H
+d/H
+d/H
+gOH
+d/H
+d/H
+d/H
+goH
+goH
+0@-
+g_H
+gOH
+g_H
+gOH
+g_H
+gOH
+gOH
+0&g
+g?H
+g/H
+0@-
+gOH
+p@-
+g_H
+gOH
+goH
+g_H
+*P0
+goH
+p@-
+g_H
+gOH
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+0@-
+g_H
+0@-
+gOH
+0@-
+gOH
+g?H
+g?H
+gOH
+0@-
+gOH
+g?H
+g_H
+p@-
+g_H
+gOH
+g?H
+0@-
+g_H
+g_H
+gOH
+g?H
+ CH
+gOH
+gOH
+gOH
+gOH
+g?H
+g/H
+g?H
+g/H
+g?H
+gOH
+g?H
+g?H
+g?H
+g?H
+g?H
+p@-
+goH
+g_H
+<[a
+d[a
+p@-
+gOH
+g_H
+,]a
+T]a
+g?H
+g_H
+goH
+g_H
+gOH
+@aa
+Taa
+h`a
+gOH
+gOH
+gOH
+g?H
+goH
+g?H
+gOH
+dOH
+gOH
+p@-
+g/H
+g_H
+gOH
+g_H
+0@-
+gOH
+gOH
+tqa
+|qa
+p@-
+gOH
+gOH
+g?H
+0@-
+p@-
+gOH
+0@-
+gOH
+g/H
+g/H
+p@-
+gOH
+g?H
+dOH
+$!@
+B/@
+I"@
+g?H
+`?H
+<?	
+g?H
+g?H
+,0M
+e?H
+d/H
+d/H
+d/H
+d/H
+d/H
+g?H
+d/H
+g?H
+d/H
+g?H
+d/H
+g?H
+d/H
+g?H
+p@-
+goH
+g_H
+g?H
+g?H
+e?H
+g/H
+h?H
+gOH
+,`G
+a?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+e_H
+eoH
+gOH
+goH
+eOH
+e?H
+g?H
+p@-
+eOH
+g_H
+g?H
+p@-
+eOH
+g_H
+0@-
+eOH
+g_H
+gOH
+goH
+e_H
+eOH
+e?H
+p@-
+e_H
+goH
+g_H
+g/H
+gOH
+e?H
+goH
+e_H
+g?H
+e?H
+gOH
+h?H
+eOH
+g_H
+h/H
+g?H
+g_H
+eOH
+g?H
+g/H
+eOH
+g_H
+h?H
+g/H
+g/H
+0@-
+eOH
+g_H
+h/H
+g?H
+p@-
+goH
+g?H
+gOH
+g_H
+h4G
+h/H
+g?H
+g?H
+hOH
+h?H
+g?H
+g_H
+hOH
+a/H
+gOH
+g/H
+h/H
+g?H
+h?H
+eOH
+g_H
+g?H
+gOH
+0@-
+g_H
+goH
+e_H
+gOH
+g_H
+g/H
+gOH
+0@-
+eOH
+g_H
+g/H
+g?H
+gOH
+eOH
+eoH
+goH
+d/H
+g?H
+d?H
+g/H
+e_H
+g?H
+g?H
+e?H
+d/H
+d_H
+g?H
+d?H
+d/H
+3qd
+Kqd
+cqd
+kqd
+/sd
+[sd
+ksd
+srd
+Wrd
+7rd
+gOH
+e?H
+e?H
+M4F
+d?H
+d/H
+d?H
+d/H
+g?H
+_/H
+o/H
+`/H
+e?H
+gOH
+g?H
+g?H
+g?H
+g_H
+eOH
+goH
+g?H
+d/H
+g?H
+d?H
+d/H
+d/H
+d?H
+d/H
+d/H
+goH
+gOH
+gOH
+e<F
+d?H
+d/H
+g_H
+g?H
+g?H
+g?H
+gOH
+g/H
+@t	
+M4F
+g_H
+g?H
+_?H
+`?H
+g?H
+oOH
+g?H
+_?H
+`?H
+gOH
+_?H
+`?H
+o?H
+e?H
+gOH
+o?H
+_?H
+o?H
+_?H
+`?H
+gOH
+o?H
+`?H
+gOH
+o?H
+d?H
+d/H
+g/H
+e?H
+g/H
+gOH
+e?H
+g/H
+p@-
+gOH
+g?H
+g/H
+g_H
+oOH
+g?H
+goH
+gOH
+_?H
+`?H
+gOH
+gOH
+o?H
+g?H
+_/H
+`/H
+o?H
+d?H
+d/H
+_/H
+`/H
+gOH
+o/H
+gOH
+g?H
+g_H
+0@-
+gOH
+0@-
+gOH
+goH
+g/H
+g?H
+g?H
+d?H
+d/H
+f7G
+g?H
+f7G
+g?H
+gOH
+gOH
+0@-
+gOH
+g_H
+gOH
+goH
+g?H
+gOH
+g?H
+g/H
+p@-
+gOH
+g?H
+gOH
+gOH
+gOH
+g?H
+d?H
+g?H
+g?H
+g?H
+d?H
+d/H
+pO-
+goH
+p@-
+gOH
+gOH
+g?H
+g?H
+0@-
+gOH
+C>D
+O0E
+p@-
+gOH
+D3E
+g_H
+goH
+gOH
+g?H
+g?H
+gOH
+g?H
+0@-
+gOH
+g?H
+g_H
+g?H
+g/H
+g?H
+p@-
+g_H
+gOH
+p@-
+goH
+g_H
+g?H
+gOH
+g?H
+g?H
+g?H
+g/H
+g/H
+g?H
+g/H
+g?H
+g/H
+g?H
+g/H
+0@-
+gOH
+g_H
+g?H
+g/H
+g?H
+gOH
+g_H
+d?H
+d/H
+g/H
+g?H
+ 5	
+d?H
+d/H
+g?H
+g/H
+gOH
+g?H
+p@-
+gOH
+g?H
+p@-
+h_H
+gOH
+g/H
+gOH
+h?H
+h?H
+g/H
+g/H
+p@-
+gOH
+p@-
+gOH
+d/H
+p@-
+gOH
+h?H
+d?H
+gOH
+d?H
+doH
+ 7	
+<g	
+d?H
+doH
+d_H
+Xg	
+doH
+d/H
+h_H
+d?H
+doH
+g_H
+gOH
+goH
+a?H
+a?H
+g?H
+a?H
+a/H
+a?H
+g/H
+g?H
+g?H
+g?H
+gOH
+gOH
+g?H
+g_H
+b/H
+b/H
+b/H
+goH
+goH
+g?H
+goH
+g_H
+g?H
+gOH
+gOH
+gOH
+0@-
+gOH
+g?H
+gOH
+p@-
+g_H
+1*k
+g_H
+e?H
+0@-
+gOH
+0@-
+gOH
+g?H
+gOH
+goH
+g_H
+gOH
+$1@
+p@-
+gOH
+g?H
+g?H
+gOH
+g_H
+g?H
+g/H
+eoH
+d?H
+d/H
+e?H
+gOH
+p@-
+g_H
+0@-
+gOH
+e?H
+p@-
+g_H
+d/H
+0@-
+gOH
+g?H
+gOH
+e?H
+goH
+g_H
+d?H
+g?H
+h/H
+p@-
+goH
+e_H
+E8D
+p@-
+g_H
+eOH
+gOH
+g/H
+g?H
+g?H
+g?H
+g?H
+g?H
+g?H
+p@-
+g_H
+gOH
+# C
+`/b
+x0b
+d/b
+$0b
+d/b
+40b
+`0b
+ -b
+X0b
+00C
+gOH
+g?H
+p@-
+gOH
+p@-
+gOH
+g?H
+g?H
+g/H
+e?H
+g?H
+1@-
+  B
+  R
+H,.B
+  B
+  R
+D#.B
+gOH
+0@-
+gOH
+gOH
+0@-
+g_H
+gOH
+0@-
+gOH
+0@-
+g_H
+p@-
+goH
+g?H
+g/H
+0@-
+g/H
+p@-
+*$0
+g_H
+d@b
+$@b
+d@b
+d@b
+gOH
+gOH
+goH
+gOH
+p@-
+gOH
+0@-
+gOH
+0@-
+gOH
+gOH
+gOH
+gOH
+gOH
+gOH
+p@-
+g_H
+g_H
+gOH
+gOH
+gOH
+gOH
+gOH
+*s 
+*	 
+gOH
+0@-
+gOH
+d?H
+d/H
+g_H
+d?H
+d/H
+Montgomery multiplication for ARMv4, CRYPTOGAMS by <appro@openssl.org>
+d/H
+d?H
+d/H
+d/H
+d?H
+d/H
+X;	
+d?H
+0-	
+d/H
+ 0B
+gOH
+\]	
+d_H
+fVF
+%0D
+pmb
+@ib
+pmb
+Lib
+4rb
+4kb
+Lib
+,kb
+Lib
+L0D
+pjb
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+8ib
+\jb
+8ib
+8ib
+8ib
+@jb
+8ib
+8ib
+8ib
+8ib
+,ib
+ 0D
+00D
+0 D
+$0D
+$0D
+L!b
+, @
+N!b
+gOH
+gOH
+g?H
+gOH
+g?H
+g?H
+g?H
+g?H
+g?H
+gOH
+goH
+d?H
+gOH
+g_H
+goH
+l-	
+d/H
+l-	
+d/H
+l-	
+d/H
+l-	
+d/H
+p@-
+gOH
+g_H
+l-	
+d/H
+l-	
+d/H
+l-	
+d/H
+gOH
+gOH
+e?H
+gOH
+e?H
+p@-
+g_H
+gOH
+e?H
+gOH
+g_H
+g?H
+gOH
+g_H
+gOH
+g_H
+e?H
+p@-
+g_H
+gOH
+e?H
+p@-
+goH
+g_H
+g?H
+p@-
+gOH
+gOH
+goH
+0@-
+gOH
+`/	
+d/H
+g?H
+`/	
+d/H
+gOH
+g_H
+`/	
+d/H
+goH
+`/	
+d/H
+`/	
+d/H
+`/	
+d/H
+`/	
+d/H
+g?H
+`/	
+d/H
+g?H
+g?H
+g?H
+gOH
+goH
+g?H
+0@-
+gOH
+g?H
+g?H
+gOH
+d/H
+g?H
+e/H
+d/H
+0@-
+gOH
+d/H
+d/H
+g?H
+0@-
+gOH
+g_H
+d/H
+d/H
+g_H
+gOH
+d/H
+g_H
+d/H
+d/H
+d?H
+0@-
+gOH
+g_H
+g?H
+0@-
+gOH
+d/H
+d/H
+d?H
+d?H
+0@-
+g_H
+gOH
+0@-
+g_H
+gOH
+0@-
+g_H
+gOH
+d?H
+p@-
+gOH
+d/H
+d/H
+d/H
+d/H
+d?H
+d/H
+d/H
+d/H
+d?H
+d/H
+d/H
+d/H
+d/H
+d/H
+d?H
+g_H
+g_H
+d?H
+d?H
+g_H
+d?H
+g?H
+g?H
+g?H
+0@-
+g?H
+p@-
+0@-
+gOH
+p@-
+gOH
+g_H
+A0C
+00@
+g_H
+d?H
+d?H
+b?H
+b?H
+d?H
+d?H
+h<	
+b?H
+d?H
+d?H
+d/H
+d?H
+d/H
+d?H
+0@-
+gOH
+g?H
+0@-
+g_H
+d?H
+0@-
+g_H
+gOH
+d?H
+d?H
+0@-
+gOH
+d?H
+p@-
+gOH
+g?H
+g?H
+p@-
+gOH
+d?H
+d?H
+goH
+g?H
+goH
+d/H
+d?H
+p@-
+g_H
+d?H
+0@-
+gOH
+gOH
+gOH
+gOH
+gOH
+g?H
+g_H
+d?H
+d?H
+d?H
+g?H
+d?H
+d?H
+d?H
+d?H
+d?H
+g?H
+d/H
+gOH
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+gOH
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+g_H
+d/H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+p@-
+gOH
+goH
+d?H
+d?H
+d?H
+d?H
+d?H
+gOH
+d?H
+d?H
+d?H
+d?H
+d?H
+0@-
+gOH
+gOH
+gOH
+gOH
+g?H
+gOH
+gOH
+p@-
+gOH
+g_H
+d?H
+d?H
+g?H
+0@-
+gOH
+p@-
+gOH
+d?H
+g?H
+g?H
+g?H
+g?H
+g?H
+p@-
+gOH
+d?H
+g?H
+gOH
+gOH
+gOH
+g?H
+g_H
+d?H
+g?H
+gOH
+0@-
+gOH
+0@-
+gOH
+gOH
+g?H
+g?H
+d/H
+g?H
+g?H
+p@-
+gOH
+p@-
+g_H
+d?H
+d?H
+g?H
+d/H
+d/H
+d?H
+goH
+d?H
+d?H
+g?H
+gOH
+g?H
+d?H
+g?H
+0@-
+g_H
+g?H
+g_H
+	@k
+d?H
+gOH
+gOH
+gOH
+d?H
+d/H
+goH
+d?H
+d/H
+p@-
+goH
+d?H
+d/H
+ 0e
+*#(
+d?H
+d/H
+gOH
+d?H
+d/H
+goH
+d?H
+d/H
+"	p
+goH
+0@-
+g_H
+0@-
+g_H
+d?H
+gOH
+d?H
+g_H
+d?H
+  f
+@`f
+d?H
+d?H
+d?H
+  f
+@`f
+: 0
+g_H
+gOH
+d?H
+gOH
+d?H
+d?H
+d?H
+d?H
+d?H
+d?H
+g?H
+g?H
+d/H
+0@-
+gOH
+p@-
+g_H
+0@-
+gOH
+g?H
+0@-
+g_H
+d?H
+gOH
+p@-
+gOH
+0@-
+gOH
+p@-
+gOH
+goH
+0@-
+gOH
+g?H
+gOH
+g?H
+g?H
+p@-
+gOH
+0@-
+g_H
+p@-
+gOH
+c/H
+c?H
+gOH
+gOH
+p@-
+goH
+0@-
+gOH
+0@-
+gOH
+gOH
+gOH
+d/H
+d/H
+d/H
+d/H
+d/H
+g_H
+d?H
+d/H
+goH
+J< 
+8hc
+Lgc
+$mc
+Dkc
+Dkc
+Dkc
+Dkc
+	pg
+g_H
+d?H
+d/H
+fFF
+DA`
+d?H
+d/H
+d/H
+goH
+goH
+gOH
+g_H
+gOH
+gOH
+g_H
+g_H
+p@-
+gOH
+0@-
+gOH
+d?H
+0@-
+gOH
+goH
+d/H
+d?H
+goH
+d?H
+d?H
+0@-
+g_H
+0@-
+g_H
+g/H
+g?H
+0@-
+gOH
+d/H
+d/H
+0@-
+gOH
+g_H
+d/H
+d/H
+0@-
+gOH
+d?H
+gOH
+g_H
+d/H
+g?H
+d/H
+p@-
+gOH
+g_H
+d/H
+d/H
+g?H
+gOH
+gOH
+d/H
+g?H
+d/H
+d/H
+p@-
+g_H
+gOH
+d/H
+d/H
+gOH
+d/H
+g?H
+d/H
+g_H
+gOH
+g_H
+d/H
+d/H
+p@-
+g_H
+gOH
+d/H
+d/H
+gOH
+g_H
+d/H
+d/H
+p@-
+g_H
+gOH
+d/H
+d/H
+g?H
+p@-
+gOH
+g_H
+gOH
+d/H
+g?H
+0@-
+g_H
+gOH
+gOH
+g?H
+0@-
+gOH
+d?H
+goH
+0@-
+g_H
+#1#
+ 0c
+g_H
+b/H
+c?H
+goH
+d/H
+g_H
+d/H
+0@-
+gOH
+g?H
+g?H
+g?H
+0@-
+gOH
+g?H
+g?H
+p@-
+gOH
+g_H
+0@-
+gOH
+d/H
+g/H
+d/H
+e?H
+0@-
+gOH
+d/H
+g/H
+d/H
+e?H
+0@-
+gOH
+d/H
+g/H
+d/H
+e?H
+gOH
+d?	
+c?H
+d?H
+e/H
+g_H
+e?H
+e?H
+e?H
+e?H
+g?H
+0@-
+h_H
+gOH
+h_H
+g?H
+g?H
+p@-
+gOH
+g_H
+g?H
+g/H
+g_H
+gOH
+g/H
+goH
+p@-
+gOH
+g?H
+0@-
+gOH
+goH
+g_H
+e?H
+e?H
+e?H
+e?H
+e?H
+e?H
+e?H
+e?H
+e?H
+e?H
+g_H
+e?H
+e?H
+e?H
+e?H
+e?H
+e?H
+e?H
+g_H
+e?H
+e?H
+e?H
+e?H
+e?H
+g?H
+g_H
+goH
+e?H
+g?H
+0@-
+g_H
+e?H
+0@-
+gOH
+gOH
+e?H
+e?H
+gOH
+e?H
+gOH
+e?H
+p@-
+g_H
+e?H
+e?H
+e?H
+e?H
+e?H
+gOH
+p@-
+goH
+e?H
+e?H
+e?H
+e?H
+gOH
+e?H
+0@-
+gOH
+e?H
+e?H
+e?H
+e?H
+gOH
+g?H
+goH
+7 b
+? b
+0@-
+g_H
+E7F
+2 A
+goH
+0@-
+g_H
+	*F
+g;K
+n,C
+O5J
+goH
+7 b
+? b
+gOH
+g?H
+g_H
+g?H
+g_H
+e/H
+goH
+g?H
+g?H
+0@-
+gOH
+g?H
+g?H
+g?H
+g?H
+eOH
+ 0C
+e?H
+e?H
+0@-
+gOH
+0@-
+g_H
+g?H
+g?H
+gOH
+g?H
+g?H
+g?H
+SHA1 block transform for ARMv4, CRYPTOGAMS by <appro@openssl.org>
+D7q
+Ut]
+$o,
+vRQ>
+g))
+'8!
+m,M
+8STs
+jv.
+LwH'
+o.h
+toc
+	 (
+	 "
+h{'
+gk&
+f[%
+eK$
+	 (
+	 "
+h{'
+gk&
+f[%
+eK$
+b	 
+,%"
+b	 
+,%"
+	 (
+	 "
+b	 
+,%"
+b	 
+,%"
+b	 
+,%"
+h{'
+b	 
+,%"
+gk&
+b	 
+,%"
+f[%
+b	 
+,%"
+eK$
+b	 
+,%"
+b	 
+,%"
+	 (
+	 "
+b	 
+,%"
+b	 
+,%"
+b	 
+,%"
+h{'
+b	 
+,%"
+gk&
+b	 
+,%"
+f[%
+b	 
+,%"
+eK$
+SHA256 block transform for ARMv4, CRYPTOGAMS by <appro@openssl.org>
+@ #!
+0`B
+0C 
+0C 
+!1C "
+1C 
+0@-
+ PE
+  S
+  d
+  d
+0@-
+0@-
+0@-
+0@-
+0@-
+ 0b
+p@-
+ @T
+ Pd
+ Pd
+ Pd
+p@-
+`F 
+`F 
+`F 
+`F 
+Z>>
+  c
+PJ2
+ J2
+ K2
+#	P
+ 0i
+ C2
+PH2
+0K2
+target_pause_for_battery_charge
+mmc init failed!
+ASSERT FAILED at (%s:%d): %s
+target/msm8909/init.c
+Going down for shutdown.
+reboot_device
+Failed to halt pmic arbiter: %d
+Rebooting failed
+Platform type: %u is not supported
+WARN: Invalid input param
+WARN: Cannot get flash partition table
+WARN: Cannot get partition index for %s
+root=
+DEBUG: cmdline has root=
+ root=
+ root=/dev/mtdblock%d
+%s : pon_reason is %d cold_boot:%d
+ssd
+Error: ssd partition not found
+Error: invalid ssd partition size
+Error: allocating memory for ssd buffer
+Error: cannot read data
+target_init()
+Error reading the partition table info
+target/msm8909/meminfo.c
+smem_ram_ptable_init_v1()
+Failed to add secondary banks memory addresses
+%s: Failed to restore MDP security configs
+Not able to enable the pll
+%s(%d)
+none
+Selected %s: Skip panel configuration
+sim_video_panel
+sim_cmd_panel
+[disp]panel detected
+[disp]panel not detect
+target_panel_clock
+qup_blsp_i2c_init failed 
+target/msm8909/aboot_swic.c
+qup_i2c_xfer error %d
+swic_exit from aboot: I2C Write failure
+swic_exit from aboot: I2C Read failure
+qcom,mdss_dsi_kc_jdi_fwvga_video
+dsi:0:
+qcom,mdss-dsi-panel
+DISPLAY_1
+platform_init()
+platform/msm8909/platform.c
+(ptn_entry.start & (MB-1)) == 0
+usb_iface_clk
+failed to set usb_iface_clk ret = %d
+platform/msm8909/acpuclock.c
+usb_core_clk
+failed to set usb_core_clk ret = %d
+failed to set usb_iface_clk after async ret = %d
+sdc%u_iface_clk
+failed to set sdc1_iface_clk ret = %d
+sdc%u_core_clk
+sdc frequency (%u) is not supported
+failed to set %s ret = %d
+uart%u_iface_clk
+uart%u_core_clk
+ce%u_src_clk
+failed to set ce%u_src_clk ret = %d
+ce%u_core_clk
+failed to set ce%u_core_clk ret = %d
+ce%u_ahb_clk
+failed to set ce%u_ahb_clk ret = %d
+ce%u_axi_clk
+failed to set ce%u_axi_clk ret = %d
+mdp_ahb_clk
+failed to set mdp_ahb_clk ret = %d
+mdss_mdp_clk_src
+failed to set mdp_clk_src ret = %d
+mdss_vsync_clk
+failed to set mdss vsync clk ret = %d
+mdss_mdp_clk
+failed to set mdp_clk ret = %d
+mdss_axi_clk
+failed to set mdss_axi_clk ret = %d
+mdss_esc0_clk
+failed to set esc0_clk ret = %d
+Incorrect BLSP-%d or QUP-%d configuration
+blsp1_qup5_ahb_iface_clk
+Failed to enable %s clock
+gcc_blsp1_qup5_i2c_apps_clk
+Failed to get %s
+Failed to enable %s
+sdc1_iface_clk
+sdc1_core_clk
+sdc2_iface_clk
+sdc2_core_clk
+uart1_iface_clk
+uart1_core_clk
+ce1_core_clk
+ce1_src_clk
+blsp1_qup1_ahb_iface_clk
+gcc_blsp1_qup1_i2c_apps_clk_src
+gcc_blsp1_qup1_i2c_apps_clk
+blsp1_qup2_ahb_iface_clk
+gcc_blsp1_qup2_i2c_apps_clk_src
+gcc_blsp1_qup2_i2c_apps_clk
+gcc_blsp1_qup5_i2c_apps_clk_src
+vsync_clk_src
+dsi_esc0_clk_src
+gcc_ce1_axi_clk
+gcc_ce1_ahb_clk
+gcc_ce1_clk
+ce1_clk_src
+gcc_usb_hs_ahb_clk
+gcc_usb_hs_system_clk
+gcc_blsp1_ahb_clk
+gcc_blsp1_uart1_apps_clk
+gcc_sdcc2_ahb_clk
+gcc_sdcc2_apps_clk
+sdc2_clk
+gcc_sdcc1_ahb_clk
+gcc_sdcc1_apps_clk
+sdc1_clk
+gpll1_clk_src
+gpll0_clk_src
+cxo_clk_src
+Incorrect QUP id %d
+platform/msm8909/gpio.c
+Incorrect BLSP id %d
+HALT: reboot 
+HALT: reboot_device failed
+HALT: spinning forever...
+LK: kc_smem_init ret error=NULL
+ERROR: Unknown smem ram ptable version: %u
+platform/msm_shared/smem_ptable.c
+Failed to read ptable hdr (%d)
+smem_ptable.len <= SMEM_PTABLE_MAX_PARTS
+Unknown ptable version (%d)
+Failed to read ptable (%d)
+smem ptable found: ver: %d len: %d
+0:APPS
+ERROR: Wrong smem_ram_ptable version: %u
+NONE
+sbl1
+sbl2
+sbl3
+rpm
+aboot
+boot
+modem_st1
+modem_st2
+efs2
+recovery
+misc
+GPT Header size is too small
+GPT Header size is too large
+Header crc mismatch crc_val = %u with crc_val_org = %u
+GPT first usable LBA mismatch
+Invalid first_usable_lba
+Invalid last_usable_lba
+Invalid parition entry size
+Invalid maximum partition count
+Failed to Allocate memory to read partition table
+Starting LBA mismatch
+GPT: Could not read primary gpt from mmc
+Partition entires crc mismatch crc_val= %u with crc_val_org= %u
+GPT: FAILED to write the partition entry array
+MBR signature does not match.
+Error allocating memory while reading partition table
+Could not read partition from mmc
+platform/msm_shared/partition_parser.c
+partition_entries
+MMC Boot: MBR read failed!
+GPT: (WARNING) Primary signature invalid
+card_size_sec > 0
+GPT: Could not read backup gpt from mmc
+GPT: Primary and backup signatures invalid
+partition_count < NUM_PARTITIONS
+GPT: mmc read card failed reading partition entries.
+MMC Boot: GPT read failed!
+NULL partition
+Failed to write mbr partition
+Failed to write EBR block to sector 0x%X
+Failed to re-read mbr partition.
+GPT: Primary signature invalid cannot write GPT
+GPT: Backup signature invalid cannot write GPT
+Failed to erase the eMMC card
+Failed to write Protective MBR
+Failed to write GPT header
+Failed to write GPT backup header
+GPT: Could not write GPT Partition entries array
+Re-reading the GPT Partition Table
+GPT: Partition Table written
+Re-Flash all the partitions
+Failed to write MBR block to mmc.
+MBR written to mmc successfully
+Writing MBR partition
+Writing GPT partition
+Invalid partition name passed
+Error unable to find partition : [%s]
+modem
+mdm
+system
+userdata
+persist
+cache
+tombstones
+bad bs id: %u, max: %u
+platform/msm_shared/boot_stats.c
+w,a
+jp5
+jHq
+kdz
+cc=
+ n;^
+rqg
+2u\
+|o/
+LhX
+=-f
+-=m
+Qkkbal
+bI-
+n4F
+3_L
+o 	
+.;\
+t9G
+>jm
+Zjz
+i]Wb
+q6l
+knv
+?K6
+6`z
+n1y
+o%6
+"/&
+owG
+kaE
+9a&g
+MGiI
+wn>Jj
+#.zf
++o*7
+-platform/msm_shared/rpm-smd.c
+*kdata
+Received ERROR ACK 
+smd_data
+Clock disable
+smd_write
+%s: DTR is off
+%s: len is greater than fifo sz
+%s: channel is not in OPEN state 
+platform/msm_shared/smd.c
+ch->port_info
+smd_channel_alloc_entry
+Waiting for the RPM to populate smd channel table
+ERROR reading smem channel alloc tbl
+Apps timed out waiting for RPM-->APPS channel entry
+Channel alloc freed
+smd_read
+enabled watchdog
+disabled watchdog
+Error: sdhci reset failed for: %x
+Error: Invalid UHS mode: %x
+platform/msm_shared/sdhci.c
+Bus width is invalid: %u
+cmd->data.data_ptr
+IS_CACHE_LINE_ALIGNED(cmd->data.data_ptr)
+Error: CMD or DAT lines were never freed
+Invalid response type for the command
+Error allocating memory
+Error: Command never completed
+Error: Transfer never completed
+Error: Command timeout error
+Error: Command CRC error
+Error: CMD end bit error
+Error: Command Index error
+Error: DATA time out error
+Error: DATA CRC error
+Error: DATA end bit error
+Error: Current limit error
+Error: Auto CMD12 error
+Error: ADMA error
+sdhci_msm_init_dll
+%s: Failed to get DLL lock: 0x%08x
+%s: clk_out_en timed out: %08x
+Error: Calibration done in CDC status not set
+CDC error set during calibration: %x
+Error: DLL lock for hs400 operation is not set
+platform/msm_shared/sdhci_msm.c
+tuning_data
+Failed in selecting the tuning phase
+Failed to get tuned phase
+sdhci_msm_config_dll
+CMD6 send failed
+Get card status failed
+Switch cmd failed. Card not in tran state %x
+Switch cmd failed. Switch Error.
+Switch cmd failed
+Failed Sending CMD55
+Attempting to read or write beyond the Device capacity
+The misaligned address did not match the block length used
+The transferred bytes does not match the block length
+Attempt to program a write protected block
+Device error occurred, which is not related to the host command
+A generic Device error
+MMC card is not in TRAN state
+Failed to send stop command
+Switch cmd returned failure %d
+Failure to set DDR mode for Card(RCA:%x)
+Failure to set wide bus for Card(RCA:%x)
+Tuning for hs200 failed
+platform/msm_shared/mmc_sdhci.c
+card->ext_csd
+Bus width is not 8-bit, cannot switch to hs400: %u
+Failure Setting HS200 mode %s	%d
+Error adjusting interface speed!:%s	%d
+Failure setting DDR mode:%s	%d
+Switch cmd returned failure %s	%d
+Tuning for hs400 failed
+The response for CMD8 does not match the supplied value
+Error: CMD8 response timed out
+Failed sending App command
+Failure sending ACMD41
+Error: ACMD41 response timed out
+Error allocating mmc device
+Error Initializing MMC host : %u
+Failure resetting MMC cards!
+Failed to initialize SD card
+Failed to set HS for SD card
+Error adjusting interface speed!
+Failure getting card's ExtCSD information!
+Failed to set bus width for host controller
+Failure to set HS400 mode for Card(RCA:%x)
+Failure to set HS200 mode for Card(RCA:%x)
+SDHC Running in High Speed mode
+Failure to enalbe HS mode for Card(RCA:%x)
+Failed to set bus width for the card
+Failed to enable RST_n_FUNCTION
+Failed detecting MMC/SDC @ slot%d
+Done initialization of the card
+*** Toshiba_extCSD[66]=0xED
+*** SWITCH ERROR
+*** SUCCESS
+*** Toshiba Mode2
+*** Toshiba Mode2 alpha
+*** Toshiba unknown mode
+*** Not Toshiba eMMC
+Failure getting OCR response from MMC Card
+MMC card failed to respond, try for SD card
+Failure getting card's CID number!
+Failure getting card's RCA!
+Failure getting card's CSD information!
+Failure selecting the Card with RCA: %x
+Failure getting card's SCR register
+Failed to get SSR from the card
+SDHC Running in HS400 mode
+SDHC Running in HS200 mode
+SDHC Running in DDR mode
+Card has busy status set. Init did not complete
+Requested length is less than min erase group size
+The erase group overlaps the max requested for erase
+Address for CMD35 is out of range
+Address for CMD36 is out of range
+Failed to get card status after erase
+Write Protect set for the region, only partial space was erased
+Card status check timed out after sending erase command
+Failed to send erase grp start address
+Failed to send erase grp end address
+Failed to erase the specified partition
+Failed to get status of write protect bits
+Failed to Disable PERM WP
+Failed to read ext csd for the card
+Power on protection is disabled, cannot be set
+Length is less than min WP size, WP was not set
+Failed to set power on WP for user
+Address for CMD28/29 is out of range
+Failed to get card status afterapplying write protect
+Card status timed out after sending write protect command
+card deselect error: %s
+card sleep error: %s
+Failed mmc_power_off_notification Short
+mmc_power_off_notification Successful Short for uninit!
+Failed mmc_power_off_notification Long
+mmc_power_off_notification Successful Long for shutdown!
+PrimaryGPT
+Failed to set Temp WP for user
+Failed to set Perm EN 0 for user
+Failed to set Power EN 0 for user
+mmc_set_hs400_mode
+platform/msm_shared/mmc_wrapper.c
+!(data_addr % block_size)
+Failed Writing block @ %x
+Error: UFS write failed writing to block: %llu
+!(data_len % block_size)
+Failed Reading block @ %x
+Error: UFS read failed writing to block: %llu
+erasing 0x%x:0x%x
+Erase Fail: Erase size: %u is bigger than scratch region:%u
+failed to erase the partition: %x
+!(addr % block_size)
+!(len % block_size)
+Erasing card: 0x%x:0x%x
+SDHCI unit erase not required
+MMC erase failed
+mmc_erase_card: UFS erase failed
+max_luns
+Error reading the partition table info for lun %d
+\Nd
+hNd
+pNd
+|Nd
+<Cd
+(Nd
+8Nd
+xM/MT
+GP3
+MUs&Z
+:H:S
+7{+
+p#F
+7	8
+7#E+
+#SO
+T:@
+US1
+California1
+Mountain View1
+Android1
+Android1
+Android1"0 
+android@android.com0
+141106190740Z
+420324190740Z0
+US1
+California1
+Mountain View1
+Android1
+Android1
+Android1"0 
+android@android.com0
+xM/MT
+GP3
+MUs&Z
+:H:S
+7{+
+p#F
+7	8
+7#E+
+#SO
+T:@
+P0N0
+~C3
+~C3
+YY{
+$_8
+yoN2
+~'R
+?8n?<6
+keystore
+*x'(
+C}g
+3$u=
+hs.
+LZEe
+KVXD
+v}j
+F8F
+ Nd
+@Bd
+HNd
+keystore
+boot_verifier: verification failure due to target name mismatch
+boot_verifier: image length is different. (%d vs %d)
+boot_verifier: Calloc failed during verification
+boot_verifier: Signature length is invalid.
+boot_verifier: Reading digest failed
+boot_verifier: Digest length error.
+boot_verifier: Image verification failed.
+boot_verifier: Device is in ORANGE boot state.
+boot_verifier: Skipping boot verification.
+boot_verifier: Error while reading singature length.
+boot_verifier: oem keystore length is invalid.
+boot_verifier: No keystore partition found
+boot_verifier: Cannot read user keystore
+boot_verifier: user keystore length is invalid.
+boot_verifier: Keystore verification failed!
+boot_verifier: Keystore verification success!
+boot_verifier: Device is in GREEN boot state.
+boot_verifier: Device is in YELLOW boot state.
+boot_verifier: Device is in RED boot state.
+boot_verifier: keystore length is invalid.
+KEYSTORE
+version
+mykeybag
+sig
+KEYSTORE_INNER
+KEYBAG
+mykey
+algorithm_id
+key_material
+VERIFIED_BOOT_SIG
+certificate
+algor
+auth_attr
+AUTH_ATTR
+target
+len
+GIC CPU mask not found
+%s unimplemented
+platform/msm_shared/qgic.c
+vector < NR_IRQS
+Invalid interrupt type change requested
+gic_platform_fiq
+Alert!! clock list not defined!
+Alert!! Requested clock "%s" is not supported!
+Can't find clock with id: %s
+Clock set rate failed.
+Clock enable failed.
+platform/msm_shared/clock_lib2.c
+rclk->set_rate
+Android Bootloader - UART_DM Initialized!!!
+platform/msm_shared/uart_dm.c
+port < ARRAY_SIZE(port_lookup)
+platform/msm_shared/board.c
+Minor socinfo format detected: %u.%u
+Unsupported board info format %u.%u
+platform/msm_shared/spmi.c
+chnl_tbl
+PMIC arbiter error, no command provided
+SPMI write command failure: 			cmd_id = %u, error = %u
+SPMI read command failure: 			cmd_id = %u, error = %u
+Unexpected interrupt : val %u
+Size exceeds max size for a descriptor(0x7FFF)
+platform/msm_shared/bam.c
+!((uint32_t)PA((addr_t)bam->pipe[pipe_num].fifo.head & 0x7))
+ispow2(bam->pipe[pipe_num].fifo.size)
+Max allowed desc is one less than the fifo length
+Wrong params for BAM transfer 
+Please allocate the FIFO for the BAM pipe %d
+Can't lock and unlock in the same desc
+EOT flag set on the CMD desc
+len of the desc exceeds max length %d > %d
+Data transfer exceeds desc fifo length.
+Nand Flash error. Status = %d
+Could not read bad block value
+NAND Erase error: Block address belongs to bad block: %d
+Failed to write CW %d for page: %d
+QPIC:NANDc BAM Read FIFO init error
+QPIC: NANDc: BAM Write FIFO init error
+QPIC:NANDc BAM CMD FIFO init error
+Read ID cmd status failed
+platform/msm_shared/qpic_nand.c
+flash->block_size
+flash->page_size
+flash->cws_per_page <= QPIC_NAND_MAX_CWS_IN_PAGE
+Failed to allocate memory for spare bytes
+Failed to allocate memory for bad block table
+Failed to allocate memory for page reads or writes
+NAND device is not supported: nandid: 0x%xmaker=0x%02x device=0x%02x
+nandid: 0x%x maker=0x%02x device=0x%02x page_size=%d
+spare_size=%d block_size=%d num_blocks=%d
+flash_ptable == NULL && new_ptable != NULL
+Read request start not at page boundary: %d
+NAND page read failed. page: %x status %x
+flash_read_image: failed (%d errors)
+Erase operation failed 
+flash_write_image: out of space
+flash_write_image: image undersized (%d < %d)
+flash_write_image: bad block @ %d
+flash_write_image: write failure @ page %d (src %d)
+flash_write_image: erase failure @ page %d
+flash_write_image: restart write @ page %d (src %d)
+flash_write_image: success
+%s:SCM call is not supported
+ASSERT FAILED at (%s:%d): %s
+platform/msm_shared/scm.c
+indir_arg
+SCM call: 0x%x failed with :%x
+Secure Config failed
+ssd_image_is_encrypted call failed
+ret == 0
+decrypt_scm_v2: failed status %d
+decrypt_scm_v2: case default: failed status %d
+Successfully loaded the keystore 
+Loading keystore failed status %d 
+scm_call failed 
+Failed to Save kernel hash
+in_buf != NULL
+out_buf != NULL
+Failed to call Cipher DIP SCM
+Failed in Cipher DIP SCM call
+Failed to call SCM_SVC_FUSE.SCM_QFPROM_READ_ROW_ID SCM
+Jumping to kernel via monitor
+Failed to jump to kernel
+Secure canary SCM failed: %x
+scm_call for random failed !!!
+Failed to set XPU violations as fatal errors: %u
+Configured XPU violations to be fatal errors
+scm call is_secure_boot_enable failed
+Failed to write to boot misc: %d
+Failed to disable the wdog debug 
+ERROR: Unsupported version (%d) in dt node check 
+platform/msm_shared/dev_tree.c
+dt_node_member
+dt_node_member->dt_entry_m
+ERROR: Couldn't find the suitable DTB!
+Integer over in fdt header %s	%d
+Out of memory
+Tags addresses overlap with aboot addresses.
+model
+model does not exist in device tree
+qcom,pmic-id
+qcom,board-id
+qcom,pmic-id(%d) or qcom,board-id(%d) in device tree is not a multiple of (%d %d)
+qcom,board-id in device tree is (%d) not a multiple of (%d)
+qcom,msm-id
+qcom,msm-id entry not found
+qcom,msm-id in device tree is (%d) not a multiple of (%d)
+board_data
+platform_data
+pmic_data
+dt_entry_array
+Best match DTB tags %u/%08x/0x%08x/%x/%x/%x/%x/%x/%x/%x
+Using pmic info 0x%0x/0x%x/0x%x/0x%0x for device 0x%0x/0x%x/0x%x/0x%0x
+DTB offset is incorrect, kernel image does not have appended DTB
+ERROR: Bad magic in device tree table 
+ERROR: Unsupported version (%d) in DT table 
+ERROR: Bad parameter passed to %s 
+DTB Total entry: %d, DTB version: %d
+Using DTB entry 0x%08x/%08x/0x%08x/%u for device 0x%08x/%08x/0x%08x/%u
+ERROR: Unable to find suitable device tree for device (%u/0x%08x/0x%08x/%u)
+reg
+Failed to add the memory information addr: %d
+Failed to add the memory information size: %d
+Could not find memory node.
+#address-cells
+Using default #addr_cell_size: %u
+Error finding the #address-cells property
+#size-cells
+Using default #size_cell_size: %u
+Error finding the #size-cells property
+Could not find #address-cells and #size-cells properties: ret %d
+ERROR: Could not set prop reg for memory node
+ERROR: Could not append prop reg for memory node
+Error: Fdt addresses overlap with aboot addresses.
+Failed to move/resize dtb buffer: %d
+/memory
+ERROR: Cannot update memory node
+/chosen
+Could not find chosen node.
+bootargs
+ERROR: Cannot update chosen node [bootargs]
+linux,initrd-start
+ERROR: Cannot update chosen node [linux,initrd-start]
+linux,initrd-end
+ERROR: Cannot update chosen node [linux,initrd-end]
+Invalid device tree header 
+dev_tree_get_entry_info
+fdt_check_header_ext
+#Eg
+vT2
+n<:
+[do_sha_update returns error from crypto_send_data
+do_sha_update returns error from crypto_get_digest
+do_sha_update returns error %d
+crypto_sha256 returns error %d
+Could not allocate fifo buffer
+CRYPTO_WRITE_REG: Reg write failed. reg addr = %x
+Could not allocate output dump buffer
+Could not allocate ce array buffer
+CRYPTO: BAM Read FIFO init error
+CRYPTO: BAM Write FIFO init error
+CRYPTO: BAM init error
+crypto_set_sha_ctx invalid auth algorithm
+Authentication alg config failed.
+Data start not aligned at burst length.
+CRYPTO_ADD_DESC: Adding desc failed
+Crypto send data failed
+crypto_get_digest status error
+status = %x status2 = %x
+ERROR: Boot Invalid, RSA_KEY is NULL!
+ERROR: Calloc failed during verification
+ERROR: Image Invalid, X509_Certificate is NULL!
+ERROR: Boot Invalid, PUB_KEY is NULL!
+ERROR: Image Invalid! signature check failed! ret %d
+ERROR: Image Invalid! Please use another image!
+HW doesn't support READs > 256 bytes
+dev_addr is NULL, that means i2c_qup_init failed...
+QUP: I2C status flags :0x%x 
+QUP: QUP status flags :0x%x
+QUP Busy:Trying to recover
+I2C slave addr:0x%x not connected
+QUP data xfer error %d
+Error waiting for write ready
+Config LVDS_PANEL.
+Config MIPI_VIDEO_PANEL.
+Config MIPI_CMD_PANEL.
+Config LCDC PANEL.
+Config HDMI PANEL.
+Config EDP PANEL.
+Turn on LVDS PANEL.
+Turn on MIPI_VIDEO_PANEL.
+Turn on MIPI_CMD_PANEL.
+Turn on LCDC PANEL.
+Turn on HDMI PANEL.
+Turn on EDP PANEL.
+Turn off LVDS PANEL.
+Turn off MIPI_VIDEO_PANEL.
+Turn off MIPI_CMD_PANEL.
+Turn off LCDC PANEL.
+Turn off EDP PANEL.
+Continuous splash enabled, keeping panel alive.
+Panel CMD: command mode dma test failed
+Panel CMD: Did not recieve video mode done interrupt
+[disp]panel_hw_check() fail
+dsi host init error
+pre_init_func error
+dsi panel init error
+unsupported dst format
+Video lane test failed
+Video lane tested successfully
+DSI1 PHY REGULATOR NOT READY,exceeded polling TIMEOUT!
+nM"
+}c$
++O'	
+unable to get loop filter resistance. vco=%d
+r0  0x%08x r1  0x%08x r2  0x%08x r3  0x%08x
+r4  0x%08x r5  0x%08x r6  0x%08x r7  0x%08x
+r8  0x%08x r9  0x%08x r10 0x%08x r11 0x%08x
+r12 0x%08x usp 0x%08x ulr 0x%08x pc  0x%08x
+spsr 0x%08x
+%c%s r13 0x%08x r14 0x%08x
+fiq
+irq
+svc
+und
+sys
+bottom of stack at 0x%08x:
+unhandled syscall, halting
+undefined abort, halting
+data abort, halting
+prefetch abort, halting
+dpc
+APPSBL, Start
+welcome to lk
+bootstrap2
+somehow fell through thread_exit()
+bootstrap
+idle
+dump_thread: t %p (%s)
+	state %d, priority %d, remaining quantum %d, critical section %d
+	stack %p, stack_size %zd
+	entry %p, arg %p
+	wait queue %p, wait queue ret %d
+	tls:
+timer %p already in list
+starting app %s
+%lld
+recoveryfs
+ androidboot.emmc=true
+ androidboot.serialno=
+ gpt
+ androidboot.mode=
+ quiet
+ androidboot.alarmboot=true
+ androidboot.mode=kccharger
+ androidboot.authorized_kernel=true
+ androidboot.baseband=apq
+ androidboot.baseband=msm
+ androidboot.baseband=csfb
+ androidboot.baseband=svlte2a
+ androidboot.baseband=mdm
+ androidboot.baseband=mdm2
+ androidboot.baseband=sglte
+ androidboot.baseband=sglte2
+ androidboot.baseband=dsda
+ androidboot.baseband=dsda2
+mdss_mdp
+ qpnp-power-on.warm_boot=1
+ led_stat=
+Invalid Kernel Cmdline Size.
+ lowtempmode=
+ maxcpus=
+app/aboot/aboot.c
+cmdline_final != NULL
+cmdline: %s
+Updating device tree: start
+ERROR: Updating Device Tree Failed 
+Updating device tree: done
+devinfo
+Failed to write protect dev info
+APPSBL, End
+booting linux @ %p, ramdisk @ %p (%d), tags/device tree @ %p
+Device is unlocked! Skipping verification...
+Keystore verification failed! Continuing anyways...
+ERROR: Cannot write device info
+Authenticating boot image (%d): start
+/recovery
+Authenticating fota_ua image
+/fota_ua
+/boot
+Authenticating boot image: done return value = %d
+Device verification failed. Rebooting into recovery.
+Recovery image verification failed. Asserting..
+Device is tampered. Asserting..
+bootselect
+Unable to locate /bootselect partition
+partition /bootselect doesn't exist
+buf
+mmc read failure /bootselect %d
+Signature: 0x%08x or version: 0x%08x mismatched of /bootselect
+failed to get ffbm cookie
+ANDROID!
+Unified boot method!
+boot_linux_from_emmc: find fota partition
+fota
+ERROR: No fota partition found
+boot_linux_from_emmc: find fotabk partition
+fotabk
+ERROR: No fotabk partition found
+booting boot.img
+ERROR: No boot partition found
+booting recovery.img
+ERROR: No recovery partition found
+ERROR: Cannot read boot image header
+ERROR: Invalid boot image header
+ERROR: Invalid page size
+kernel/ramdisk addresses overlap with aboot addresses.
+FOTA : write protect clr
+use_signed_kernel=%d, is_unlocked=%d, is_tampered=%d.
+signed kernel
+Boot image buffer address overlaps with aboot addresses.
+ERROR: Cannot read boot image
+Loading boot image (%d): done
+ERROR: Cannot read boot image signature
+ERROR: Cannot validate Device Tree Table 
+ERROR: Device Tree Blob cannot be found
+ERROR: Appended Device Tree Blob not found
+unsigned kernel
+ERROR: Getting device tree address failed
+Device tree addresses overlap with aboot addresses.
+Loading boot image (%d): start
+Signature read buffer address overlaps with aboot addresses.
+ERROR: Cannot read device info
+ANDROID-BOOT!
+ERROR: Partition table not found
+ERROR: Invalid boot image pagesize. Device pagesize: %d, Image pagesize: %d
+ERROR: Cannot read kernel image
+ERROR: Cannot read ramdisk image
+ERROR: Cannot read the Device Tree Table
+ERROR: Cannot read device tree
+Neither '%s' nor '%s' partition found
+Reading MMC failed
+PW Key,Check Init
+PW Key,Judge
+VIB flag is ON
+LED flag is ON
+VIB OFF
+LED OFF
+Screen display is skipped in order to boot only by USB supply.
+error in emmc_recovery_init
+ERROR: Could not do normal boot. Reverting to fastboot mode.
+Failed aboot_init
+reset_device_info called.
+set_device_root called.
+unlock device to use this command
+invalid bootimage header
+bootimage: incomplete or not signed
+dtb not found
+partition table doesn't exist
+unknown partition name
+failed to erase partition
+unlock device to erase keystore
+Partition table doesn't exist
+failed to erase partition
+device is locked. Cannot erase
+cannot flash this partition in verified state
+frp-unlock
+Secret key is invalid, please update the bootloader with secret key
+Attempt to write partition image.
+failed to write partition
+unlock device to flash keystore
+image is not a keystore file
+image is not a boot image
+size too large
+flash write failure
+size too low
+buffer overreads occured due to invalid sparse header
+chunk header size mismatch
+sparse header size mismatch
+Bogus size sparse and chunk header
+Chunk data size exceeds partition size
+Bogus chunk size for chunk type Raw
+Bogus size for RAW chunk type
+Bogus chunk size for chunk type FILL
+Malloc failed for: CHUNK_TYPE_FILL
+Chunk data size for fill type exceeds partition size
+bogus size for chunk DONT CARE type
+Bogus chunk size for chunk type Dont Care
+bogus size for chunk CRC type
+integer overflow occured
+Unkown chunk type: %x
+Unknown chunk type
+Wrote %d blocks, expected to write %d blocks
+sparse image write failure
+tqs
+ERROR: Encryption Failure
+ERROR: scm_protect_keystore Failed
+ERROR: Decryption Failure
+ERROR: Invalid secure image
+INVALID SVC Version
+device is locked. Cannot flash images
+UBI#
+writing %d bytes to '%s'
+partition '%s' updated
+rebooting the device
+Enabling charger screen check
+Disabling charger screen check
+Selecting display panel %s
+oem unlock is not allowed
+oem unlock is been issued
+Need wipe userdata. Do 'fastboot oem unlock-go'
+recovery
+--wipe_data
+	Device tampered: %s
+	Device unlocked: %s
+	Charger screen enabled: %s
+	Display panel: %s
+SPLASH!!
+splash
+ERROR: splash Partition not found
+ERROR: Boot image header invalid
+Logo config doesn't match with fb config. Fall back to default logo
+ERROR: Cannot read splash image from partition
+ERROR: splash Partition table not found
+ERROR: splash Partition invalid
+ERROR: Cannot read splash image header
+ERROR: Splash image header invalid
+Logo config doesn't match with fb config. Fall back default logo
+product
+MSM8909
+kernel
+serialno
+Invalid partition index
+Invalid partition name %s
+	 0x%llx
+partition size name truncated
+partition type name truncated
+	0x%x
+max-download-size
+charger-screen-enabled
+display-panel
+CDSSIKOOERROR: No misc partition found
+ERROR: Cannot read recovery_header
+ERROR: flash write fail!
+ERROR: No cache partition found
+MSM-RADIO-UPDATE
+ERROR: Cannot read radio image
+ERROR: No %s partition found
+Partition writen successfully!
+ERROR: unable to read shared memory for apps boot info %d
+boot flag %x update status %x
+Recovery command: %d %s
+boot-recovery
+RADIO
+radio update success
+OKAY
+radio update failed
+failed-update
+update-radio
+start radio update
+FOTA
+FOTA partition written successfully!
+app/aboot/recovery.c
+msg
+partition %s doesn't exist
+mmc read failure %s %d
+reset-device-info
+root-detect
+mmc write failure %s %d
+No '%s' partition found
+Write request out of '%s' boundaries
+Writing MMC failed
+Partition table not found
+Writing flash failed
+Invalid size argument passed to get_ffbm
+Failed to alloc buffer for ffbm cookie
+Read request out of '%s' boundaries
+Misc partition not supported for NAND targets.
+Invalid string in misc partition
+Error reading MISC partition
+ffbm-
+du_mmcblk_read: Err : addr is not sector aligned: 0x%08X
+du_mmcblk_read: Err : size is not a block : 0x%08X
+fotamng
+du_mmcblk_read: Err : addr is not in valid range : 0x%08X
+du_mmcblk_read: Err : No fotamng partition found
+du_mmcblk_read: Err : Cannot read the block
+du_flash_read: Err : buffer_ptr is null
+du_flash_read: Err : size is 0
+du_flash_read: Err : failed to allocate
+du_flash_read: Err : mmcblk error : rtn %d
+du_check_fota_mng_magicid: Err : du_mng_ptr is NULL
+FOTA_MNG_MAGICID
+du_check_fota_mng_magicid: Err : magic number is incorrect %0.16s
+du_check_fota_mng_magicid: Err : tail magic number is incorrect %0.16s
+FOTA_MNG_MGCTAIL
+du_get_fota_mng: Err : failed to read ORIG FOTA MNG (addr = 0x%08x
+du_get_fota_mng: Err : ORIG FOTA MNG is corrupted
+du_get_fota_mng: Err : failed to read COPY FOTA MNG
+du_get_fota_mng: Err : COPY FOTA MNG is corrupted
+ androidboot.fota_ua_mode=sddl
+ androidboot.sddl_sumc_flag=false
+ androidboot.sddl_sumc_flag=true
+ androidboot.sddl_poff_flag=true
+ androidboot.sddl_poff_flag=false
+boot_into_fota_ua_mode: Err : failed to get FOTA MNG
+boot_into_fota_ua_mode: du_mng_ptr->step[0x%08x] = 0x%08x
+ androidboot.fota_ua_mode=fota
+du_mmcblk_write: Err : addr is not sector aligned: 0x%08X
+du_mmcblk_write: Err : size is not a block : 0x%08X
+du_mmcblk_write: Err : addr is not in valid range : 0x%08X
+du_mmcblk_write: Err : No fotamng partition found
+du_mmcblk_write: Err : Cannot read the block
+du_flash_write: Err : buffer_ptr is null
+du_flash_write: Err : size is 0
+du_flash_write: Err : failed to allocate
+du_flash_write: Err : mmcblk error : rtn %d
+du_set_fota_mng: Err : failed to allocate memory for FOTA MNG
+du_set_fota_mng: Err : failed to read COPY FOTA MNG
+du_set_fota_mng: Err : failed to write COPY FOTA MNG
+du_set_fota_mng: Err : failed to write ORIG FOTA MNG
+fota_sd_update_mode_set: Err : failed to get FOTA MNG
+fota_sd_update_mode_set: Err : failed to set FOTA MNG
+fota_sd_update_mode_set:OK
+smem alloc faile
+PW ON from offcharge flag
+PW key not pressed
+PW ON pw key
+PW ON from off charge
+reset start
+off charge start
+PW OFF from ABOOT
+dev/fbcon/fbcon.c
+_config
+unknown framebuffer pixel format
+NULL configuration, image cannot be displayed
+mdss_edp_panel_power
+LDO control enable failed
+%s: panel enable failed
+%s: panel disable failed
+%s: ldo control disable failed
+panel reset failed
+panel reset disable failed
+Clock calculation failed 
+enable
+disable
+Backlight %s failed
+0:edp:
+0:dsi:0:
+qcom,mdss_dsi_sim_cmd_1
+qcom,mdss_dsi_sim_cmd_0
+qcom,mdss_dsi_sim_cmd
+qcom,mdss_dsi_sim_video_1
+qcom,mdss_dsi_sim_video_0
+qcom,mdss_dsi_sim_video
+ mdss_mdp3.panel=
+sim_dualdsi_video_panel
+sim_dualdsi_cmd_panel
+panel node or dsi ctrl not present
+display command line buffer is small
+slave node not present in dual dsi case
+:1:
+DSI panel init failed!
+Target panel init not found!
+Not able to calculate posdiv1
+pm8x41_get_is_cold_boot
+LDO pointer is invalid: %p
+dev/pmic/pm8x41/pm8x41.c
+mvs
+mpp
+%s: Warm boot
+%s: cold boot
+Error: Current value for USB are not in permissible range
+Error: Current value for BAT are not in permissible range
+Error: Voltage values are not in permissible range
+Error getting battery Voltage
+Error: Getting battery voltage based Soc
+Cutoff is greater than VDD max, Voltage based soc can't be calculated
+Error: The MPP pin number is unavailable
+Error getting battery Therm
+%9lld
+0x%08lx: 
+%08x %08x %08x %08x |
+0x%02hhx 
+[%u] 
+panic (caller %p): 
+stack smashing detected.
+bootwork
+@BOOTLOG
+APPSBL      
+invalid input size
+invalid input alignment
+<null>
+0123456789abcdef0123456789ABCDEFphandle
+linux,phandle
+/aliases
+compatible
+lib/ptable/ptable.c
+ptable
+ptable && ptable->count < MAX_PTABLE_PARTS
+ptn %d name='%s' start=%08x len=%08x flags=%08x type=%s Writable=%s
+Yes
+Apps
+Modem
+lib/openssl/crypto/bio/b_print.c
+*sbuffer != ((void *)0) || buffer != ((void *)0)
+*sbuffer != ((void *)0)
+*sbuffer != ((void *)0) || *buffer != ((void *)0)
+0123456789ABCDEF
+0123456789abcdef
+<NULL>
+doapr()
+lib/openssl/crypto/cryptlib.c
+dynamic
+ERROR
+%s(%d): OpenSSL internal error, assertion failed: %s
+pointer != NULL
+<<ERROR>>
+err
+ex_data
+x509
+x509_info
+x509_pkey
+x509_crl
+x509_req
+dsa
+rsa
+evp_pkey
+x509_store
+ssl_ctx
+ssl_cert
+ssl_session
+ssl_sess_cert
+ssl
+ssl_method
+rand
+rand2
+debug_malloc
+BIO
+gethostbyname
+getservbyname
+readdir
+RSA_blinding
+debug_malloc2
+dso
+dynlock
+engine
+ecdsa
+ecdh
+ec_pre_comp
+store
+comp
+fips
+fips2
+lib/openssl/crypto/mem_dbg.c
+%ld bytes leaked in %d chunks
+lib/openssl/crypto/ex_data.c
+lib/openssl/crypto/asn1/a_bitstr.c
+lib/openssl/crypto/asn1/a_int.c
+'()+,-./:=?
+lib/openssl/crypto/asn1/a_mbstr.c
+%ld
+minsize=
+maxsize=
+lib/openssl/crypto/asn1/a_object.c
+NULL
+<INVALID>
+ASN1_TIME
+lib/openssl/crypto/asn1/asn1_lib.c
+%lu
+address=
+ offset=
+lib/openssl/crypto/asn1/tasn_enc.c
+Openssl LK: removing qsort dependency in tasn_enc
+lib/openssl/crypto/asn1/tasn_dec.c
+Field=
+, Type=
+Type=
+lib/openssl/crypto/asn1/tasn_new.c
+ASN1_SET_ANY
+ASN1_SEQUENCE_ANY
+ASN1_OCTET_STRING_NDEF
+ASN1_FBOOLEAN
+ASN1_TBOOLEAN
+ASN1_BOOLEAN
+DIRECTORYSTRING
+DISPLAYTEXT
+ASN1_PRINTABLE
+ASN1_SEQUENCE
+ASN1_ANY
+ASN1_BMPSTRING
+ASN1_UNIVERSALSTRING
+ASN1_VISIBLESTRING
+ASN1_GENERALIZEDTIME
+ASN1_UTCTIME
+ASN1_GENERALSTRING
+ASN1_IA5STRING
+ASN1_T61STRING
+ASN1_PRINTABLESTRING
+ASN1_UTF8STRING
+ASN1_OBJECT
+ASN1_NULL
+ASN1_OCTET_STRING
+ASN1_BIT_STRING
+ASN1_ENUMERATED
+ASN1_INTEGER
+lib/openssl/crypto/asn1/tasn_utl.c
+X509_ALGORS
+X509_ALGOR
+algorithm
+parameter
+X509_ATTRIBUTE
+object
+value.set
+value.single
+BIGNUM
+X509_EXTENSIONS
+Extension
+X509_EXTENSION
+critical
+value
+('e
+lib/openssl/crypto/asn1/x_name.c
+X509_NAME
+X509_NAME_INTERNAL
+X509_NAME_ENTRIES
+RDNS
+X509_NAME_ENTRY
+hNd
+lib/openssl/crypto/asn1/x_pubkey.c
+X509_PUBKEY
+public_key
+hNd
+X509_SIG
+digest
+X509_VAL
+notBefore
+notAfter
+X509
+cert_info
+sig_alg
+signature
+X509_CINF
+serialNumber
+issuer
+validity
+subject
+issuerUID
+subjectUID
+X509_CERT_PAIR
+forward
+reverse
+X509_CERT_AUX
+trust
+reject
+alias
+keyid
+other
+lib/openssl/crypto/bn/bn_add.c
+lib/openssl/crypto/bn/bn_asm.c
+num >= 0
+n >= 0
+(i == 32) || (h <= (unsigned int)1<<i)
+lib/openssl/crypto/bn/bn_ctx.c
+lib/openssl/crypto/bn/bn_div.c
+lib/openssl/crypto/bn/bn_exp.c
+lib/openssl/crypto/bn/bn_gcd.c
+lib/openssl/crypto/bn/bn_lib.c
+bn(%d,%d)
+lib/openssl/crypto/bn/bn_mont.c
+lib/openssl/crypto/bn/bn_mul.c
+cl >= 0
+j <= al || j <= bl
+lib/openssl/crypto/bn/bn_print.c
+%09u
+lib/openssl/crypto/buffer/buffer.c
+lib/openssl/crypto/err/err.c
+int_thread_get (err.c)
+int_err_get (err.c)
+unknown
+lib(%lu)
+func(%lu)
+reason(%lu)
+error:%08lX:%s:%s:%s
+system lib
+BN lib
+RSA lib
+DH lib
+EVP lib
+BUF lib
+OBJ lib
+PEM lib
+DSA lib
+X509 lib
+ASN1 lib
+CONF lib
+CRYPTO lib
+EC lib
+SSL lib
+BIO lib
+PKCS7 lib
+X509V3 lib
+PKCS12 lib
+RAND lib
+DSO lib
+ENGINE lib
+OCSP lib
+TS lib
+nested asn1 error
+bad asn1 object header
+bad get asn1 object call
+expecting an asn1 sequence
+asn1 length mismatch
+missing asn1 eos
+fatal
+malloc failure
+called a function you should not call
+passed a null parameter
+internal error
+called a function that was disabled at compile-time
+fopen
+connect
+socket
+ioctlsocket
+bind
+listen
+accept
+opendir
+fread
+unknown library
+system library
+bignum routines
+rsa routines
+Diffie-Hellman routines
+digital envelope routines
+memory buffer routines
+object identifier routines
+PEM routines
+dsa routines
+x509 certificate routines
+asn1 encoding routines
+configuration file routines
+common libcrypto routines
+elliptic curve routines
+SSL routines
+BIO routines
+PKCS7 routines
+X509 V3 routines
+PKCS12 routines
+random number generator
+DSO support routines
+time stamp routines
+engine routines
+OCSP routines
+FIPS routines
+CMS routines
+HMAC routines
+lib/openssl/crypto/evp/p_lib.c
+%s algorithm "%s" unsupported
+Public Key
+Private Key
+Parameters
+lib/openssl/crypto/lhash/lhash.c
+		`
+	(**
+,d	
+Ag*g*
+	g*
+ g*
+!g*
+"g*
+#g*
+$g*
+%g*
+&g*
+'g*
+(g*
+)g*
+*g*
++g*
+,g*
+-g*
+.g*
+/g*
+0g*
+1g*
+2g*
+3g*
+4g*
+5g*
+6g*
+7g*
+8g*
+9g*
+:g*
+;g*
+<g*
+=g*
+>g*
+?g*
+@g*
+Ag*
+Bg*
+Cg*
+Dg*
+Eg*
+Fg*
+Gg*
+Hg*
+Ig*
+Jg*
+Kg*
+Lg*
+Mg*
+Ng*
+Og*
+Pg*
+Qg*
+Rg*
+	g*
+"g*
+#g*
+Pg+
+g+g+
+'g+
+	g+
+	+U
+P e
+X e
+d e
+l e
+,!e
+8!e
+P!e
+X!e
+t!e
+x!e
+The
+$"e
+$"e
+D"e
+D"e
+X"e
+X"e
+l"e
+l"e
+t"e
+t"e
+@/e
+$#e
+,#e
+4#e
+<#e
+D#e
+L#e
+T#e
+\#e
+`#e
+h#e
+($e
+($e
+4$e
+4$e
+H$e
+H$e
+\$e
+\$e
+p$e
+p$e
+ %e
+0%e
+@%e
+L%e
+X%e
+h%e
+x%e
+(&e
+<&e
+H&e
+\&e
+l&e
+0'e
+<'e
+P'e
+`'e
+0(e
+@(e
+`(e
+p(e
+()e
+H)e
+P)e
+X)e
+`)e
+h)e
+p)e
+x)e
+0*e
+<*e
+H*e
+H*e
+P*e
+P*e
+\*e
+h*e
+t*e
+ +e
+@+e
+0+e
+<+e
+L+e
+`+e
+h+e
+p+e
+x+e
+$,e
+D,e
+P,e
+p,e
+|,e
+0-e
+<-e
+\-e
+d-e
+ .e
+0.e
+@.e
+H.e
+\.e
+p.e
+,/e
+H/e
+X/e
+t/e
+t/e
+|/e
+|/e
+ 0e
+,0e
+D0e
+T0e
+t0e
+$1e
+01e
+L1e
+T1e
+h1e
+h1e
+t1e
+t1e
+|1e
+|1e
+ 2e
+42e
+<2e
+D2e
+L2e
+X2e
+X2e
+`2e
+`2e
+h2e
+p2e
+x2e
+x2e
+,3e
+,3e
+L3e
+L3e
+l3e
+l3e
+04e
+04e
+L4e
+L4e
+l4e
+l4e
+45e
+45e
+L5e
+L5e
+l5e
+l5e
+ 6e
+ 6e
+@6e
+@6e
+`6e
+`6e
+|6e
+|6e
+@7e
+@7e
+`7e
+`7e
+,8e
+,8e
+D8e
+D8e
+X8e
+X8e
+t8e
+t8e
+@9e
+@9e
+`9e
+`9e
+ :e
+ :e
+8:e
+8:e
+P:e
+P:e
+h:e
+h:e
+t:e
+t:e
+(;e
+(;e
+4;e
+4;e
+@;e
+@;e
+P;e
+`;e
+p;e
+p;e
+ <e
+,<e
+<<e
+H<e
+T<e
+\<e
+d<e
+d<e
+x<e
+x<e
+ =e
+ =e
+<=e
+<=e
+T=e
+T=e
+l=e
+l=e
+0>e
+0>e
+P>e
+P>e
+h>e
+h>e
+(?e
+(?e
+@?e
+@?e
+T?e
+T?e
+l?e
+l?e
+(@e
+(@e
+8@e
+8@e
+L@e
+L@e
+`@e
+`@e
+x@e
+x@e
+4Ae
+4Ae
+PAe
+PAe
+hAe
+hAe
+,Be
+@Be
+LBe
+TBe
+`Be
+tBe
+$Ce
+$Ce
+,Ce
+8Ce
+DCe
+DCe
+TCe
+dCe
+ De
+(De
+(De
+0De
+<De
+HDe
+TDe
+`De
+dDe
+tDe
+|De
+$Ee
+$Ee
+4Ee
+4Ee
+<Ee
+PEe
+lEe
+(Fe
+(Fe
+4Fe
+4Fe
+@Fe
+@Fe
+LFe
+LFe
+XFe
+XFe
+dFe
+dFe
+tFe
+|Fe
+ Ge
+,Ge
+8Ge
+DGe
+PGe
+\Ge
+hGe
+tGe
+$He
+DHe
+\He
+x*d
+x*d
+tHe
+tHe
+xHe
+xHe
+|He
+|He
+(Ie
+(Ie
+0Ie
+0Ie
+@Ie
+@Ie
+PIe
+PIe
+\Ie
+\Ie
+pIe
+pIe
+ Je
+ Je
+,Je
+,Je
+4Je
+4Je
+@Je
+@Je
+HJe
+HJe
+PJe
+PJe
+dJe
+dJe
+tJe
+tJe
+(Ke
+(Ke
+4Ke
+4Ke
+@Ke
+@Ke
+LKe
+LKe
+`Ke
+`Ke
+pKe
+pKe
+(Le
+(Le
+4Le
+4Le
+HLe
+HLe
+`Le
+`Le
+xLe
+xLe
+ Me
+ Me
+<Me
+<Me
+PMe
+PMe
+\Me
+dMe
+(Ne
+(Ne
+8Ne
+8Ne
+HNe
+HNe
+TNe
+TNe
+dNe
+dNe
+|Ne
+|Ne
+0Oe
+0Oe
+DOe
+DOe
+XOe
+XOe
+lOe
+lOe
+$Pe
+$Pe
+8Pe
+8Pe
+LPe
+LPe
+`Pe
+`Pe
+tPe
+tPe
+ Qe
+ Qe
+8Qe
+8Qe
+PQe
+PQe
+hQe
+hQe
+|Qe
+|Qe
+0Re
+0Re
+DRe
+DRe
+XRe
+XRe
+lRe
+lRe
+ Se
+ Se
+4Se
+4Se
+HSe
+HSe
+\Se
+\Se
+pSe
+pSe
+0Te
+0Te
+DTe
+DTe
+`Te
+`Te
+|Te
+|Te
+$Ue
+<Ue
+<Ue
+LUe
+LUe
+`Ue
+`Ue
+tUe
+tUe
+ Ve
+ Ve
+4Ve
+4Ve
+PVe
+PVe
+`Ve
+pVe
+,We
+,We
+@We
+@We
+TWe
+hWe
+|We
+ Xe
+ Xe
+4Xe
+4Xe
+HXe
+HXe
+dXe
+dXe
+tXe
+tXe
+(Ye
+DYe
+XYe
+tYe
+|Ye
+ Ze
+0Ze
+@Ze
+PZe
+`Ze
+lZe
+xZe
+,[e
+@[e
+P[e
+d[e
+p[e
+$\e
+0\e
+H\e
+P\e
+X\e
+(\e
+`\e
+h\e
+h\e
+$]e
+$]e
+0]e
+0]e
+<]e
+<]e
+H]e
+H]e
+T]e
+T]e
+`]e
+`]e
+l]e
+l]e
+x]e
+x]e
+ ^e
+ ^e
+,^e
+,^e
+8^e
+8^e
+D^e
+D^e
+P^e
+P^e
+\^e
+\^e
+h^e
+h^e
+t^e
+t^e
+(_e
+(_e
+4_e
+4_e
+L_e
+L_e
+d_e
+d_e
+|_e
+|_e
+$`e
+$`e
+<`e
+H`e
+\`e
+l`e
+ ae
+4ae
+Hae
+\ae
+pae
+$be
+8be
+Lbe
+`be
+tbe
+(ce
+<ce
+Pce
+dce
+xce
+4de
+Hde
+dde
+lde
+tde
+,ee
+<ee
+Xee
+Xee
+lee
+|ee
+ fe
+ fe
+4fe
+4fe
+Hfe
+Hfe
+\fe
+\fe
+pfe
+pfe
+|fe
+|fe
+$ge
+Lge
+pge
+,he
+,he
+8he
+Dhe
+Xhe
+lhe
+<ie
+<ie
+`ie
+`ie
+ je
+ je
+Pje
+Pje
+Dke
+Dke
+lke
+lke
+,le
+,le
+Tle
+Tle
+|le
+|le
+,me
+@me
+dme
+pme
+0ne
+dne
+ oe
+8oe
+8oe
+Doe
+Doe
+Xoe
+Xoe
+hoe
+hoe
+xoe
+xoe
+ pe
+ pe
+8pe
+8pe
+Ppe
+Ppe
+dpe
+dpe
+0qe
+0qe
+Dqe
+Dqe
+Xqe
+Xqe
+hqe
+hqe
+xqe
+xqe
+lib/openssl/crypto/objects/obj_dat.c
+.%lu
+UNDEF
+undefined
+rsadsi
+RSA Data Security, Inc.
+pkcs
+RSA Data Security, Inc. PKCS
+md2
+md5
+rc4
+rsaEncryption
+RSA-MD2
+md2WithRSAEncryption
+RSA-MD5
+md5WithRSAEncryption
+PBE-MD2-DES
+pbeWithMD2AndDES-CBC
+PBE-MD5-DES
+pbeWithMD5AndDES-CBC
+X500
+directory services (X.500)
+commonName
+countryName
+localityName
+stateOrProvinceName
+organizationName
+organizationalUnitName
+pkcs7
+pkcs7-data
+pkcs7-signedData
+pkcs7-envelopedData
+pkcs7-signedAndEnvelopedData
+pkcs7-digestData
+pkcs7-encryptedData
+pkcs3
+dhKeyAgreement
+DES-ECB
+des-ecb
+DES-CFB
+des-cfb
+DES-CBC
+des-cbc
+DES-EDE
+des-ede
+DES-EDE3
+des-ede3
+IDEA-CBC
+idea-cbc
+IDEA-CFB
+idea-cfb
+IDEA-ECB
+idea-ecb
+rc2-cbc
+RC2-ECB
+rc2-ecb
+RC2-CFB
+rc2-cfb
+RC2-OFB
+rc2-ofb
+sha
+RSA-SHA
+shaWithRSAEncryption
+DES-EDE-CBC
+des-ede-cbc
+DES-EDE3-CBC
+des-ede3-cbc
+DES-OFB
+des-ofb
+IDEA-OFB
+idea-ofb
+pkcs9
+emailAddress
+unstructuredName
+contentType
+messageDigest
+signingTime
+countersignature
+challengePassword
+unstructuredAddress
+extendedCertificateAttributes
+Netscape
+Netscape Communications Corp.
+nsCertExt
+Netscape Certificate Extension
+nsDataType
+Netscape Data Type
+DES-EDE-CFB
+des-ede-cfb
+DES-EDE3-CFB
+des-ede3-cfb
+DES-EDE-OFB
+des-ede-ofb
+DES-EDE3-OFB
+des-ede3-ofb
+RSA-SHA1
+sha1WithRSAEncryption
+DSA-SHA
+dsaWithSHA
+DSA-old
+dsaEncryption-old
+PBE-SHA1-RC2-64
+pbeWithSHA1AndRC2-CBC
+PBKDF2
+DSA-SHA1-old
+dsaWithSHA1-old
+nsCertType
+Netscape Cert Type
+nsBaseUrl
+Netscape Base Url
+nsRevocationUrl
+Netscape Revocation Url
+nsCaRevocationUrl
+Netscape CA Revocation Url
+nsRenewalUrl
+Netscape Renewal Url
+nsCaPolicyUrl
+Netscape CA Policy Url
+nsSslServerName
+Netscape SSL Server Name
+nsComment
+Netscape Comment
+nsCertSequence
+Netscape Certificate Sequence
+DESX-CBC
+desx-cbc
+id-ce
+subjectKeyIdentifier
+X509v3 Subject Key Identifier
+keyUsage
+X509v3 Key Usage
+privateKeyUsagePeriod
+X509v3 Private Key Usage Period
+subjectAltName
+X509v3 Subject Alternative Name
+issuerAltName
+X509v3 Issuer Alternative Name
+basicConstraints
+X509v3 Basic Constraints
+crlNumber
+X509v3 CRL Number
+certificatePolicies
+X509v3 Certificate Policies
+authorityKeyIdentifier
+X509v3 Authority Key Identifier
+BF-CBC
+bf-cbc
+BF-ECB
+bf-ecb
+BF-CFB
+bf-cfb
+BF-OFB
+bf-ofb
+mdc2
+RSA-MDC2
+mdc2WithRSA
+RC4-40
+rc4-40
+RC2-40-CBC
+rc2-40-cbc
+givenName
+surname
+initials
+crlDistributionPoints
+X509v3 CRL Distribution Points
+RSA-NP-MD5
+md5WithRSA
+title
+description
+CAST5-CBC
+cast5-cbc
+CAST5-ECB
+cast5-ecb
+CAST5-CFB
+cast5-cfb
+CAST5-OFB
+cast5-ofb
+pbeWithMD5AndCast5CBC
+DSA-SHA1
+dsaWithSHA1
+MD5-SHA1
+md5-sha1
+RSA-SHA1-2
+sha1WithRSA
+DSA
+dsaEncryption
+ripemd160
+RSA-RIPEMD160
+ripemd160WithRSA
+RC5-CBC
+rc5-cbc
+RC5-ECB
+rc5-ecb
+RC5-CFB
+rc5-cfb
+RC5-OFB
+rc5-ofb
+RLE
+run length compression
+ZLIB
+zlib compression
+extendedKeyUsage
+X509v3 Extended Key Usage
+PKIX
+id-kp
+serverAuth
+TLS Web Server Authentication
+clientAuth
+TLS Web Client Authentication
+codeSigning
+Code Signing
+emailProtection
+E-mail Protection
+timeStamping
+Time Stamping
+msCodeInd
+Microsoft Individual Code Signing
+msCodeCom
+Microsoft Commercial Code Signing
+msCTLSign
+Microsoft Trust List Signing
+msSGC
+Microsoft Server Gated Crypto
+msEFS
+Microsoft Encrypted File System
+nsSGC
+Netscape Server Gated Crypto
+deltaCRL
+X509v3 Delta CRL Indicator
+CRLReason
+X509v3 CRL Reason Code
+invalidityDate
+Invalidity Date
+SXNetID
+Strong Extranet ID
+PBE-SHA1-RC4-128
+pbeWithSHA1And128BitRC4
+PBE-SHA1-RC4-40
+pbeWithSHA1And40BitRC4
+PBE-SHA1-3DES
+pbeWithSHA1And3-KeyTripleDES-CBC
+PBE-SHA1-2DES
+pbeWithSHA1And2-KeyTripleDES-CBC
+PBE-SHA1-RC2-128
+pbeWithSHA1And128BitRC2-CBC
+PBE-SHA1-RC2-40
+pbeWithSHA1And40BitRC2-CBC
+keyBag
+pkcs8ShroudedKeyBag
+certBag
+crlBag
+secretBag
+safeContentsBag
+friendlyName
+localKeyID
+x509Certificate
+sdsiCertificate
+x509Crl
+PBES2
+PBMAC1
+hmacWithSHA1
+id-qt-cps
+Policy Qualifier CPS
+id-qt-unotice
+Policy Qualifier User Notice
+RC2-64-CBC
+rc2-64-cbc
+SMIME-CAPS
+S/MIME Capabilities
+PBE-MD2-RC2-64
+pbeWithMD2AndRC2-CBC
+PBE-MD5-RC2-64
+pbeWithMD5AndRC2-CBC
+PBE-SHA1-DES
+pbeWithSHA1AndDES-CBC
+msExtReq
+Microsoft Extension Request
+extReq
+Extension Request
+dnQualifier
+id-pe
+id-ad
+authorityInfoAccess
+Authority Information Access
+OCSP
+caIssuers
+CA Issuers
+OCSPSigning
+OCSP Signing
+ISO
+iso
+member-body
+ISO Member Body
+ISO-US
+ISO US Member Body
+X9-57
+X9.57
+X9cm
+X9.57 CM ?
+pkcs1
+pkcs5
+SMIME
+S/MIME
+id-smime-mod
+id-smime-ct
+id-smime-aa
+id-smime-alg
+id-smime-cd
+id-smime-spq
+id-smime-cti
+id-smime-mod-cms
+id-smime-mod-ess
+id-smime-mod-oid
+id-smime-mod-msg-v3
+id-smime-mod-ets-eSignature-88
+id-smime-mod-ets-eSignature-97
+id-smime-mod-ets-eSigPolicy-88
+id-smime-mod-ets-eSigPolicy-97
+id-smime-ct-receipt
+id-smime-ct-authData
+id-smime-ct-publishCert
+id-smime-ct-TSTInfo
+id-smime-ct-TDTInfo
+id-smime-ct-contentInfo
+id-smime-ct-DVCSRequestData
+id-smime-ct-DVCSResponseData
+id-smime-aa-receiptRequest
+id-smime-aa-securityLabel
+id-smime-aa-mlExpandHistory
+id-smime-aa-contentHint
+id-smime-aa-msgSigDigest
+id-smime-aa-encapContentType
+id-smime-aa-contentIdentifier
+id-smime-aa-macValue
+id-smime-aa-equivalentLabels
+id-smime-aa-contentReference
+id-smime-aa-encrypKeyPref
+id-smime-aa-signingCertificate
+id-smime-aa-smimeEncryptCerts
+id-smime-aa-timeStampToken
+id-smime-aa-ets-sigPolicyId
+id-smime-aa-ets-commitmentType
+id-smime-aa-ets-signerLocation
+id-smime-aa-ets-signerAttr
+id-smime-aa-ets-otherSigCert
+id-smime-aa-ets-contentTimestamp
+id-smime-aa-ets-CertificateRefs
+id-smime-aa-ets-RevocationRefs
+id-smime-aa-ets-certValues
+id-smime-aa-ets-revocationValues
+id-smime-aa-ets-escTimeStamp
+id-smime-aa-ets-certCRLTimestamp
+id-smime-aa-ets-archiveTimeStamp
+id-smime-aa-signatureType
+id-smime-aa-dvcs-dvc
+id-smime-alg-ESDHwith3DES
+id-smime-alg-ESDHwithRC2
+id-smime-alg-3DESwrap
+id-smime-alg-RC2wrap
+id-smime-alg-ESDH
+id-smime-alg-CMS3DESwrap
+id-smime-alg-CMSRC2wrap
+id-smime-cd-ldap
+id-smime-spq-ets-sqt-uri
+id-smime-spq-ets-sqt-unotice
+id-smime-cti-ets-proofOfOrigin
+id-smime-cti-ets-proofOfReceipt
+id-smime-cti-ets-proofOfDelivery
+id-smime-cti-ets-proofOfSender
+id-smime-cti-ets-proofOfApproval
+id-smime-cti-ets-proofOfCreation
+md4
+id-pkix-mod
+id-qt
+id-it
+id-pkip
+id-alg
+id-cmc
+id-on
+id-pda
+id-aca
+id-qcs
+id-cct
+id-pkix1-explicit-88
+id-pkix1-implicit-88
+id-pkix1-explicit-93
+id-pkix1-implicit-93
+id-mod-crmf
+id-mod-cmc
+id-mod-kea-profile-88
+id-mod-kea-profile-93
+id-mod-cmp
+id-mod-qualified-cert-88
+id-mod-qualified-cert-93
+id-mod-attribute-cert
+id-mod-timestamp-protocol
+id-mod-ocsp
+id-mod-dvcs
+id-mod-cmp2000
+biometricInfo
+Biometric Info
+qcStatements
+ac-auditEntity
+ac-targeting
+aaControls
+sbgp-ipAddrBlock
+sbgp-autonomousSysNum
+sbgp-routerIdentifier
+textNotice
+ipsecEndSystem
+IPSec End System
+ipsecTunnel
+IPSec Tunnel
+ipsecUser
+IPSec User
+DVCS
+dvcs
+id-it-caProtEncCert
+id-it-signKeyPairTypes
+id-it-encKeyPairTypes
+id-it-preferredSymmAlg
+id-it-caKeyUpdateInfo
+id-it-currentCRL
+id-it-unsupportedOIDs
+id-it-subscriptionRequest
+id-it-subscriptionResponse
+id-it-keyPairParamReq
+id-it-keyPairParamRep
+id-it-revPassphrase
+id-it-implicitConfirm
+id-it-confirmWaitTime
+id-it-origPKIMessage
+id-regCtrl
+id-regInfo
+id-regCtrl-regToken
+id-regCtrl-authenticator
+id-regCtrl-pkiPublicationInfo
+id-regCtrl-pkiArchiveOptions
+id-regCtrl-oldCertID
+id-regCtrl-protocolEncrKey
+id-regInfo-utf8Pairs
+id-regInfo-certReq
+id-alg-des40
+id-alg-noSignature
+id-alg-dh-sig-hmac-sha1
+id-alg-dh-pop
+id-cmc-statusInfo
+id-cmc-identification
+id-cmc-identityProof
+id-cmc-dataReturn
+id-cmc-transactionId
+id-cmc-senderNonce
+id-cmc-recipientNonce
+id-cmc-addExtensions
+id-cmc-encryptedPOP
+id-cmc-decryptedPOP
+id-cmc-lraPOPWitness
+id-cmc-getCert
+id-cmc-getCRL
+id-cmc-revokeRequest
+id-cmc-regInfo
+id-cmc-responseInfo
+id-cmc-queryPending
+id-cmc-popLinkRandom
+id-cmc-popLinkWitness
+id-cmc-confirmCertAcceptance
+id-on-personalData
+id-pda-dateOfBirth
+id-pda-placeOfBirth
+id-pda-gender
+id-pda-countryOfCitizenship
+id-pda-countryOfResidence
+id-aca-authenticationInfo
+id-aca-accessIdentity
+id-aca-chargingIdentity
+id-aca-group
+id-aca-role
+id-qcs-pkixQCSyntax-v1
+id-cct-crs
+id-cct-PKIData
+id-cct-PKIResponse
+ad_timestamping
+AD Time Stamping
+AD_DVCS
+ad dvcs
+basicOCSPResponse
+Basic OCSP Response
+OCSP Nonce
+CrlID
+OCSP CRL ID
+acceptableResponses
+Acceptable OCSP Responses
+noCheck
+OCSP No Check
+archiveCutoff
+OCSP Archive Cutoff
+serviceLocator
+OCSP Service Locator
+extendedStatus
+Extended OCSP Status
+valid
+path
+trustRoot
+Trust Root
+rsaSignature
+X500algorithms
+directory services - algorithms
+ORG
+org
+DOD
+dod
+IANA
+iana
+directory
+Directory
+mgmt
+Management
+experimental
+Experimental
+private
+Private
+security
+Security
+snmpv2
+SNMPv2
+Mail
+enterprises
+Enterprises
+dcobject
+dcObject
+domainComponent
+domain
+Domain
+selected-attribute-types
+Selected Attribute Types
+clearance
+RSA-MD4
+md4WithRSAEncryption
+ac-proxying
+subjectInfoAccess
+Subject Information Access
+id-aca-encAttrs
+role
+policyConstraints
+X509v3 Policy Constraints
+targetInformation
+X509v3 AC Targeting
+noRevAvail
+X509v3 No Revocation Available
+ansi-X9-62
+ANSI X9.62
+prime-field
+characteristic-two-field
+id-ecPublicKey
+prime192v1
+prime192v2
+prime192v3
+prime239v1
+prime239v2
+prime239v3
+prime256v1
+ecdsa-with-SHA1
+CSPName
+Microsoft CSP Name
+AES-128-ECB
+aes-128-ecb
+AES-128-CBC
+aes-128-cbc
+AES-128-OFB
+aes-128-ofb
+AES-128-CFB
+aes-128-cfb
+AES-192-ECB
+aes-192-ecb
+AES-192-CBC
+aes-192-cbc
+AES-192-OFB
+aes-192-ofb
+AES-192-CFB
+aes-192-cfb
+AES-256-ECB
+aes-256-ecb
+AES-256-CBC
+aes-256-cbc
+AES-256-OFB
+aes-256-ofb
+AES-256-CFB
+aes-256-cfb
+holdInstructionCode
+Hold Instruction Code
+holdInstructionNone
+Hold Instruction None
+holdInstructionCallIssuer
+Hold Instruction Call Issuer
+holdInstructionReject
+Hold Instruction Reject
+pss
+ucl
+pilot
+pilotAttributeType
+pilotAttributeSyntax
+pilotObjectClass
+pilotGroups
+iA5StringSyntax
+caseIgnoreIA5StringSyntax
+pilotObject
+pilotPerson
+account
+document
+room
+documentSeries
+rFC822localPart
+dNSDomain
+domainRelatedObject
+friendlyCountry
+simpleSecurityObject
+pilotOrganization
+pilotDSA
+qualityLabelledData
+UID
+userId
+textEncodedORAddress
+mail
+rfc822Mailbox
+info
+favouriteDrink
+roomNumber
+photo
+userClass
+host
+manager
+documentIdentifier
+documentTitle
+documentVersion
+documentAuthor
+documentLocation
+homeTelephoneNumber
+secretary
+otherMailbox
+lastModifiedTime
+lastModifiedBy
+aRecord
+pilotAttributeType27
+mXRecord
+nSRecord
+sOARecord
+cNAMERecord
+associatedDomain
+associatedName
+homePostalAddress
+personalTitle
+mobileTelephoneNumber
+pagerTelephoneNumber
+friendlyCountryName
+organizationalStatus
+janetMailbox
+mailPreferenceOption
+buildingName
+dSAQuality
+singleLevelQuality
+subtreeMinimumQuality
+subtreeMaximumQuality
+personalSignature
+dITRedirect
+audio
+documentPublisher
+x500UniqueIdentifier
+mime-mhs
+MIME MHS
+mime-mhs-headings
+mime-mhs-bodies
+id-hex-partial-message
+id-hex-multipart-message
+generationQualifier
+pseudonym
+id-set
+Secure Electronic Transactions
+set-ctype
+content types
+set-msgExt
+message extensions
+set-attr
+set-policy
+set-certExt
+certificate extensions
+set-brand
+setct-PANData
+setct-PANToken
+setct-PANOnly
+setct-OIData
+setct-PI
+setct-PIData
+setct-PIDataUnsigned
+setct-HODInput
+setct-AuthResBaggage
+setct-AuthRevReqBaggage
+setct-AuthRevResBaggage
+setct-CapTokenSeq
+setct-PInitResData
+setct-PI-TBS
+setct-PResData
+setct-AuthReqTBS
+setct-AuthResTBS
+setct-AuthResTBSX
+setct-AuthTokenTBS
+setct-CapTokenData
+setct-CapTokenTBS
+setct-AcqCardCodeMsg
+setct-AuthRevReqTBS
+setct-AuthRevResData
+setct-AuthRevResTBS
+setct-CapReqTBS
+setct-CapReqTBSX
+setct-CapResData
+setct-CapRevReqTBS
+setct-CapRevReqTBSX
+setct-CapRevResData
+setct-CredReqTBS
+setct-CredReqTBSX
+setct-CredResData
+setct-CredRevReqTBS
+setct-CredRevReqTBSX
+setct-CredRevResData
+setct-PCertReqData
+setct-PCertResTBS
+setct-BatchAdminReqData
+setct-BatchAdminResData
+setct-CardCInitResTBS
+setct-MeAqCInitResTBS
+setct-RegFormResTBS
+setct-CertReqData
+setct-CertReqTBS
+setct-CertResData
+setct-CertInqReqTBS
+setct-ErrorTBS
+setct-PIDualSignedTBE
+setct-PIUnsignedTBE
+setct-AuthReqTBE
+setct-AuthResTBE
+setct-AuthResTBEX
+setct-AuthTokenTBE
+setct-CapTokenTBE
+setct-CapTokenTBEX
+setct-AcqCardCodeMsgTBE
+setct-AuthRevReqTBE
+setct-AuthRevResTBE
+setct-AuthRevResTBEB
+setct-CapReqTBE
+setct-CapReqTBEX
+setct-CapResTBE
+setct-CapRevReqTBE
+setct-CapRevReqTBEX
+setct-CapRevResTBE
+setct-CredReqTBE
+setct-CredReqTBEX
+setct-CredResTBE
+setct-CredRevReqTBE
+setct-CredRevReqTBEX
+setct-CredRevResTBE
+setct-BatchAdminReqTBE
+setct-BatchAdminResTBE
+setct-RegFormReqTBE
+setct-CertReqTBE
+setct-CertReqTBEX
+setct-CertResTBE
+setct-CRLNotificationTBS
+setct-CRLNotificationResTBS
+setct-BCIDistributionTBS
+setext-genCrypt
+generic cryptogram
+setext-miAuth
+merchant initiated auth
+setext-pinSecure
+setext-pinAny
+setext-track2
+setext-cv
+additional verification
+set-policy-root
+setCext-hashedRoot
+setCext-certType
+setCext-merchData
+setCext-cCertRequired
+setCext-tunneling
+setCext-setExt
+setCext-setQualf
+setCext-PGWYcapabilities
+setCext-TokenIdentifier
+setCext-Track2Data
+setCext-TokenType
+setCext-IssuerCapabilities
+setAttr-Cert
+setAttr-PGWYcap
+payment gateway capabilities
+setAttr-TokenType
+setAttr-IssCap
+issuer capabilities
+set-rootKeyThumb
+set-addPolicy
+setAttr-Token-EMV
+setAttr-Token-B0Prime
+setAttr-IssCap-CVM
+setAttr-IssCap-T2
+setAttr-IssCap-Sig
+setAttr-GenCryptgrm
+generate cryptogram
+setAttr-T2Enc
+encrypted track 2
+setAttr-T2cleartxt
+cleartext track 2
+setAttr-TokICCsig
+ICC or token signature
+setAttr-SecDevSig
+secure device signature
+set-brand-IATA-ATA
+set-brand-Diners
+set-brand-AmericanExpress
+set-brand-JCB
+set-brand-Visa
+set-brand-MasterCard
+set-brand-Novus
+DES-CDMF
+des-cdmf
+rsaOAEPEncryptionSET
+ITU-T
+itu-t
+JOINT-ISO-ITU-T
+joint-iso-itu-t
+international-organizations
+International Organizations
+msSmartcardLogin
+Microsoft Smartcardlogin
+msUPN
+Microsoft Universal Principal Name
+AES-128-CFB1
+aes-128-cfb1
+AES-192-CFB1
+aes-192-cfb1
+AES-256-CFB1
+aes-256-cfb1
+AES-128-CFB8
+aes-128-cfb8
+AES-192-CFB8
+aes-192-cfb8
+AES-256-CFB8
+aes-256-cfb8
+DES-CFB1
+des-cfb1
+DES-CFB8
+des-cfb8
+DES-EDE3-CFB1
+des-ede3-cfb1
+DES-EDE3-CFB8
+des-ede3-cfb8
+street
+streetAddress
+postalCode
+id-ppl
+proxyCertInfo
+Proxy Certificate Information
+id-ppl-anyLanguage
+Any language
+id-ppl-inheritAll
+Inherit all
+nameConstraints
+X509v3 Name Constraints
+id-ppl-independent
+Independent
+RSA-SHA256
+sha256WithRSAEncryption
+RSA-SHA384
+sha384WithRSAEncryption
+RSA-SHA512
+sha512WithRSAEncryption
+RSA-SHA224
+sha224WithRSAEncryption
+sha256
+sha384
+sha512
+sha224
+identified-organization
+certicom-arc
+wap
+wap-wsg
+id-characteristic-two-basis
+onBasis
+tpBasis
+ppBasis
+c2pnb163v1
+c2pnb163v2
+c2pnb163v3
+c2pnb176v1
+c2tnb191v1
+c2tnb191v2
+c2tnb191v3
+c2onb191v4
+c2onb191v5
+c2pnb208w1
+c2tnb239v1
+c2tnb239v2
+c2tnb239v3
+c2onb239v4
+c2onb239v5
+c2pnb272w1
+c2pnb304w1
+c2tnb359v1
+c2pnb368w1
+c2tnb431r1
+secp112r1
+secp112r2
+secp128r1
+secp128r2
+secp160k1
+secp160r1
+secp160r2
+secp192k1
+secp224k1
+secp224r1
+secp256k1
+secp384r1
+secp521r1
+sect113r1
+sect113r2
+sect131r1
+sect131r2
+sect163k1
+sect163r1
+sect163r2
+sect193r1
+sect193r2
+sect233k1
+sect233r1
+sect239k1
+sect283k1
+sect283r1
+sect409k1
+sect409r1
+sect571k1
+sect571r1
+wap-wsg-idm-ecid-wtls1
+wap-wsg-idm-ecid-wtls3
+wap-wsg-idm-ecid-wtls4
+wap-wsg-idm-ecid-wtls5
+wap-wsg-idm-ecid-wtls6
+wap-wsg-idm-ecid-wtls7
+wap-wsg-idm-ecid-wtls8
+wap-wsg-idm-ecid-wtls9
+wap-wsg-idm-ecid-wtls10
+wap-wsg-idm-ecid-wtls11
+wap-wsg-idm-ecid-wtls12
+anyPolicy
+X509v3 Any Policy
+policyMappings
+X509v3 Policy Mappings
+inhibitAnyPolicy
+X509v3 Inhibit Any Policy
+Oakley-EC2N-3
+ipsec3
+Oakley-EC2N-4
+ipsec4
+CAMELLIA-128-CBC
+camellia-128-cbc
+CAMELLIA-192-CBC
+camellia-192-cbc
+CAMELLIA-256-CBC
+camellia-256-cbc
+CAMELLIA-128-ECB
+camellia-128-ecb
+CAMELLIA-192-ECB
+camellia-192-ecb
+CAMELLIA-256-ECB
+camellia-256-ecb
+CAMELLIA-128-CFB
+camellia-128-cfb
+CAMELLIA-192-CFB
+camellia-192-cfb
+CAMELLIA-256-CFB
+camellia-256-cfb
+CAMELLIA-128-CFB1
+camellia-128-cfb1
+CAMELLIA-192-CFB1
+camellia-192-cfb1
+CAMELLIA-256-CFB1
+camellia-256-cfb1
+CAMELLIA-128-CFB8
+camellia-128-cfb8
+CAMELLIA-192-CFB8
+camellia-192-cfb8
+CAMELLIA-256-CFB8
+camellia-256-cfb8
+CAMELLIA-128-OFB
+camellia-128-ofb
+CAMELLIA-192-OFB
+camellia-192-ofb
+CAMELLIA-256-OFB
+camellia-256-ofb
+subjectDirectoryAttributes
+X509v3 Subject Directory Attributes
+issuingDistributionPoint
+X509v3 Issuing Distrubution Point
+certificateIssuer
+X509v3 Certificate Issuer
+KISA
+kisa
+SEED-ECB
+seed-ecb
+SEED-CBC
+seed-cbc
+SEED-OFB
+seed-ofb
+SEED-CFB
+seed-cfb
+HMAC-MD5
+hmac-md5
+HMAC-SHA1
+hmac-sha1
+id-PasswordBasedMAC
+password based MAC
+id-DHBasedMac
+Diffie-Hellman based MAC
+id-it-suppLangTags
+caRepository
+CA Repository
+id-smime-ct-compressedData
+id-ct-asciiTextWithCRLF
+id-aes128-wrap
+id-aes192-wrap
+id-aes256-wrap
+ecdsa-with-Recommended
+ecdsa-with-Specified
+ecdsa-with-SHA224
+ecdsa-with-SHA256
+ecdsa-with-SHA384
+ecdsa-with-SHA512
+hmacWithMD5
+hmacWithSHA224
+hmacWithSHA256
+hmacWithSHA384
+hmacWithSHA512
+dsa_with_SHA224
+dsa_with_SHA256
+whirlpool
+cryptopro
+cryptocom
+id-GostR3411-94-with-GostR3410-2001
+GOST R 34.11-94 with GOST R 34.10-2001
+id-GostR3411-94-with-GostR3410-94
+GOST R 34.11-94 with GOST R 34.10-94
+md_gost94
+GOST R 34.11-94
+id-HMACGostR3411-94
+HMAC GOST 34.11-94
+gost2001
+GOST R 34.10-2001
+gost94
+GOST R 34.10-94
+gost89
+GOST 28147-89
+gost89-cnt
+gost-mac
+GOST 28147-89 MAC
+prf-gostr3411-94
+GOST R 34.11-94 PRF
+id-GostR3410-2001DH
+GOST R 34.10-2001 DH
+id-GostR3410-94DH
+GOST R 34.10-94 DH
+id-Gost28147-89-CryptoPro-KeyMeshing
+id-Gost28147-89-None-KeyMeshing
+id-GostR3411-94-TestParamSet
+id-GostR3411-94-CryptoProParamSet
+id-Gost28147-89-TestParamSet
+id-Gost28147-89-CryptoPro-A-ParamSet
+id-Gost28147-89-CryptoPro-B-ParamSet
+id-Gost28147-89-CryptoPro-C-ParamSet
+id-Gost28147-89-CryptoPro-D-ParamSet
+id-Gost28147-89-CryptoPro-Oscar-1-1-ParamSet
+id-Gost28147-89-CryptoPro-Oscar-1-0-ParamSet
+id-Gost28147-89-CryptoPro-RIC-1-ParamSet
+id-GostR3410-94-TestParamSet
+id-GostR3410-94-CryptoPro-A-ParamSet
+id-GostR3410-94-CryptoPro-B-ParamSet
+id-GostR3410-94-CryptoPro-C-ParamSet
+id-GostR3410-94-CryptoPro-D-ParamSet
+id-GostR3410-94-CryptoPro-XchA-ParamSet
+id-GostR3410-94-CryptoPro-XchB-ParamSet
+id-GostR3410-94-CryptoPro-XchC-ParamSet
+id-GostR3410-2001-TestParamSet
+id-GostR3410-2001-CryptoPro-A-ParamSet
+id-GostR3410-2001-CryptoPro-B-ParamSet
+id-GostR3410-2001-CryptoPro-C-ParamSet
+id-GostR3410-2001-CryptoPro-XchA-ParamSet
+id-GostR3410-2001-CryptoPro-XchB-ParamSet
+id-GostR3410-94-a
+id-GostR3410-94-aBis
+id-GostR3410-94-b
+id-GostR3410-94-bBis
+id-Gost28147-89-cc
+GOST 28147-89 Cryptocom ParamSet
+gost94cc
+GOST 34.10-94 Cryptocom
+gost2001cc
+GOST 34.10-2001 Cryptocom
+id-GostR3411-94-with-GostR3410-94-cc
+GOST R 34.11-94 with GOST R 34.10-94 Cryptocom
+id-GostR3411-94-with-GostR3410-2001-cc
+GOST R 34.11-94 with GOST R 34.10-2001 Cryptocom
+id-GostR3410-2001-ParamSet-cc
+GOST R 3410-2001 Parameter Set Cryptocom
+HMAC
+hmac
+LocalKeySet
+Microsoft Local Key set
+freshestCRL
+X509v3 Freshest CRL
+id-on-permanentIdentifier
+Permanent Identifier
+searchGuide
+businessCategory
+postalAddress
+postOfficeBox
+physicalDeliveryOfficeName
+telephoneNumber
+telexNumber
+teletexTerminalIdentifier
+facsimileTelephoneNumber
+x121Address
+internationaliSDNNumber
+registeredAddress
+destinationIndicator
+preferredDeliveryMethod
+presentationAddress
+supportedApplicationContext
+owner
+roleOccupant
+seeAlso
+userPassword
+userCertificate
+cACertificate
+authorityRevocationList
+certificateRevocationList
+crossCertificatePair
+enhancedSearchGuide
+protocolInformation
+distinguishedName
+uniqueMember
+houseIdentifier
+supportedAlgorithms
+deltaRevocationList
+dmdName
+lib/openssl/crypto/objects/obj_lib.c
+dmp1
+dmq1
+iqmp
+lib/openssl/crypto/rsa/rsa_eay.c
+Openssl LK: Removed rand dependency in rsa_eay.c
+Eric Young's PKCS#1 RSA
+lib/openssl/crypto/rsa/rsa_lib.c
+lib/openssl/crypto/rsa/rsa_none.c
+lib/openssl/crypto/rsa/rsa_pk1.c
+Openssl LK: Removing rand dependency in rsa_pk1.c
+lib/openssl/crypto/rsa/rsa_x931.c
+lib/openssl/crypto/stack/stack.c
+NO X509_NAME
+lib/openssl/crypto/x509/x509_obj.c
+0123456789ABCDEF
+AUTHORITY_KEYID
+serial
+%*sCPS: %s
+%*sUser Notice:
+%*sOrganization: %s
+%*sNumber%s: 
+%*sExplicit Text: %s
+%*sUnknown Qualifier: 
+%*sPolicy: 
+lib/openssl/crypto/x509v3/v3_cpols.c
+section:
+,name:
+,value:
+ia5org
+policyIdentifier
+CPS
+userNotice
+explicitText
+organization
+noticeNumbers
+Non Critical
+%*s%s
+%*sNo Qualifiers
+NOTICEREF
+noticenos
+USERNOTICE
+noticeref
+exptext
+POLICYQUALINFO
+pqualid
+d.cpsuri
+d.usernotice
+d.other
+POLICYINFO
+policyid
+qualifiers
+CERTIFICATEPOLICIES
+%*s%s:
+%*s
+<EMPTY>
+%*s
+%*sFull Name:
+%*sRelative Name:
+%*s
+Reasons
+%*sCRL Issuer:
+%*sOnly User Certificates
+%*sOnly CA Certificates
+%*sIndirect CRL
+Only Some Reasons
+%*sOnly Attribute Certificates
+%*s<EMPTY>
+lib/openssl/crypto/x509v3/v3_crld.c
+fullname
+relativename
+CRLissuer
+onlyuser
+onlyCA
+onlyAA
+indirectCRL
+onlysomereasons
+ISSUING_DIST_POINT
+distpoint
+onlyattr
+CRL_DIST_POINTS
+CRLDistributionPoints
+DIST_POINT_NAME
+name.fullname
+name.relativename
+Unused
+unused
+Key Compromise
+keyCompromise
+CA Compromise
+CACompromise
+Affiliation Changed
+affiliationChanged
+Superseded
+superseded
+Cessation Of Operation
+cessationOfOperation
+Certificate Hold
+certificateHold
+Privilege Withdrawn
+privilegeWithdrawn
+AA Compromise
+AACompromise
+GENERAL_NAMES
+GeneralNames
+GENERAL_NAME
+d.otherName
+d.rfc822Name
+d.dNSName
+d.x400Address
+d.directoryName
+d.ediPartyName
+d.uniformResourceIdentifier
+d.iPAddress
+d.registeredID
+EDIPARTYNAME
+nameAssigner
+partyName
+OTHERNAME
+type_id
+permitted
+excluded
+lib/openssl/crypto/x509v3/v3_ncons.c
+%*s%s:
+IP:
+%d.%d.%d.%d/%d.%d.%d.%d
+IP Address:<invalid>
+Permitted
+Excluded
+NAME_CONSTRAINTS
+permittedSubtrees
+excludedSubtrees
+GENERAL_SUBTREE
+base
+minimum
+maximum
+ldoa
+swen
+ldoa
+swen
+ldoa
+swen
+ldoa
+swen
+ldoa
+swen
+ldoa
+swen
+ldoa
+swen
+ldoa
+swen
+@x}
+@x}
+@x}
+@x}
+@x}
+RLOG
+l?d
+keystore
+config
+frp
+ androidboot.mode=kcpermissive kcdroidboot.mode=f-ksg
+ANDROID-BOOT!
+ 7!K"g#g$g%g&
+Log type: B - since boot(excluding boot rom).  D - delta
+ - 
+Format: Log Type - Time(microsec) - Message
+42b
+ 3b
+ 3b
+X3b
+4{b
+d9c

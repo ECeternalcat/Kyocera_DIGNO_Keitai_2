@@ -1,0 +1,22 @@
+[A1] waiting for 701KC EDL 0482:0a7f (up to 900s)...
+[+] handshake ok; EDL serial=7e6ca40c
+[A1] connected + handshake OK
+[INFO] profile OK: 41 partitions; disk sectors 15269888
+[INFO] logwork: lba=15074304 sectors=40960 attrs=0x0
+[INFO] devinfo: lba=3440640 sectors=16384 attrs=0x0
+[INFO] boot: lba=151552 sectors=32768 attrs=0x0
+[A1] original logwork sha256=cd52d81e25f372e6fa4db2c0dfceb59862c1969cab17096da352b34950c973cc
+[A1] pattern sha256=51f7c8da0c2b4d3da9e29d1213c6a62004691e9659301bdeb267ea96321277ac; writing 20971520 bytes (no clear_wp)
+[A1] FAILED: timeout reading 16 bytes (got 0)
+Traceback (most recent call last):
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/run_a1.py", line 56, in main
+    s.write_partition(lba, pattern, clear_wp=False)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/edl_strict.py", line 326, in write_partition
+    self.write_chunk_ba(cur, chunk)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/edl_strict.py", line 308, in write_chunk_ba
+    hdr2 = self.read_exact(16, 30000)
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/edl_strict.py", line 167, in read_exact
+    raise EdlError(f"timeout reading {n} bytes (got {len(buf)})")
+edl_strict.EdlError: timeout reading 16 bytes (got 0)

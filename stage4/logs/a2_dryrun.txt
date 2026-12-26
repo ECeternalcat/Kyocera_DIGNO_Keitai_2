@@ -1,0 +1,7 @@
+partition=devinfo lba=3440640 sectors=16384 bytes=8388608
+image_sha256=e81c1ca32c63806a2ce50f5320924ddf8875b0b3cb59fb7b2ebdabfe3022370e
+known_original_sha256=998a4d2f8de74c91ae3b045a3ceaa2a4ec653343b0a466039e1afa21f6c08d95
+clear_wp=False expect_current=998a4d2f8de74c91ae3b045a3ceaa2a4ec653343b0a466039e1afa21f6c08d95
+planned BA chunks=128 (65536 bytes each; ready delay 0.2s)
+note: devinfo starts at 0x348000, just after SBL1 WP range; clear_wp may NOT be needed
+DRY-RUN ONLY: no device connection, no write performed.

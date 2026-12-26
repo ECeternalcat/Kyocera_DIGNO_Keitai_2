@@ -1,0 +1,9 @@
+[R][DRY-RUN] stock boot restore verification plan:
+  image=D:\Projects\Kyocera_DIGNO_Keitai_2\stage4\restore\701KC_boot_stock.img
+  expected size=16777216 sha256=dfae71137bf12b4ff678e9835ecbdcb841997a9b6bb6555c91f336b7f0812af3
+  AB clear-WP: lba=147456 bytes=25165824 (sectors=49152, groups=3)
+  BA write: lba=151552 sectors=32768 bytes=16777216
+  BA chunks=256 x 65536 bytes; ready delay=0.5s; OUT piece=512
+  expected devinfo candidate sha256=e81c1ca32c63806a2ce50f5320924ddf8875b0b3cb59fb7b2ebdabfe3022370e
+  file check: len=16777216 sha256=dfae71137bf12b4ff678e9835ecbdcb841997a9b6bb6555c91f336b7f0812af3 match=True
+DRY-RUN ONLY: no USB, no write performed.

@@ -1,0 +1,43 @@
+2026-12-25 00:03:39,380 - kedl_tool - INFO - デバイスに繋がったよ〜
+2026-12-25 00:03:39,383 - kedl_tool - INFO - 接続時のデータが足りないよ: b''
+2026-12-25 00:03:39,384 - kedl_tool - DEBUG - [Errno 5] Input/Output Error
+2026-12-25 00:03:39,386 - kedl_tool - DEBUG - [Errno 5] Input/Output Error
+2026-12-25 00:03:39,387 - kedl_tool - DEBUG - [Errno 5] Input/Output Error
+2026-12-25 00:03:39,387 - kedl_tool - INFO - リセットコマンド送ったよ。デバイスが再起動するよ〜
+2026-12-25 00:03:39,488 - kedl_tool - INFO - Saharaをリセットしたよ、お疲れさま〜
+2026-12-25 00:03:39,491 - kedl_tool - DEBUG - [Errno 19] No such device (it may have been disconnected)
+2026-12-25 00:03:39,494 - kedl_tool - DEBUG - argument 2: TypeError: 'Interface' object cannot be interpreted as an integer
+2026-12-25 00:03:43,500 - kedl_tool - DEBUG - デバイスが見つからないよ。接続されてる？
+2026-12-25 00:03:45,505 - kedl_tool - DEBUG - デバイスが見つからないよ。接続されてる？
+2026-12-25 00:03:47,509 - kedl_tool - DEBUG - デバイスが見つからないよ。接続されてる？
+2026-12-25 00:03:49,518 - kedl_tool - INFO - デバイスに繋がったよ〜
+2026-12-25 00:03:49,523 - kedl_tool - DEBUG - RX: SAHARA_HELLO_REQ(cmd=1, len=48, version=2, version_supported=1, cmd_packet_length=16384, mode=2)
+2026-12-25 00:03:49,531 - kedl_tool - INFO - シリアル番号 (bytes): b'~l\xa4\x0c' [b'7e6ca40c']
+2026-12-25 00:03:49,532 - kedl_tool - INFO - シリアル番号: 212102270
+2026-12-25 00:03:49,533 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:0 から 34 セクタ読み取り中
+2026-12-25 00:03:49,567 - kedl_tool - INFO - GPTから検出したeMMCの総セクタ数: 15269888
+2026-12-25 00:03:49,571 - kedl_tool - INFO - パーティション 'rpm' (1024 セクタ) をダンプ中…
+
++------------------------------------------------------------------+
+|          Kyocera EDL Tool  -  eMMC dump / flash / erase          |
++------------------------------------------------------------------+
+
+  プラットフォーム: Linux
+
+  デバイス待ちだよ〜 (VID: 0x0482, PID: 0x0a7f)
+  デバイスを接続してね〜
+  まだ見つからないよ.    まだ見つからないよ..   まだ見つからないよ...  まだ見つからないよ   
+  デバイス見つけた！ハンドシェイク完了〜          
+
+
+== Dump ==
+------------------------------------------------------------------
+   Output        : /root/701KC_backup/test_rpm_fast2.img
+   Chunk         : 512 sectors
+  dump  |..................................|   0.00%  (0/1024)  LBA:141312                                              2026-12-25 00:03:49,577 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:141312 から 512 セクタ読み取り中
+  dump  |#################.................|  50.00%  (512/1024)  LBA:141824                                            2026-12-25 00:03:49,617 - kedl_tool - DEBUG - vendor_cmd_b9_read_raw: lba:141824 から 512 セクタ読み取り中
+2026-12-25 00:03:49,645 - kedl_tool - INFO - パーティションを /root/701KC_backup/test_rpm_fast2.img にダンプしたよ〜
+2026-12-25 00:03:49,646 - kedl_tool - INFO - リセットコマンド送ったよ。デバイスが再起動するよ〜
+2026-12-25 00:03:49,748 - kedl_tool - INFO - Saharaをリセットしたよ、お疲れさま〜
+2026-12-25 00:03:50,018 - kedl_tool - DEBUG - argument 2: TypeError: 'Interface' object cannot be interpreted as an integer
+

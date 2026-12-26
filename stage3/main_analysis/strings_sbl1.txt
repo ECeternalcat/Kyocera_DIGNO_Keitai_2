@@ -1,0 +1,3094 @@
+S!drC
+[|/4*z
+Y]6K
+[O6!L
+California1&0$
+Generated Test Attestation CA1
+SecTools1
+	San Diego0
+180711175548Z
+380706175548Z0
+SecTools Test User1
+	San Diego1
+SecTools1
+California1"0 
+01 0000000000000000 SW_ID1"0 
+02 0000000000000000 HW_ID1
+04 0000 OEM_ID1
+05 00000148 SW_SIZE1
+06 0000 MODEL_ID1
+07 0001 SHA2561"0 
+03 0000000000000002 DEBUG0
+	rg~
+,my`Z
+};b.
+z0x0:
+3010/
+)http://crl.qdst.com/crls/qctdevattest.crl0
+qiNN
+?YX{
++O01*
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+180711175548Z
+380706175548Z0q1
+California1&0$
+Generated Test Attestation CA1
+SecTools1
+	San Diego0
+@1V`
+zQO7
+`0^0
+)wU|
+bAY{|
+("q	@$
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+180711175548Z
+380706175548Z0
+Generated Test Root CA1
+	San Diego1
+SecTools1
+California1
+CDMA Technologies100.
+'General Use Test Key (for testing only)0
+[GKW
+zh$N
+2%RD5
+<0:0
+rhcv 
+@#3O
+{DiF
+K{DiF
+D(b(F
+hu)AF
+019Ud
+3F*F!F@F
+G j@
+&_F F
+h/F F
+fJF)F F&`NF
+ pG@
++pGO
+F 9"
+`pGO
+pJpO
+ppGCy
+`pGO
+pSpO
+qSqO
+G j@
+ bNE
+G j@
+G j@
+1FjF
+hCh[j
+ 6I2F
+iFBh
+0`@h
+ADC_BOOT_BSP
+ADC_BOOT_BSP_8974PRO_PMA8084_PM8941
+QAdc
+kh(F1FjF
+AhIi
+hMh	h
+QBootTempCheck
+BOOT_TEMP_CHECK_BSP
+")FhF
+")FhF
+F^FWF
+ pGp
+!!`p
+z!!`p
+;F2F)F
+*F1F
+#)F8F
+#"F)F8F
+1F8jW
+RF1FXF
+8bxj
+'h8F
+F^F@
+8bxj@
+AF F
+2FAF F
+HAjI
+ p(F
+D@F	
+#FJF
+ pGp
+I2`"F
+I F!a
+44`(Fp
+AhIi
+BF F
+BF F
+BF F
+2F F
+AF g
+ "oQ
+HWREVNUM_PHYS_ADDR
+SOC_HW_VERSION_PHYS_ADDR
+FOUNDRY_PHYS_ADDR
+HWREVNUM_OFFSET
+SOC_HW_VERSION_OFFSET
+SERIALNUM_OFFSET
+FOUNDRY_OFFSET
+ChipIdOverride
+ pG8
+@h(`8
+kF8F
+FOUNDRY_BMSK
+FOUNDRY_SHFT
+Ih!`
+  `8
+kF8F
+PARTNUM_BMSK
+PARTNUM_SHFT
+kF8F
+VERSION_ID_BMSK
+VERSION_ID_SHFT
+kFHF
+kFHF
+kFHF
+MAJOR_VERSION_BMSK
+MAJOR_VERSION_SHFT
+MINOR_VERSION_BMSK
+MINOR_VERSION_SHFT
+C2a@
+0 /L0M
+4"CDi
+4"CDi
+|"Ch"
+0 @j
+H5FO
+7`2 
+@A`Ah
+@A`Ah
+@A`AhR
+@A`Ah
+ICh[j
+L hH
+ hjF
+ pGp
+~t`y
+	HBh	I
+B`Bh
+B`Bh
+CA`Ah
+1A`Ah
+CIBH
+;HBh;I
+2B`Bh
+A`7HAh7J
+1A`6H
+8``y
+ pGp
+x4`y
+K@yS
+ pGB
+F0C(`@
+(h0B
+hJiR
+FpG-
+F,FO
+qIhIE
+hKF*F1F
+#BF)F
+ZFIF
+ pGp
+b h@
+BF)F
+Cannot lock in DALGLBCTXT_AllocCtxt: lock:0x%x
+"@ 	
+!`0h
+ h D0`
+0h !
+Cannot lock in DALGLBCTXT_Init: lock:0x%x
+dalspinlock
+ pGO
+FpGO
+%`e`|
+H@hpG
+pGpG-
+0hjF
+")K)
+(1 F
+(1 F
+tlmm_sleep
+tlmm_sleep8926
+PpGp
+ (` Fp
+ h("iF
+(F&`p
+ah F
+Gah FIh
+ h("iF
+JiF(F
+(F&`
+	 `GAhKj
+GCh[j
+ BhSljF
+L`h0
+`hiFBhRj
+L h0
+ hiFBhRj
+Ch[j
+GCh[j
+GCh[j
+GCh[j
+GCh[j
+F	JH
+  (F
+)F40
+`	IQ`A`
+JJ`B`
+  Qh
+@kpG
+`@hH`pGd
+K[hS
+H`pG
+Hh @
+0pG(
+ pGh
+`@HcpG
+h @@
+Hh @@
+Hh @
+CH`0
+p`8i0`
+D8aph
+9i@B
+h(`Hhh`
+(hx`hhxa8F
+iF@F
+  p F
+pA`Aa
+!A`Aa
+lBLi
+`````h
+1YCi`
+JC*`0k
+"F	K
+AF F
+!I"F
+F k@
+F(Fp
+$hF!F
+iF`F
+AhIi
+ F5F
+F,!hF
+kF q
+% a(F
+CHIP_CLK_INDEX
+CHIP_QUP_BASE_ADDR
+CHIP_GPIO_CONFIG_ARR
+CHIP_APPS_CLK_FREQ_KHZ
+ pGp
+p(` F8
+ pGp
+F Fp
+"kF!
+!L`hH
+TargetId
+icb_config_data_ext
+icb_config_data
+$ F8
+5M(xc(9
+ kFO
+(I(L
+(*07
+AhIi
+L xc(
+ h+Fai
+DAL_PLATFORM_INFO
+hx``
+hy`a
+!jF F
+'t7p
+I2`"F
+I F!a
+44`(Fp
+ pG0
+ pGO
+Mhh8
+hhiF
+ KI " `
+HHiF
+AhKl
+ph`c
+h d0|
+&F4F
+D\p 
+ pG-
+! `0F
+MJMI
+!K!I
+0D `
+`pG 
+H@xpG
+QFHh
+"iF8F
+"iF8F
+"J`M
+ pGp
+)F F
+Fxh@
+$xh@
+F=FO
+ah	{
+bahIh
+hAkK
+CcQ\
+!AbpG
+!AbpG
+ppGAh
+k FOh
+bBhRh
+bIh	
+ (p Fp
+@ax@
+IIxy
+H@xpG
+F(x(
+ (pT
+SPMI Fatal: Invalid config type for SPMI Master: %d
+[FBF!F8F
+[F)F8F
+*H)I
+`(IA`G
+a&KCaE
+"+F!F
+DALDEVICEID_SPMI_DEVICE
+SPMI Error: Unable to get SPMI property handle
+owner
+"FCh[j
+AhIi
+PMIC_ARB
+pmic_arb_base_addr
+FpG-
+2F9F
+(F(1
+. @F
+I F!a
+44`(Fp
+8(F9x
+hkFO
+"8a8
+axh@
+tlmm_total_gpio
+tlmm_total_gpio8926
+tlmm_base
+tlmm_offset
+TLMM_DeviceInit: Failed to retrieve the register base offset.
+tlmm_ports
+N0hH
+DALTLMM
+N0hp
+*O8x
+iF0F
+F*F0F
+`0FO
+ F)h
+jF F
+jF F
+QTsens
+TSENS_BOOT_BSP
+!F(F
+!F(F
+0D_FK
+!F(F
+/K@D
+!F(F
+!F(F
+!F(F
+0D_FK
+!F(F
+H@0@
+$0	H
+ `lhS
+I@1Q
+YCmhc
+I@1Q
+H!(h
+BF@FP!c
+#F!b
+#@!b
+xT$f
+ Nxf
+xjFa
+2F Fp
+0pG-
+ `2F
+0pGp
+VADC_BSP
+ pG-
+ pG-
+m$J	kQCO
+ACd 
+iHC a
+  ` i@
+F!F0F
+h	eh
+9FHF
+)F0F
+*F9F0F
+h n0
+0pGp
+F n0
+`Ah)a
+0pG-
+#@fh
+#h9FpF
+F'FhF
+#"FhF
+rh0D
+"F1FPF
+  `H
+boot_error_handler.c
+1F:F F'
+p:F)F'
+")F0F
+")F0F
+FCF:F1F
+$.Fd
+#*FHF
+#2FHF
+ZF!F
+`i (3
+ `HD
+*?z8D
+)F F
+iF0F
+FAF0F
+ !HF
+BFIF0F
+%0F)F
+)F@F
+2F@F
+)h:F@F
+iF@F
+:F@F
+2F@F
+)k F
+ 0`p
+\nOi
+\nOi
+h@E,
+\.si
+"!FHF
+"!FHF
+!!`H
+SAAC
+''r`h
+g`(F
+)F0F
+ 1!T@
+KFBF!FPF
+<`@N
+F2F(F
+jF(F
+#1F(F
+#1F(F
+ZF(F
+<FRF(F&h
+!!`a`
++j:F1F(F
+#iBF9F F
+!F0F
+!F0F
+0.0F
+XAXR
+E!HF
+cahF
+E!HF
+!FHF
+0.HF
+8n3D
+0>C`I
+"iFPF
+SFBFYF0F
+2FAF(F
+[FBF)FPF
+`i 5@
+o `jF
+"F8F
+\^Vi
+")F@D
+FJF@F
+JF@F
+FJF@F
+!JF@F
+"!FPF
+`D a
+jFPF
+0D a
+cdJFPF
+=` i
+caJFPFB
+FPFea
+ pG-
+FXD0D
+YFHF
+?H!i
+"iFXF
+1h iI
+A  a5h
+H!!a
+<~5`
+D a+F
+#2FIF F
+	H9F
+!aa!a
+S@7I
+(F!F
+4` h 
+&T8F
+"1F F
+ pGpG
+2F8F
+89D3F
+bF8F
+  r h
+d! F
+1F(F
+!2F F
+(X b
+QF@F
+ 7`B
+ "@Y
+@ ai)D
+`i 0`a
+(h@j0
+(h;FJFAF
+jF!F8F
+"!F8F
+0`(h@
+2FiF@F
+#JF1F@F
+2FiF@F
+1F@F
+ 8`ab
+*UE0
+89D+F
+bF8F
+JF8F
+AppG
+ppG-
+QF@F
+ 8A8
+1F@F
+1F@F
+cb@F
+#"FIF a@F
+ hC	
+0DBF
+,.)F0F
+ "@Y
+@ ai)D
+`i 0`a
+2h)F F
+iF0F
+D!SF
+;FJFAF
+ME,F
+LF0h
+"#F9F
+9F"F$
+F)F0F$
+9F F
+"F)F0F$
+"IFPF
+lKC	!
+DpG08
+'<F;F
+1F F
+#1FO
+"c44)F
+i,FI
+gV@_@>C
+c@0*iR
+*i *
+boot_ram_partition.c
+fs_extfs.c
+mFDFGF
+Canary found
+Canary NOT found
+'HAx1
+TEST FAILURE. DEP did not prevent execution.
+TEST FAILURE. Code overwritten
+Canary found
+TEST FAILURE. Canary not found
+TEST FAILURE. Canary overwritten
+F Fd
+0pGBhRh
+ pGO
+0pGO
+ pGO
+0pGp
+B`.h
+HE!C
+fs_blockdev_devnull_driver.c
+ pGO
+0pGO
+0pGO
+0pGDh
+ pGBh
+MiFU
+0pGBh
+0pGBhRj
+0pGCh
+CF`h:F1F
+0pGBh
+fs_blockdev_sd.c
+pGpG-
+(Fg`
+HW!C
+fs_blockdev_sd_driver.c
+<! F
+fs_blockdev_sd.c
+fs_blockdev_sd.c
+HpG\
+fs_blockdev_sd.c
+fs_blockdev_sd.c
+fs_blockdev_sd.c
+fs_blockdev_sd.c
+`"hO
+fs_blockdev_sd.c
+fs_blockdev_sd.c
+fs_blockdev_sd.c
+fs_blockdev_sd.c
+CF`h:F1F
+CF`h:F1F
+BhRk
+I@Fh9
+aajAa
+boot_authenticator.c
+Ha!C
+boot_smem.c
+F F 
+D"PD
+2F+F
+$!F F
+P!	J(F 
+$ F|
+J(F 
+I:F@F
+H2F)F
+J(F 
+J(F 
+4H1F
+boot_checksum_start_calc, Start
+- Not first boot.
+- saved_flag error.
+- firstSUM saved.
+boot_checksum_start_calc, End
+- calc checksum start.
+- backup sum was saved.
+- calc checksum end.
+- restore checksum start.
+- restore checksum end.
+N4h ,
+P`0h
+`0h@
+boot_clobber_prot.c
+z!*F
+boot_clobber_prot_local.c
+boot_clobber_prot.c
+mh)DaE
+boot_clobber_prot.c
+)F F
+)F F
+boot_clobber_prot_local.c
+mh)DaE
+boot_clobber_prot_local.c
+Hp`0F
+boot_config_data_table_init, Start
+(%d Bytes)
+boot_config_data_table_init, Delta
+!F0F
+d4 h
+boot_config.c
+OUFC
+ea l
+!i0F
+(`lB
+!i0F
+G!k0F
+boot_config.c
+Image Load, Start
+(%d Bytes)
+boot_error_handler.c
+warm reset for SD Dump
+RAM_DUMP START
+boot_dload.c
+"K#M#I$J
+#N]j
+MXjm
+!MXi
+$ F|
+MSOFKCWAKEUPFUSBCHECKCODE is MASOFF_USBDL
+FORCCHECKCODE is FORCE_USBDL
+KEYUSBDLCHECKCODE is KEY_USBDL
+TZDI 
+F0N@
+"iF F	
+F F	
+"iF F	
+F F	
+"iF F	
+F F	
+/mmc1/NOTPUSH
+DEVKEYDLSD_CHECKCODE is NOTPUSH
+/mmc1/CHKCODE
+/mmc1/CHKCDDEL
+KEYDLDELSD_CHECKCODE is CHKCODEDEL
+'0x8
+sbl1_target.c
+H[!C
+boot_mc.c
+$9FhF
+:FAFhF"
+:FIFhF"
+boot_sd_ramdump.c
+boot_elf_loader.c
+1F(F
+iF F
+boot_elf_loader.c
+H2F@
+boot_elf_loader.c
+aO8x
+FHCyj
+yj3F
+hyj2F
+IH80
+&L("
+boot_elf_loader.c
+h*FQF
+#FBFQF
+)FPF
+boot_elf_loader.c
+FHZF
+,F0H#FBFIF
+aYFPF
+boot_elf_loader.c
+G)M)N
+"I@#
+,b4" F
+Hhbp
+)b@ 
+boot_elf_loader.c
+boot_elf_loader.c
+boot_elf_loader.c
+pQppG|
+p(j#hX
+jijBC*H
+%N&I#H2h
+boot_elf_loader.c
+AxE)4
+xL)1
+xF).
+AxE)
+K1F h
+HIF"h
+boot_elf_loader.c
+O.F!
+(" F
+boot_error_handler.c
+dCF@
+Error code %lx at %s Line %lu
+BOOT
+boot_error_handler.c
+%hF%p
+kc_pm_pon_get_pon_reason retunr error
+Charge PW ON
+PW Key ON
+PW ON from OFF charge
+Reset Start
+H*!C
+boot_flash_dev_if.c
+H*!C
+boot_flash_dev_if.c
+H*!C
+boot_flash_dev_if.c
+H*!C
+boot_flash_dev_sdcc_if.c
+H*!C
+boot_flash_dev_sdcc_if.c
+boot_flash_dev_sdcc.c
+boot_flash_init, Start
+boot_flash_init, Delta
+HY!C
+boot_flash_target.c
+ah F;F2F
+ ,hC
+@hAj0F
+boot_flash_trans_sdcc.c
+L xX
+P d Fp
+boot_flash_trans_sdcc.c
+@hCF*F9F
+ l*FIF
+hx)xA
+9`hx)xA
+boot_config_data.c
+boot_ddr_info.c
+HpG@
+2F)FhF
+:F!FhF
+hhiF
+ )ph`(
+4F F
+hhBF1F
+boot_error_handler.c
+aBa!i
+boot_error_handler.c
+boot_error_handler.c
+_1JD
+J)FRF
+"QF(F
+CAF `
+boot_elf_loader.c
+@h!F
+("!F
+("!F
+ai`j
+boot_loader.c
+#hFS"Y
+Boot Config, 0x%08x
+BFIF0F
+0D``
+boot_logger_ram.c
+`!hF
+#hFS"Y
+DDR Frequency, %d MHz
+`BhJ`
+#hF]
+S")F
+#)FS"hF
+#)FS"hF
+!#hC`
+HD!C0
+p@@1
+SBL1        
+SBL1DDR     
+F#F(F
+p@B"
+ H	#
+9FPF
+IF0F
+F@h*F1F
+`h(D``p
+apGT
+8hRF
+8`xh
+ 0Ch\
+!F0F
+ 4`h@
+!F0F
+boot_pbl_v1.c
+boot_pbl_v1.c
+6/aG
+F Fp
+boot_ram_partition.c
+pm_pon_irq_status return error
+PW key pressed
+PW OFF key not pressed
+PW key not pressed
+smem alloc faile
+P!hF
+2FAF 
+iF@F
+I	hY
+boot_sd_ramdump.c
+/dump/
+work/
+boot_error_handler.c
+!*F F
+8 *F
+1H80
+"H!I
+0F9F
+RFyA
+P!hF
+FzHRF
+FaHRF
+ZH=F@
+:FIFPF
+*F1FPF
+"F)F
+boot_sd_ramdump.c
+/dump/
+work/
+errfile.txt
+J(F1F,2
+Raw_Dmp!
+,F2F
+J;F@F
+boot_hotplug_poll_and_mount_first_fat End
+SD_DUMP, START
+SD_DUMP, disable
+SD_DUMP, exSD_chk
+mmc1
+SD_DUMP, exSD_start
+SD_DUMP, END reset
+SD_DUMP, USB(SD give)
+Hs!C
+boot_error_handler.c
+boot_rollback_version.c
+boot_rollback_version.c
+ pG-
+q Fp
+ as`p
+i@lpG
+ `s8
+ahjF F
+ hs8
+ (` i
+` i(a(Fih
+2F8F
+3F:FAFHF
+` i(a(F
+"ah F
+ahjF F
+A(IF@F
+:F3F
+pFqF
+CsSi
+TSET
+)F'F
+%,F4H:F
+7F/H
+  `ahjF F
+P) F
+,FPF
+"FAFPF
+` Fah
+H*F9F
+AF8F
+` Fah
+!a`ii	h
+)iH` Fah
+ahjF F
+ )iH`
+!a)j
+a b`b
+"ah F
+ahjF F
+Sahara: Hello pkt sent
+Bh0*
+ahjF F
+!ijF
+	  `hk@h
+ ``hk
+"ah F
+ahjF F
+jF!F
+AgqIHo0DHg
+CrSi
+ahjF F
+AF(F
+Gpzx
+e*q#F
+&Hs*iSi
+pHh8
+iKk@h 
+k4"Kk
+h(bnsnp
+F` F
+)i$ H`
+Lcld+
+%bld*
+edcl	N
+" F!`
+ahjF F
+oH!F
+kH!F
+hKjSI(1
+KH!F
+GH!F
+CH!F
+?H!F
+;H!F
+7H!F
+3H!F
+/H!F
+*H!F
+&H!F
+"H!F
+F>FP
+&$H@{
+HAy)
+L`i@h
+`)F F
+k@h+I
+kAmPF
+kAlPF
+j)FXF
+[F*F1FHF
+K4!D
+xsXF
+G$"hF
+iSFHd
+i(a	 xs
+CF9F
+G)F0F
+yHAy
+jHYF
+cH@yX
+"FPF
+$"hF
+1F(F
+HL!C
+boot_secure_watchdog.c
+O!h:h
+ h9h
+boot_elf_loader.c
+boot_ddr_info.c
+FpGP`
+P`  
+qRj2
+boot_flash_dev_sdcc.c
+boot_ddr_info.c
+boot_smem.c
+boot_smem.c
+KZC@
+#S"Y
+Throughput, %d KB/s  (%d Bytes,  %d us)
+`pG<
+	Jai
+5(Fp
+,"(F
+0h,5
+b h@
+boot_authenticator.c
+boot_error_handler.c
+"5L!FCh[j
+AhIi
+AhIi
+HiF@
+	M(`ih@
+F(hh` Fp
+boot_error_handler.c
+a0D(a
+boot_authenticator.c
+TI6#
+0o!M
+6"BI
+4`x!xQ
+"!F0D
+#ax x@
+boot_config_emmc.c
+Error: eMMC read fail
+Error: CDT is not programmed
+Error: Platform ID is not programmed
+F!HA
+!:F0F
+boot_raw_partition_ramdump.c
+#2F@
+P)F D
+bootwork
+#2F@
+P)F D
+bootwork
++ZEO
+ZFiFHF
+ZFQFHF
+\2T@
+"nF1T@
+"F)FHF
+)\1T@
+\rTI
+RFiFHF
+}0h 
+)JFiF F
+"hF1
+JFiF F
+Gp`9F#H
+HAF 0
+@BOOTLOG
+Index:%04d    
+Loop:%04d     
+S@P0
++HjF
+I+F	
+QTimer
+QTIMER_BASE
+QTIMER_FRAME
+QTIMER_AC_BASE
+ pGO
+ pG-
+!NFg
+reset-reason : powerkey
+t$h@
+	1hIE
+FW@Z
+2byb
+!FhFCF
+ z (
+9F(F
+F(F	
+ 0pG
+U0BA
+crc.c
+"k F
+GpG-
+`hCy
+HkJcpG
+HkJcpG
+ #8F
+ #8F
+@Fd(
++H@!
+F F !
+ ``aj	
+ ``aj	
+8`8d8h@
+# F3"
+# F?"
+# F3"
+# F3"
+)F F
+)F F
+)F F
+V:FAFPF
+V:FAFPF
+Testing Memory Map.
+Testing DDR Read/Write.
+Testing DDR Read/Write: Entering Address lines.
+Testing DDR Read/Write: Exiting Address lines.
+Testing DDR Read/Write: Entering Data lines.
+Testing DDR Read/Write: Exiting Data lines.
+(`AF8F
+(`ZFAF8F
+QFHF
+Testing DDR Deep Power Down.
+Testing DDR Deep Power Down: Entering deep power down.
+Testing DDR Deep Power Down: In deep power down.
+Testing DDR Deep Power Down: Exiting deep power down.
+Testing DDR Read/Write: Entering Own-address algorithm.
+Testing DDR Read/Write: Exiting Own-address algorithm.
+8`RFIF@F
+8`RFIF@F
+Testing DDR Self Refresh.
+Testing DDR Self Refresh: Write pass.
+Testing DDR Self Refresh: Entering self refresh.
+Testing DDR Self Refresh: In self refresh.
+Testing DDR Self Refresh: Exiting self refresh.
+Testing DDR Self Refresh: Read pass.
+Testing DDR Read/Write: Entering Walking-ones algorithm.
+Testing DDR Read/Write: Walking-ones algorithm : Write Pass.
+Testing DDR Read/Write: Walking-ones algorithm : Read Pass.
+Testing DDR Read/Write: Exiting Walking-ones algorithm.
+3FRFIF@F
+JFYF@F
+SFJFAF
+RFIF
+SPMI Fatal: Timeout while executing SPMI transaction
+SPMI Fatal: SPMI bus busy
+Dw8|
+8|)x
+&%|m
+-`%|
+boot_flash_dev_sdcc.c
+boot_flash_dev_sdcc.c
+hIhIh
+h!FRh
+boot_flash_dev_sdcc.c
+boot_flash_dev_sdcc.c
+#)F`F
+ FBF
+;F)F
+IRF@F
+boot_sdcc_hotplug.c
+boot_flash_dev_sdcc.c
+#*FPF
+F*FPF
+XDJF9F
+#0h!F
+	9FXDJF
+#0hOD!F
+XF:F
+0hKF!F
+#0hAF
+HRF9F
+#0hAF
+boot_sdcc_hotplug.c
+`h+h
+)h#h
+"`cha
+ahjh
+!h*h
+"`chIAnh
+thPF
+ 0pG
+%+H@
+HR)F}`
+&K!F(F
+!(F$
+Xh 3
+!0F#
+$0F+
+; Build ID: %s
+; Time Stamp unavailable from boot loader.
+if OS.FILE(%s)
+  d.load.binary %s 0x%lx /noclear
+load.cmm
+CMM Script
+Hh4!HC
+H@hpG
+$ F8
+boot_dload_debug.c
+O@XO
+PMIC_PON.BIN
+Pmic PON stat
+RST_STAT.BIN
+Reset Status Region
+DDRCS0.BIN
+ DDR CS0 Memory
+DDRCS1.BIN
+ DDR CS1 Memory 
+!RF8F
+.FJF1F8F
+!RF8F
+"FQFHF
+RF8F
+.FJF1F8F
+%RF)F8F
+"FIFPF
+RF)F8F
+dnand
+pG[h0
+pG[h0
+3FRF!F8F
+F+F:F F
+#F:F1F(F
+#F:F1F(F
+%Fxh*F1F
+F8x@
+xh*F1F
+F8x@
+xh*F1F
+F9F F
+KFBF1F
+<F(F
+$ F8
+IJF@F
+'HJFAF
+BtIPL: _fl_write : Err : size is over a sector
+BtIPL: _fl_write : Err : buf_ptr is NULL
+BtIPL: _fl_read : Err : at sdcc_handle_open
+Mp5X
+"(F	
+FOTA_MNG_MAGICID
+FOTA_MNG_MGCTAIL
+$ Fp
+failed to get FOTA MNG
+write fota_mng ng
+write fota_mng ok
+not boot from fota
+boot from orig fota
+boot from copy fota
+du_judge_delta_pos: Err : failed to get FOTA MNG
+sd update on
+sd update off
+fota_sd_update_mode_set: Err : failed to set FOTA MNG
+fota_sd_update_mode_set:OK
+	HiF
+*F!F
+Ax:)
+IY"	h
+ r".
+hx:(@
+x/(=
+`#F*F@
+hx:(
+/*.*
+F"F(F
+hCh 
+p h@
+fs_ext_hfat.c
+!)pY"ip1h
+0hY"
+!)pipp
+fs_ext_hfat.c
+IY"	h
+F%F F
+H"F1F
+F"F(F
+romfs
+` Fp
+ahBi
+>F4F
+I2F@F
+fs_rmts_cookie.c
+"!F(F
+h9F@i
+"!F(F
+BF1F
+AF F
+h9F@iBh F
+ iAi
+ iha&a	
+0iAiIj
+  `0i
+aB,F
+ahBi
+iB=F
+=F'r
+")F F
+Ix.)
+`0Fp
+"!F(F
+(iAiJl1F
+2!F(F
+`0Fp
+i"FKh1F
+aB,F
+"HLFJF9F
+H"Fqh
+JF'a%`
+Tq`a(iBi	H
+ pGo
+H2F9F
+Hx/(
+H2F9F
+H2Fah
+	i	l
+TQAF
+ i:F1F
+$p(i
+iCl`F
+"i$1(i$0
+H:FAF
+H:Fqh
+!i(i$0
+h i$0	i	k
+  a(Fp
+!0iBi
+fs_extfs.c
+(u:!iuO
+ b9F
+}a<Ih
+h i$0	iIk
+  a(Fp
+ ``@
+ iJF
+TQAF
+ i:F1F
+@5%p
+F Fp
+GpGO
+GpGp
+F Fp
+F Fp
+F Fp
+######
+`PF'
+9]RxB
+9]RxB
+*F!F
+*F!F
+3F*F!F
+3F*F!F
+;F2F)F
+3F*F!F
+*F!F
+*F!F
+*F!F
+2F)F
+2F)F
+;F2F)F
+;F2F)F
+*F!F
+*F!F
+F"H"KBh
+hjF8F
+"F9F
+SBBC
+(F1F
+`Hh@
+#2F)F F
+)F F
+@hpG-
+AXa`H
+EFGF-
+bhBP	
+hBP	
+@#a"`bh"
+@cab`
+2FiF
+\!T@
+"\ *
++F F
+FP` F
+"'PH
+  `(F
+`i.F
+P!F@
+[FZF!F
+2FHF
+D0D`a7D
+S@`C
+!F8F
+hjF F
+*F!F
+`` F
+F:F1F(F
+  xTI
+*FiF
+*FiF
+F9F0F
+jF(F
+!F(F
+F1F(F
+")F F
+0*FH
+ 8`>
+F9F0F
+<g1F
+.       
+..      
+RFIF8F
+0h!h
+(x.(
+hx.(
+({ "
+;F!h
+#!FB
+0h!h
+({ "
+;F!h
+FBF9F(F
+F8DZF
+RF)F
+(hQF
+# a"F
+<~ F
+ZF8D
+Hb)F
+RFYF
+j`a`j
+Ha"F
+sH"F aIF
+@~ga'a
+4~g`
+!HF&r
+h"b"h
+<dRF
+BF)F
+ZF8D
+Hb)F
+RFYF
+h b h
+<d(h
+uGuPF
+ga'a
+4~g`
+EJFAF0F
+*F9F@F
+ h(`
+({ "
+3F!h
+hjF0F
+=F`i
+	*FHDQF
+bi+FIF F
+#QF F
+D(D`a
+"F1F
+F9F0F
+ESFJFAF8F
+FBF9F(F
+FBF9F(F
+JF8D
+s(h a
+fs_extfs.c
+XGgE
+Xt<D
+\GgE
+D"HP
+RSCB
+xCxC
+fs_cookie.c
+FpGO
+ pGAhIh
+fs_cookie.c
+ h O
+`&F*F!F0F
+FSCOOKIEfs_cookie.c
+fs_cookie.c
+fs_cookie.c
+!A`pG
+`pGP
+extfs
+aaa b
+ pGO
+3F*FAF F
+fs_util.c
+3F*F9F F
+F5F4F
+hJ`8
+;hH!u
+;hL!r
+ '`m
+	fH	
+(x/(
+D;F6J	
+(x/(
+0x/(
+	O"7
+fs_namei.c
+nodev
+HpGH
+,I@B(D
+D+M<"
+ eap
+D!ap
+`iCi
+`iAiJk
+`iAi
+ i(D
+xBxB
+BFPF
+FBF!FPF
+FBF)FPF
+IBF0F
+1F F
+fs_rmts_cookie.c
+;FXF
+,DDE
+fs_rmts_cookie.c
+hy)yA
+fs_rmts_cookie.c
+fs_rmts_cookie.c
+F%|C
+fs_rmts_cookie.c
+$	O&F
+romfs
+ipG0
+F*`W 
+zppGo
+zppGo
+zppGo
+ pGo
+zppGo
+zppGo
+zppGo
+ W!AC
+W#XC
+(h@i
+`:F%`!F a(hCi(F
+ jHE
+JFPF
+0'`SF
+  a2F
+!F8h
+W EC
+"kF%
+kF(`
+kFh`
+kF(a
+kFha
+  p x
+num_channels
+num_segments
+map_ddr_region_count
+map_ddr_regions
+bimc_hal_info
+channel_map
+safe_reset_seg
+GKNO
+%BOC
+AF(F
+ 8p9H
+AF(F
+hAF(F
+LF F
+boot_sdcc_hotplug.c
+ C)C
+F3FQFHF
+2F@iP
+5X@i@
+5X@i@
+AhAE?
+ iFq%
+"Ch[j
+@RCh
+AhIi
+F@H,FiF
+AhIi
+F@H,FiF
+AhIi
+F@H,FiF
+AhIi
+"8F\!
+FYF@F
+E@N@5CO
+EC!hh
+ iYF#j
+/FBF9F
+EFI PART
+FIh_
+!XxL
+py2y
+#F(F
+V,:[>L
+0pGp
+Ax:)
+F&)o
+)/2=4&,7= 
+#======#
+}ppGo
+|ppG
+H	8pG
+8pGo
+Mhx@
+fs_ext_hfat.c
+jFHF
+F>C(
+a b`b
+b)l!cO
+hl!F`d
+%sp%lu
+xl1Fpd
+%sp%lu
+v&v`v
+a b`b
+ chl`c
+%sh%d
+ v(x`vhx
+h cO
+pl!F`d
+%s%c%lu
+&0:< x 
+hY!"
+  pp
+fs_hotplug_dev_state.c
+`i!F
+boot_sdcc_hotplug.c
+boot_sdcc_hotplug.c
+`pGPh
+DP`pG
+lb(F
+:FIF
+AF8F
+9F F
+% F)F|
+boot_sdcc_hotplug.c
+ pGO
+!#FjF
+!#FjF
+ ! F
+(` F
+p@ !
+fs_hotplug.c
+'-H@
+0F/p
+1Fob
+ pGO
+FpGp
+FpGO
+hl@x
+hh>F`c
+chl@j d0F
+c@j d(Fp
+fs_hotplug_iter.c
+  r`z
+ `(F
+ pGO
+ar F
+(x v(y`v
+r(x v(y`v
+ x/(
+`x/(
+2\h*
+Rx0:	*
+0DGx0?
+`l:FiF
+ l)F
+`ha F
+,09F
+L! F
+fs_hotplug_partition.c
+(` F
+p@L!
+fs_hotplug_partition.c
+1F(F
+!2F(F
+extfs
+/mmc1
+Hp!C
+AF(F
+fs_hotplug_poll.c
+fs_hotplug_poll.c
+h#a@h
+boot_sdcc_hotplug.c
+p"9FKF
+e")F3F
+JRhJCd!
+N@s?
+Mb@?
+ pG@
+ pG@
+$ Fp
+.M(`0
+%H=!
+"iF00
+gcc_spmi_ser_clk
+gcc_spmi_ahb_clk
+*FAFN
+JF!D.
+BFIFd
+!;FHF
+:FYF D
+;FZF
+IFPF
+HFd)
+1FdE
+ #,o
+11	)
+ pG0
+!nF@
+"1F(F
+chkcode
+bootwork
+_mL x
+SPP0
+F\L@
+0Fe`
+2a`x
+@!'Hg
+D"$H
+8!HF
+Start write protect set
+End write protect set
+D)hA
+pC8`
+PrimaryGPT
+AFHF
+WPG_SIZE is 0x%X sectors. 
+LastWpgSec is 0x%X . 
+START Get Write-Protect-Status.
+Status is %02X . 
+eMMC is Write-Protected!!
+END Get Write-Protect-Status.
+eMMC is not Write-Protected.
+"iF F
+/mmc1/SDDLFLAG
+SDLCRCONTransition to the SDDL mode by SDL_CRCON_CODE.
+RCOFTransition to the SDDL mode by SDL_CRCOF_CODE.
+FmF1F@
+F	 3F*F
+1F8F
+2F)F8F
+!nF@
+"1F(F
+Transition to the SDDL mode by DNAND flasgs.
+LDDSCRCNFFOP-
+@!#hj
+all_reasons: -------- --------
+pon_reason : 00800000(KC_WARM_RESET_REASON_KPDPWR_N)
+all_reasons: %08X %08X
+KC_WARM_RESET_REASON_PS_HOLD
+KC_PON_REASON_HARD_RESET
+KC_WARM_RESET_REASON_PMIC_WD
+KC_WARM_RESET_REASON_SOFT
+KC_PON_REASON_SMPL
+KC_PON_REASON_RTC
+KC_PON_REASON_CBLPWR_N
+KC_PON_REASON_DC_CHG
+KC_PON_REASON_USB_CHG
+KC_PON_REASON_KPDPWR_N
+Unknown
+pon_reason : %08X(%s)
+RAMDMPSDcheck_dump_flag:TRUE
+ERR!check_reset_flag:abnormal reset
+check_reset_flag:normal reset
+$iF F
+ramdump_pwrkey_reset_check:TRUE
+ERR!p
+F0h 
+$*06=BHNTZ`f
+I0h(
+I0h 1
+I0h01
+I0h81
+I0h@1
+H{!C
+smem_ext.c
+	!nF@
+	#2F
+	!(F
+	"1F(F
+DENTAL PLAN!
+`BiB
+x!hF
+i@x@
+kFJA
+ )FM
+ F)F
+"F+F8FIF
+phPE
+ 0wT
+phPE
+MFqiS
+FaF"F
+FaF"F
+i,CD
+C>CF
+BFXF
+CYFm
+%JFQF F
+JFQF F
+lF:F
+*FIFXF
+YFPF
+YFPF
+YFPF
+YFPF
+ z(B
+SPMI Error: ISR - Invalid channel: %d
+ pGo
+`AaD
+ pGo
+ pGo
+GpGo
+ pGp
+H	IA`
+Adbh
+e"iBe "(
+`khb
+b l(c`lhc h(`
+c m(d`mhd
+d n(e`nhe(l
+h "Al
+cajid
+d!k)e
+60Fp
+&FGFO
+	hAE
+iHF1F
+^F\F
+P6hEC
+DLOAD key is pushed
+USB D+ line is grounded
+,F Fp
+LKj!F
+AhIi
+!!p8
+In %s,result = %d line = %d failed
+Ix0\
+Ix0\
+ByKy
+i;,c
+Ei;-`
+ pG	h
+ pGp
+`3h\
+`#`0
+(` F
+jF F
+!h)`"h
+jF)F
+ pGChHh
+"(p0F
+"hF)
+iF0F
+iF@F
+)n(k
+)FhF
+)FhF
+BFhF
+")FhF
+$ Fk
+"0F{9
+"0Fu9
+"0Fo9
+"iF F
+"1FhF
+ `(F
+$ Fl
+"iF0F
+)FhF
+$ F>
+"AFhF
+"1F@F
+"1FhF
+")F0F
+iF8F
+%(F>
+"hF!
+(hjF9F
+battery good, boot up
+boot up
+smb deinit
+Set AC mode and set to 1350ma
+;N:ML6
+ hq(
+error in charger detectiong
+unknown-->shutdown
+Couldn't get smb_hw_info, skip enum and smb config
+Float
+boot but no charger, shutdown
+Set AC mode and set to 1350ma
+Internal charger
+q!F@F
+*F1FHF
+Set USB100 mode
+I CL1
+-->hw ATC
+Set AC mode and set to 1350ma
+VBATT
+$ Fp
+$ Fp
+$ Fp
+Q`T:
+!!p8
+!jF0F
+ (p F|
+bx"p
+xbpIh
+--> Charge init
+pHpH`A
+	IT9
+0q0y`
+Set USB500 mode
+Enum fail-->HW ATC
+Disconnected during enum
+===== enum success =====
+!;F2F
+!;F2F
+$ Fp
+F Fp
+$ Fp
+F Fp
+$ Fp
+F Fp
+F Fp
+F Fp
+$ Fp
+shut down
+smb deinit and shutdown
+smb deinit end
+qhsusb_al_chg_deinit
+$ Fp
+4 iF
+;hI!$
+;hM!!
+;hQ!
+;hV!
+;hr!
+;hx!
+pm_clk_driver.c
+MH`0
++h?!
++h<!
+!F@F
++hB!
+pm_coincell_driver.c
+F*F`F
+	$ F>
+	$ F>
+!x)@!pp
+	$ F8
+FQFHF
+7(h@
+ +F:F
+(hjF
+#F2F
+pm_device_init, WARNING - CHIPINFO is NOT MSM8909
+pm_device_init, TEST - MSM8909 detected
+pm_device_init, ERROR DALAttach Failed
+pm_device_init, ERROR DALPlatform Failed
+/boot/pm8916
+pm_device_init, INFO - PM8916 is selected
+/boot/pm8909
+pm_device_init, INFO - PM8909 is selected
+pm_sbl_boot.c
+ pGp
+I	x9
+# F*
+`hi a
+ahj b
+`BhJ`
+Error during device attach
+Error during get platinfo
+MH`8
++hA!
++h>!
++hD!
+pm_gpio_driver.c
+MH`X
++h>!
++hA!
+pm_ibb_driver.c
+MH`X
++h@!
++hC!
+pm_lab_driver.c
+	0p0x
+#jF9F
+0p0x
+#jF9F
+0p F
+	)p8
+";FAF
+F2h=
+MH`8
++h@!
++h=!
++hC!
+pm_lbc_driver.c
+FRNC
+3hO!D
+3hL!A
+3hj!,
+3hT!)
+3hp!#
+3hv!
+pm_ldo_driver.c
+ pGL
+LJJJJJJJGGG
+LJJJJJJJGGG
++F"F
+pm_app_led.c
+*F!F0F
+pm_app_led.c
+L x(
+  p`h
+MH`8
++h?!
++h<!
++hB!
+pm_lpg_driver.c
+ pGh
+F h+
+pm_utils.c
+Caa@
+%0`iP
+C`aA
+%``i8C`a
+";FAF
+1FPF
+";FAF
+" hSFIF
+1FXF
+F8H8N
+  iF
+-MH`8
++h>!*
++h;!'
++hB!
++hE!
+pm_mpp_driver.c
+MH`8
++hB!
++h?!
++hE!
+pm_pbs_client_driver.c
+!jF F
+L	_F
+`a@F
+YF@F
+YF@F
+^FYF@F
+`a@F
+PM_PBS_INFO
+F,FO
+:F1F@F
+PBS_GET:%d:0x%X
+?8|(
+rf9F
+"#F@
+#jF@
+#jF@
+#jF@
+!!p|
+55555
+`H@0
+[Ht8
+F0F@1
+MLR<
+KLB<
+JL2<
+HL"<
+++++++
+#jF@
+!!p8
+MH`X
++h=!
++h@!
+pm_pwm_driver.c
+8`(F
+NNNNNNNN$'N3NA!*N=NN
+NNN-
+)F0F
+FiF 
+:FiFHF
+MH`8
++h>!
++h;!
++hA!
+pm_rgb_driver.c
+ h9F
+"1FHF
+1FHF
+"1FHF
+"1FHF
+!CF"FHF
+bx x
+'H<!
+PM_SET_VAL:Start
+PM_SET_VAL:End
+PASS:%d,0x%X,set:0x%X,get:0x%X
+VIOLATION:%d,0x%X,set:0x%X,get:0x%X
+PBS:%d:0x%X,0x%X
+PM_SET_VAL:Skip
+( Aj
+In %s,result = %d line = %d failed
+'@hB}
+h@hB}
+In %s,result = %d line = %d failed
+F5F8x
+h@hA|
+!@hB{
+!@hB{
+In %s,result = %d line = %d failed
+@w9D
+F h #
+%d$d<2"
+%2$2<
+F@hC
+F@hB
+MH`8
++hA!
++h>!
++hD!
+pm_smbb_driver.c
+ pG8
+`	zOU
+;h}!i
+pm_smps_driver.c
+$I F
+/boot/pm8994
+/boot/pmd9x45
+/boot/pm8916
+/boot/pm8909
+/boot/pm8950
+PMIC:  Initialization failed hProp_target handle retrieval!
+/boot/pmic/common
+PMIC:  Initialization failed hProp_common handle retrieval!
+!qaq
+`q4F
++hR!
+}"kF
++hV!
++h[!	
+1F(F
+pm_target_information.c
+:HFF
+QF0F
+YFh`
+$`p8P
++hB!
++h<!
++h?!
++hF!
+pm_vib_driver.c
+F<NC
+3hD!/
+3hA!,
+3h\!
+3hI!
+3hN!
+3hb!
+pm_vs_driver.c
+MH`X
++hB!
++hF!
+pm_wled_driver.c
+2FaF
+fs_hotplug_parser.c
+3F:F F)F
+:F F)F
+Ix@x
+G/N0h
+"F;F
+$HF 
+<F@F
+RFAFHF
+DNAND
+ !8F
+P8a8i
+Pxaxi
+`8axa
+a=`xh@
+!:FhF
+"hF,
+&N "
+ 61F
+"I0"
+:FiFL
+QA_LOG_MAGIC
+KERNEL
+KERNEL PANIC
+ "iF
+ pGO
+ !F*x
+F Fp
+F1F.a
+haHF
+anq.qhx
+ (pnp
+!"F  
+!F0F
+L 4 q
+!ApL
+ *F)F
+&WO@
+ 8p~p
+p `O
+F:F9F
+1F@F
+!h@F
+!7q!`
+ %F"F!F
+ZjO@>C
+hW@>C
+qpGT
+	)Cq
+l0Ah
+(P)F
+e!Fdg
+d! Ffb
+ Feb
+yhIy
+a&@-
+!A`Aj
+#0FE"
+#0FA"
+pGpGp
+M(n 
+(f F
+HppG
+ pG-
+DA1O`
+HAppG
+`pG@
+$)F"F0F
+$)F"F0F
+`S`O
+:F)F@F
+aa`>
+A @!
+]Od7
+HH(0
+;K(;
+%M`6J
+x!tea
+ FAh
+)*FMEO
+HJFAF
+H*FAF
+D	Ofhv
+f`%h
+QURB
+F Fd
+F Fd
+$ F8
+ pG-
+6HiF
+(h@j
+!h@F
+ @m@
+ hAF
+QSEE Execution, Start
+QSEE Execution, Delta
+sbl1_config.c
+*L*M
+  )F`"
+$I "
+ "!F
+/dev/icbcfg/boot
+ pG@i
+ pGp
+ pGo
+$ Fp
+KERNEL
+MODEM
+PRONTO
+ADSP
+VENUS
+ANDROID
+UNKNOWN
+hard reset after saving resetlog 
++ZEO
+ZFiFHF
+ZFQFHF
+\2T@
+(h D(``
+"nF1T@
+"F)FHF
+)\1T@
+\rTI
+RFiFHF
+(h D(``
+KC ERROR
+ResetLog save, START
+ResetLog save, END
+y "HF 1
+x0"@F@1
+)o@"
+rI@"
+sI "
+CF9F
+FqI:F
+9F `hh``
+`(i ahi`aO
+v3.0.0
+ResetLog: crash system=%s kind=%s index=%d
+ResetLog: crash time=%s
+sbl1_config.c
+F2F(F
+!2F(F
+!2F(F
+SBL1, End
+SBL1, Delta
+sbl1_mc.c
+#*I"
+sbl1_ddr_init
+/dev/icbcfg/boot
+pm_driver_init, Start
+sbl1_hw.c
+pm_driver_init, Delta
+BIMC_S_DDR0_SHKE_PERIODIC_MRR = 0x%08x
+F1LC
+.N0F
+8"iF
+sbl1_ddr_set_params, Start
+sbl1_hw.c
+cpr_init, Start
+cpr_init, Delta
+Pre_DDR_clock_init, Start
+Pre_DDR_clock_init, Delta
+/dev/icbcfg/boot
+sbl1_ddr_set_params, Delta
+Start write protect clr
+Enter boot Sahara
+sbl1_efs_handle_cookies, Start
+sbl1_efs_handle_cookies, Delta
+sbl1_hw.c
+sbl1_hw.c
+pm_device_init, Start
+pm_device_init, Delta
+sbl1_hw.c
+clock_init, Start
+clock_init, Delta
+#xd!
+sbl1_hw.c
+0"FAF
+"#FAF
+"FAF
+sbl1_mc.c
+$L%H
+Image Load, Start
+(%d Bytes)
+SEC Image Loaded, Delta
+sbl1_mc.c
+GHHI
+#B">
+<I3H
+)H)I
+GBDS`
+sbl1_mc.c
+SBL1, Start
+sbl1_mc.c
+# J I@j
+HHb h
+K*F!F0F
+sbl1_mc.c
+HT"!F
+`(`FabiBb
+!kP"
+ h)h
+sbl1_mc.c
+sbl1_mc.c
+sbl1_mc.c
+hi`)F
+sbl1_mc.c
+sbl1_config.c
+sbl1_wait_for_ddr_training, Start
+sbl1_wait_for_ddr_training, Delta
+sbl1_hw.c
+ RRE
+sbl1_sahara.c
+sbl1_sahara.c
+$	H,`8
+@jpG@ipG( pG
+HpGl
+sbl1_sahara.c
+sbl1_sahara.c
+sbl1_sahara.c
+ pG\
+9F0F
+  pG
+4O h
+!F(F
+ h4(
+(hiF
+AC8F
+eb(I hQ
+ z5F
+	%(F
+FX!MFhF
+wI F
+tHiF
+ZI F
+2I@FQ
+@BJ`
+%I F
+HC b
+k%jiC
+ p*z
+"F(F
+~a~@
+"F(F
+p qHh"r
+@ ap
+"CyB
+zBzB
+) B|
+  Jw
+0 Ju
+9 Jt
+> Js
+B Jr
+E J`
+"J`CxB
+Jp@x
+F@z.h
+I0FQ
+/q'rgr
+iF h
+IF F
+RF0F
+ hiF
+RF0F
+ hiF
+RF0F
+#I(F
+!I(F
+(jij
+pHCiF
+	iFMF@F
+`iF@F
+	/MNFiF
+piF@F
+iF@F
+(!hF
+jF F
+_`(F
+@`bI
+iF F
+$ iF
+& iF
+,O FW
+#iF F
+@! F
+ phj
+ bhk
+!F0F
+iF0F
+j`a0F
+:L x 
+(0F1
+AF0F
+ r v
+I0FQ
+ a'r
+F/h8F
+AF8F
+(y r
+ z v 
+ a0F
+ (`h`0F
+`jhC
+ 3F:FiF	
+ pG0
+`jhC
+3F:F F	
+ pG0
+p(yO
+O5FW
+@aA`(F
+MF&`
+.h	I0F
+CF:F1F(F
+1F(F
+I(FQ
+P.`/q
+F F/
+%0@"
+9h))	
+8b0F
+jF!F8F
+0` Fp
+G` F
+4J F
+0HiF
+#H@!
+$!hF
+!H@#
+)F F
+(h5(
+iFhh
+  `A
+ pG	z
+ iF	
+P1HC
+%@`b
+$ Fp
+jF)F8F
+qH(`
+9F0F
+2X@Q@
+BSBP
+8"hF
+CF2F9F
+"1FhF
+ ! F
+0`jF
+7v9F
+#i2F6
+2F)F
+)FHF
+#i2F6
+ QF3F"F
+x3*FPF
+KF*F
+iF0F
+ `(F
+ pG8
+!1`!h
+7`'`/`
+!`*h
+ pG-
+	M)h
+!h)`p
+& F1F
+")F 
+1F F
+	H `
+BSBP
+ " F
+!F8F
+{P:F
+!F8F
+#F)FHF
+KFBF!F
+KFBF
+KFBF
+Y KFBF!F
+O KFBF)F
+KFBF
+	0!0
+ pG-
+0;F*F!F
+h@F*h
+)JE	
+q:\O
+UNKNOWN
+reset-reason : watchdog bite
+"(F	
+"0F	
+UNKNOWN
+PWR KEY
+KC ERROR
+"(F	
+UNKNOWN
+HW WATCH DOG
+KC ERROR
+2FiFL
+"hF(
+F phF
+2FiFM
+QA_LOG_MAGIC
+02.00
+p=F(
+	h	x
+7hyh
+smem.c
+F0` F
+0`xhAX
+1h)D
+L i@
+smem.c
+D(`hh
+/IhT
+ 	I w
+IJh	h
+hpG8
+SIII
+SIII
+"!`O
+SIII
+M!F(`
+`,ah`
+L h@
+"kFU
+$!Fd
+h*DA
+%J`Bh
+/core/mproc/smem
+smem_toc_vers
+smem_partitions
+$TOC$PRTpGpGpG-
+i=@(C
+&  @
+KF1F(F
+`IF@F
+@!8F
+!@"@
+HpGo
+!3F(F
+I:F0F
+"F(F
+CF"F(F
+DNAND
+]] -
+$'F6
+aBkJa
+ pGp
+@x.(
+hahP
+")F0F
+FpG-
+CDT version:%d,Platform ID:%d,Major ID:%d,Minor ID:%d,Subtype:%d
+MR1=0x%x, MR2=0x%x, MR3=0x%x, MR4=0x%x, MR5=0x%x, MR6=0x%x, MR7=0x%x, MR8=0x%x
+QC_IMAGE_VERSION_STRING=BOOT.BF.3.1.2.C2-00016
+IMAGE_VARIANT_STRING=DAASANAZA
+OEM_IMAGE_VERSION_STRING=96578d527068
+OEM_IMAGE_UUID_STRING=Q_SENTINEL_{9B9BD131-7A79-488C-932D-5ECDE2E2498D}_20180712_0255
+8909A-DAASANAZA-40000000
+boot_raw_partition_ramdump.c
+FIRST_BOOT_SUM_WAS_SAVED
+/mmc1/delta.bin
+/mmc1/sdupdate
+(Feature not supported)
+CHIP_CLK_INDEX
+CHIP_QUP_BASE_ADDR
+CHIP_APPS_CLK_FREQ_KHZ
+CHIP_GPIO_CONFIG_ARR
+SW_ENABLE_INTERRUPTS
+icb_config_data
+num_channels
+num_segments
+map_ddr_region_count
+map_ddr_regions
+bimc_hal_info
+channel_map
+safe_reset_seg
+pmic_arb_base_addr
+owner
+UartMainPortPhy
+GpioRxData
+GpioTxData
+GpioRfrN
+GpioCtsN
+UartBase
+IsLoopback
+BitRate
+ClockIdIndex
+DalEnv
+TargetCfg
+VADC_BSP
+ADC_BOOT_BSP
+TSENS_BOOT_BSP
+BOOT_TEMP_CHECK_BSP
+smem_toc_vers
+smem_partitions
+DEFAULT_FREQUENCY
+QTIMER_BASE
+QTIMER_FRAME
+QTIMER_AC_BASE
+ChipIdOverride
+HWREVNUM_PHYS_ADDR
+HWREVNUM_OFFSET
+PARTNUM_BMSK
+PARTNUM_SHFT
+VERSION_ID_BMSK
+VERSION_ID_SHFT
+QUALCOMM_MFG_ID_BMSK
+QUALCOMM_MFG_ID_SHFT
+SOC_HW_VERSION_PHYS_ADDR
+SOC_HW_VERSION_OFFSET
+MAJOR_VERSION_BMSK
+MAJOR_VERSION_SHFT
+MINOR_VERSION_BMSK
+MINOR_VERSION_SHFT
+FOUNDRY_PHYS_ADDR
+FOUNDRY_OFFSET
+FOUNDRY_BMSK
+FOUNDRY_SHFT
+SERIALNUM_OFFSET
+SERIALNUM_BMSK
+SERIALNUM_SHFT
+tlmm_base
+tlmm_offset
+tlmm_total_gpio
+tlmm_sleep
+tlmm_ports
+/core/buses/uart/1
+ SHA1
+DEBUG
+SW_ID
+HW_ID
+SHA256
+CRASH_DUMP
+Q`omm
+fs_hotplug_api.c
+No battery presence is detected
+PMIC:  Initialization failed to identify PMIC device!  PMIC Model listed as: %d.
+oem_pm_smb_enable_volatile_access
+pm_smb_enable_volatile_access
+pm_smb_enable_aicl
+pm_smb_enable_charging
+pm_smb_set_icl_mode
+pm_smb_set_icl
+pm_smb_set_ibat_fast
+%$%a%b%V%U%c%Q%W%]%\%[%
+%4%,%
+%<%^%_%Z%T%i%f%`%P%l%g%h%d%e%Y%X%R%S%k%j%
+)"a"
+e"d" #!#
+ n;^
+Qkkbal
+i]Wb
+9a&g
+MGiI
+wn>Jj
+#.zf
++o*7
+|"HR
+%;#9VZ#
+s4k$
+F&nKv
+'Jb1
+=6$(
+EE(h
+) I9
+8-j+
+S}R.
+'t/>
+x0zlH
+?1^E
+`42.
++B4	X#4
+4-qd5
+GZl8
+cs+9
+A:Z%q
+b{>)
+K<?X
+B c0
+s2R"
+b$C4 
+S6r&
+>2.Q
+P%@Fpg`
+RwbVr
+ftGd$T
+Wfvv
+F4VL
+DXeH
+uJTZ7j
+ld\EL
+n6~UNt^
+US]CQ
+^(BM
+kZ;&
+0123456789ABCDEF@0X
+0123456789abcdef@0x
+QSEE Image Loaded, Delta
+APPSBL Image Loaded, Delta
+RPM Image Loaded, Delta
+OCIMEM
+DATARAM.BIN
+CODERAM.BIN
+MSGRAM.BIN
+OCIMEM.BIN
+RPM MSG RAM region
+RPM Data RAM region
+RPM Code RAM region
+PBL, Delta
+PBL, End
+PBL, Start
+bootable_media_detect_success, Start
+auth_hash_seg_exit, Start
+auth_hash_seg_entry, Start
+elf_loader_entry, Start
+bootable_media_detect_entry, Start
+elf_segs_hash_verify_entry, Start
+PrimaryGPT
+system
+userdata
+cache
+sysprop
+persist
+/core/buses/uart/1
+/core/buses/uart/2
+/boot/pm8916
+/boot/pm8909
+DALDEVICEID_VADC
+DALDEVICEID_SPMI_DEVICE
+QAdc
+QBootTempCheck
+/core/mproc/smem
+/boot/pmic/common
+QTimer
+QTsens
+/dev/icbcfg/boot
+/core/buses/uart
+mmc1
+sys_boot
+boot_flash_trans_sdcc
+boot_flash_trans_sdcc_factory
+boot_flash_dev_sdcc
+BATT_ID
+PA_THERM
+PMIC_THERM
+BATT_THERM
+VCOIN
+USB_IN
+CHG_TEMP
+VPH_PWR
+VBATT
+XO_THERM_MV
+VREF1
+VREF2
+MDM9240
+MDM9340
+MDM9640
+MSM8952
+MDM9245
+MDM9645
+APQ8016
+MSM8116
+MSM8216
+MSM8616
+MSM8916
+APQ8036
+MSM8236
+MSM8636
+MSM8936
+APQ8056
+MSM8956
+APQ8076
+MSM8976
+MSM8208
+APQ8009
+MSM8209
+MDM9209
+MDM9309
+MSM8609
+MDM9609
+MSM8909
+APQ8039
+MSM8939
+UNKNOWN
+/hdev/dev.null
+BDEV_DEVNULL_DRIVER
+BDEV_SD_DRIVER
+/hdev/sdc1
+/hdev/sdc2
+/hdev/sdc3
+/hdev/sdc4
+  @@ 0@@ @@B P
+ `@@ p@B 
+A@ "
+ @A@ P
+ `A` pA@ 
+B@  B@ 0B@ @
+ PBb `
+  C@ 0C@ @
+0:RPM
+0:aboot
+0:TZ
+Format: Log Type - Time(microsec) - Message - Optional Info
+Log Type: B - Since Boot(Power On Reset),  D - Delta,  S - Statistic
+ OVERFLOW
+AT24C128C
+AT24C128BN
+AT24C128BN
+ pGB
+!h(F
+G h)F
+boot_a53.c
+Hx!C
+boot_a53.c
+pGpGpG
+D`h7F
+ #AF
+P`` j 
+P b j
+ #AF
+P`` j 
+P b j
+O1F8F
+O1F8F
+1F8F
+I	x	
+0)I8D
+F1F(F
+mLiB
+C"CJaBn
+k!lA
+jakA
+D5IE
+F9F0F
+u*hA
+*`)iA
+)a*nC
+2F)F F
+:F1F(F
+"F1F(F
+:F1F(F
+;F2F)F F
+"F1F(F
+:F1F(F
+1F(F
+:F1F(F
+ghNH
+LP``
+P``:J
+ JFAF
+ JFAF
+ KF*FAF
+ JFAF
+g``jo
+`b$H0D
+@p```h 
+@p``
+ *FAF
+ *FAF
+ *FAF
+c"k"
+2"c"l
+C2D"d
+bY K
+C0D d k@
+l(FaF
+J)F0F
+)F0F
+)F0F
+?L0"
+5&H X
+0 c k 
+0 c o
+QFHF
+9F0F
+	 pG
+")F8`
+ )F8`
+@)F8`
+`)F8`
+PPPPP
+#e"f
+0yIB
+(`vI
+8`sK 3
+mK03
+#mCCX
+`2h"
+C0`}
+`9h!
+`pG 
+"F1F8F
+"F1F8F
+bCF2F)F F
+D`jo
+`b jO
+ b j
+`b jO
+ b j@
+ 2F?#AF
+%2F?#AFHF
+?#2FAFHF
+`b`jo
+ jNI 
+C b j@
+ jJI 
+C b j@
+`byn
+#2FAF
+p```jo
+1HCB
+ pG	J
+C,@!C
+Y6L @B
+&0C=CB
+X4Cw
+%,F.F/F
+)I "
+h"Fhh
+boot_extern_ddr_interface.c
+FpGpG
+ "F1F
+ "F1F
+ ;F"F1F
+ "F1F
+F8!hF
+apGPi
+PapG
+F !hF
+ppm(
+p "iF@F
+H@hpG
+0"iF F
+M,a(h@
+hh"F
+!)`am
+ 0pp
+1hGh)DKh
+KmGm
+#FJF
+uDdE
+Interface %d: select ddr_paramas entry %d , manufacture_name %d
+Interface %d: not found ddr_params in ddr_device_table
+jpG$0"
+ pGp
+haa i
+ pG-
+F%F F
+ :F!F
+!;F"F
+ :F)F
+mh%P[
+RDD$0"
+*I(H
+`*I)H
+`+I)H
+`+I*H
+q *IH`+H)I
+A`(I
+Aa$I
+Ab I
+IA`8!
+K K t
+K K x
+d K 
+pp00@
+P"" P
+K0K0t
+K0K0x
+d K@

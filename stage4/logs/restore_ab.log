@@ -1,0 +1,7 @@
+[RESTORE-AB] attaching to existing EDL command mode...
+[RESTORE-AB] profile OK: 41 partitions
+[RESTORE-AB] devinfo sha=e81c1ca32c63806a2ce50f5320924ddf8875b0b3cb59fb7b2ebdabfe3022370e
+[RESTORE-AB] current boot sha=0f964ca776db38acf45172b88ae75c4ff4de038e542144fafa4802d89fe565b1
+[AB] req lba=147456 bytes=25165824 resp=ac000000100000000040020000008001
+[AB] echo matches request
+[RESTORE-AB] PASS: WP cleared for aligned 3-group range; closing session

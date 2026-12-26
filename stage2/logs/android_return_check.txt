@@ -1,0 +1,79 @@
+=== timestamp ===
+Thu Dec 24 16:52:19 UTC 2026
+Fri Dec 25 00:52:19 TST 2026
+=== adb devices ===
+List of devices attached
+5f87dc220503           device product:lineage_lancelot model:Redmi_9 device:lancelot transport_id:8
+920208309388           device product:701KC model:NP701KC device:701KC transport_id:20
+adb-HA1WEWZD-LwMPri._adb-tls-connect._tcp device product:turner model:24091RPADC device:turner transport_id:9
+
+=== props ===
+1
+NP701KC
+701KC
+102.0.2900
+5.1.1
+KYOCERA/701KC/701KC:5.1.1/102.0.2900/102.0.2900:user/release-keys
+920208309388
+unencrypted
+Enforcing
+=== mounts sdcard/mmcblk1 ===
+(none)
+=== storage dir ===
+dr-xr-xr-x root     root              1970-01-01 09:33 emulated
+lrwxrwxrwx root     root              1970-01-01 09:33 sdcard0 -> /storage/emulated/legacy
+drwx------ root     root              1970-01-01 09:33 sdcard1
+drwxrwx--x root     sdcard_r          1970-01-01 09:33 uicc0
+drwx------ root     root              1970-01-01 09:33 uicc1
+drwx------ root     root              1970-01-01 09:33 usbotg
+opendir failed, Permission denied
+=== partitions ===
+major minor  #blocks  name
+
+ 253        0     524288 zram0
+ 179        0    7634944 mmcblk0
+ 179        1      65536 mmcblk0p1
+ 179        2       1024 mmcblk0p2
+ 179        3       1024 mmcblk0p3
+ 179        4       1024 mmcblk0p4
+ 179        5       1024 mmcblk0p5
+ 179        6        512 mmcblk0p6
+ 179        7        512 mmcblk0p7
+ 179        8       2048 mmcblk0p8
+ 179        9       2048 mmcblk0p9
+ 179       10      16384 mmcblk0p10
+ 179       11      16384 mmcblk0p11
+ 179       12      16384 mmcblk0p12
+ 179       13      16384 mmcblk0p13
+ 179       14       4096 mmcblk0p14
+ 179       15    1574912 mmcblk0p15
+ 179       16       8192 mmcblk0p16
+ 179       17    1024512 mmcblk0p17
+ 179       18    4328448 mmcblk0p18
+ 179       19     429056 mmcblk0p19
+ 179       20        512 mmcblk0p20
+ 179       21       1024 mmcblk0p21
+ 179       22       2048 mmcblk0p22
+ 179       23        512 mmcblk0p23
+ 179       24        512 mmcblk0p24
+ 179       25        512 mmcblk0p25
+ 179       26        512 mmcblk0p26
+ 179       27        512 mmcblk0p27
+ 179       28      20480 mmcblk0p28
+ 179       29      20480 mmcblk0p29
+ 179       30      16384 mmcblk0p30
+ 179       31        512 mmcblk0p31
+ 259        0       1024 mmcblk0p32
+ 259        1       1024 mmcblk0p33
+ 259        2       8192 mmcblk0p34
+ 259        3       8192 mmcblk0p35
+ 259        4      16384 mmcblk0p36
+ 259        5       2048 mmcblk0p37
+ 259        6       2048 mmcblk0p38
+ 259        7       4096 mmcblk0p39
+ 259        8       8192 mmcblk0p40
+ 259        9       8192 mmcblk0p41
+ 179       32        512 mmcblk0rpmb
+=== battery ===
+99
+Charging

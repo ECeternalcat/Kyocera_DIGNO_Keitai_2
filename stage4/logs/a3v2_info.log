@@ -1,0 +1,5 @@
+[+] handshake ok; EDL serial=7e6ca40c
+profile OK: 41 partitions; disk sectors 15269888
+  logwork: lba=15074304 sectors=40960 attrs=0x0
+  devinfo: lba=3440640 sectors=16384 attrs=0x0
+  boot: lba=151552 sectors=32768 attrs=0x0

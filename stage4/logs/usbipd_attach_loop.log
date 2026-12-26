@@ -1,0 +1,77 @@
+WSL Monitoring host 127.0.0.1 for BUSID: 1-4
+WSL 2026-12-25 23:41:32 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-25 23:41:37 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-25 23:41:37 Attach command for device 1-4 succeeded.
+WSL 2026-12-25 23:41:44 Device 1-4 is now attached.
+WSL 2026-12-26 00:28:00 Device 1-4 is now detached.
+WSL 2026-12-26 00:28:00 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 00:28:05 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 00:28:05 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 00:28:13 Device 1-4 is now attached.
+WSL 2026-12-26 00:28:38 Device 1-4 is now detached.
+WSL 2026-12-26 00:28:38 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 00:28:43 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 00:28:43 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 00:28:51 Device 1-4 is now attached.
+WSL 2026-12-26 00:33:12 Device 1-4 is now detached.
+WSL 2026-12-26 00:33:12 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 00:33:27 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 00:33:27 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 00:33:35 Device 1-4 is now attached.
+WSL 2026-12-26 00:36:15 Device 1-4 is now detached.
+WSL 2026-12-26 00:36:15 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 00:36:31 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 00:36:31 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 00:36:38 Device 1-4 is now attached.
+WSL 2026-12-26 00:39:14 Device 1-4 is now detached.
+WSL 2026-12-26 00:39:14 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 00:39:29 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 00:39:29 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 00:39:37 Device 1-4 is now attached.
+WSL 2026-12-26 00:49:45 Device 1-4 is now detached.
+WSL 2026-12-26 00:49:45 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 00:50:05 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 00:50:05 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 00:50:13 Device 1-4 is now attached.
+WSL 2026-12-26 00:56:15 Device 1-4 is now detached.
+WSL 2026-12-26 00:56:15 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 00:56:30 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 00:56:30 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 00:56:38 Device 1-4 is now attached.
+WSL 2026-12-26 01:50:25 Device 1-4 is now detached.
+WSL 2026-12-26 01:50:25 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 21:58:24 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 21:58:24 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 21:58:31 Device 1-4 is now attached.
+WSL 2026-12-26 22:04:28 Device 1-4 is now detached.
+WSL 2026-12-26 22:04:28 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 23:19:05 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 23:19:05 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 23:19:13 Device 1-4 is now attached.
+WSL 2026-12-26 23:31:46 Device 1-4 is now detached.
+WSL 2026-12-26 23:31:46 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 23:35:48 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 23:35:48 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 23:35:56 Device 1-4 is now attached.
+WSL 2026-12-26 23:39:42 Device 1-4 is now detached.
+WSL 2026-12-26 23:39:42 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 23:39:57 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 23:39:57 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 23:40:05 Device 1-4 is now attached.
+WSL 2026-12-26 23:49:18 Device 1-4 is now detached.
+WSL 2026-12-26 23:49:18 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-26 23:55:32 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-26 23:55:32 Attach command for device 1-4 succeeded.
+WSL 2026-12-26 23:55:40 Device 1-4 is now attached.
+WSL 2026-12-27 00:30:07 Device 1-4 is now detached.
+WSL 2026-12-27 00:30:07 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-27 00:34:35 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-27 00:34:35 Attach command for device 1-4 succeeded.
+WSL 2026-12-27 00:34:42 Device 1-4 is now attached.
+WSL 2026-12-27 00:42:19 Device 1-4 is now detached.
+WSL 2026-12-27 00:42:19 Device BUSID 1-4 is not available on host 127.0.0.1
+WSL 2026-12-27 00:52:49 Device 1-4 is available. Attempting to attach...
+WSL 2026-12-27 00:52:49 Attach command for device 1-4 succeeded.
+WSL 2026-12-27 00:52:57 Device 1-4 is now attached.
+WSL 2026-12-27 01:00:09 Device 1-4 is now detached.
+WSL 2026-12-27 01:00:09 Device BUSID 1-4 is not available on host 127.0.0.1

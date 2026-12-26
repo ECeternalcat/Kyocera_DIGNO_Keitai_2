@@ -1,0 +1,49 @@
+[A3] attaching to existing EDL command mode...
+[INFO] profile OK: 41 partitions
+[A3] devinfo sha=e81c1ca32c63806a2ce50f5320924ddf8875b0b3cb59fb7b2ebdabfe3022370e
+[A3] current boot sha=dfae71137bf12b4ff678e9835ecbdcb841997a9b6bb6555c91f336b7f0812af3
+[AB] clear-wp req lba=147456 bytes=25165824 resp=ac000000100000000040020000008001
+[AB] echo matches request
+[BA] magisk-boot 1/256 req lba=151552 sectors=128 ready=04000000100000000700000000000000
+[A3] FAILED: read response failed: [Errno 110] Operation timed out
+Traceback (most recent call last):
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/a3_write_boot.py", line 84, in read16
+    data = bytes(s.ep_in.read(512, timeout=timeout_ms))
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/core.py", line 423, in read
+    return self.device.read(self, size_or_buffer, timeout)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/core.py", line 1029, in read
+    ret = fn(
+            self._ctx.handle,
+    ...<2 lines>...
+            buff,
+            self.__get_timeout(timeout))
+  File "/usr/lib/python3/dist-packages/usb/backend/libusb1.py", line 846, in bulk_read
+    return self.__read(self.lib.libusb_bulk_transfer,
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       dev_handle,
+                       ^^^^^^^^^^^
+    ...<2 lines>...
+                       buff,
+                       ^^^^^
+                       timeout)
+                       ^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/backend/libusb1.py", line 954, in __read
+    _check(retval)
+    ~~~~~~^^^^^^^^
+  File "/usr/lib/python3/dist-packages/usb/backend/libusb1.py", line 602, in _check
+    raise USBTimeoutError(_strerror(ret), ret, _libusb_errno[ret])
+usb.core.USBTimeoutError: [Errno 110] Operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/a3_write_boot.py", line 168, in main
+    ba_send(s, lba, chunk, f"magisk-boot {idx}/{nchunks}")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/a3_write_boot.py", line 127, in ba_send
+    done = read16(s, 20000)
+  File "/mnt/d/Projects/Kyocera_DIGNO_Keitai_2/stage4/tools/a3_write_boot.py", line 86, in read16
+    raise es.EdlError(f"read response failed: {e}")
+edl_strict.EdlError: read response failed: [Errno 110] Operation timed out

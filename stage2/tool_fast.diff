@@ -1,0 +1,11 @@
+--- stage2/kyocera-edl-main/tool.py	2026-12-24 23:51:34.543441700 +0800
++++ stage2/kyocera-edl-main/tool_fast.py	2026-12-25 00:03:22.507090700 +0800
+@@ -1348,7 +1348,7 @@
+                     break
+ 
+         if self.EP_OUT is not None and self.EP_IN is not None:
+-            self.maxsize = self.EP_IN.wMaxPacketSize
++            self.maxsize = 65536  # stage2: 512B per read -> 64KiB for throughput; protocol unchanged
+ 
+             if _IS_WINDOWS:
+                 for itf in self.configuration:

@@ -1,0 +1,36 @@
+=== candidate25 unpack ===
+Parsing boot image: [cand.img]
+HEADER_VER      [0]
+KERNEL_SZ       [6866624]
+RAMDISK_SZ      [900029]
+SECOND_SZ       [0]
+EXTRA_SZ        [6604800]
+PAGESIZE        [2048]
+NAME            []
+CMDLINE         [console=ttyHSL0,115200,n8 no_console_suspend=1 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x3F ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci lpm_levels.sleep_disabled=1 earlyprintk]
+CHECKSUM        [23954e0673db7d3a12b948f7ade509fed84693bb000000000000000000000000]
+ZIMAGE_KERNEL
+KERNEL_FMT      [gzip]
+RAMDISK_FMT     [gzip]
+EXTRA_FMT       [raw]
+AVB1_SIGNED
+invalid gzip header
+rc=0
+=== header ===
+name=
+cmdline=console=ttyHSL0,115200,n8 no_console_suspend=1 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x3F ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci lpm_levels.sleep_disabled=1 earlyprintk
+=== ramdisk cpio list relevant ===
+d---------	0	0	0 B	0:0	.backup
+-rwxr-x---	0	0	210 KB	0:0	init
+drwxr-x---	0	0	0 B	0:0	overlay.d
+=== cpio test ===
+Loading cpio: [ramdisk.cpio]
+test_rc=1
+stock size 16777216 sha dfae71137bf12b4ff678e9835ecbdcb841997a9b6bb6555c91f336b7f0812af3
+  fields {'ks': 6866624, 'ka': 2147516416, 'rs': 686344, 'ra': 2164260864, 'ss': 0, 'sa': 2163212288, 'ta': 2147483904, 'ps': 2048, 'dt': 6604800}
+  kernel_sha a0f1f24cfd073675cac49d43c5c064b1f7d0e523b250c2d31bf4c03946671038
+  extra_sha 304f49d8788084fe491937e8f6385a29f2db0b0662d741987a2dbeb0836e1790
+cand25 size 16777216 sha 0f964ca776db38acf45172b88ae75c4ff4de038e542144fafa4802d89fe565b1
+  fields {'ks': 6866624, 'ka': 2147516416, 'rs': 900029, 'ra': 2164260864, 'ss': 0, 'sa': 2163212288, 'ta': 2147483904, 'ps': 2048, 'dt': 6604800}
+  kernel_sha 41c671e30ab47dc78f36b7cb217926e49323f0aab0ff455d592d22e83f957862
+  extra_sha 304f49d8788084fe491937e8f6385a29f2db0b0662d741987a2dbeb0836e1790

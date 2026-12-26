@@ -1,0 +1,7 @@
+[A3-AB] attaching to existing EDL command mode...
+[A3-AB] profile OK: 41 partitions
+[A3-AB] devinfo sha=e81c1ca32c63806a2ce50f5320924ddf8875b0b3cb59fb7b2ebdabfe3022370e
+[A3-AB] boot sha=dfae71137bf12b4ff678e9835ecbdcb841997a9b6bb6555c91f336b7f0812af3
+[AB] req lba=147456 bytes=25165824 resp=ac000000100000000040020000008001
+[AB] echo matches request
+[A3-AB] PASS: WP cleared for aligned 3-group range; closing session

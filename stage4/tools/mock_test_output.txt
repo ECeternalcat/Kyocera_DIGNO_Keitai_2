@@ -1,0 +1,56 @@
+[+] handshake ok; EDL serial=7e6ca40c
+[PASS] handshake + A3 read GPT + profile check
+[+] AB clear write-protect OK: lba=15074304 bytes=65536
+[+] BA chunk 1/1 OK: lba=15074304 sectors=128
+[PASS] 0xAB clear-WP + 0xBA chunk + 0xA3 readback (64 KiB)
+[+] BA chunk 1/1 OK: lba=15074304 sectors=128
+[PASS] restore zero slice
+[PASS] bad BA echo rejected
+[PASS] corrupted readback becomes hash mismatch (hash check catches it)
+[+] handshake ok; EDL serial=7e6ca40c
+[i] original logwork sha256=cd52d81e25f372e6fa4db2c0dfceb59862c1969cab17096da352b34950c973cc
+[i] test pattern sha256=51f7c8da0c2b4d3da9e29d1213c6a62004691e9659301bdeb267ea96321277ac
+[+] BA chunk 1/20 OK: lba=15074304 sectors=2048
+[+] BA chunk 2/20 OK: lba=15076352 sectors=2048
+[+] BA chunk 3/20 OK: lba=15078400 sectors=2048
+[+] BA chunk 4/20 OK: lba=15080448 sectors=2048
+[+] BA chunk 5/20 OK: lba=15082496 sectors=2048
+[+] BA chunk 6/20 OK: lba=15084544 sectors=2048
+[+] BA chunk 7/20 OK: lba=15086592 sectors=2048
+[+] BA chunk 8/20 OK: lba=15088640 sectors=2048
+[+] BA chunk 9/20 OK: lba=15090688 sectors=2048
+[+] BA chunk 10/20 OK: lba=15092736 sectors=2048
+[+] BA chunk 11/20 OK: lba=15094784 sectors=2048
+[+] BA chunk 12/20 OK: lba=15096832 sectors=2048
+[+] BA chunk 13/20 OK: lba=15098880 sectors=2048
+[+] BA chunk 14/20 OK: lba=15100928 sectors=2048
+[+] BA chunk 15/20 OK: lba=15102976 sectors=2048
+[+] BA chunk 16/20 OK: lba=15105024 sectors=2048
+[+] BA chunk 17/20 OK: lba=15107072 sectors=2048
+[+] BA chunk 18/20 OK: lba=15109120 sectors=2048
+[+] BA chunk 19/20 OK: lba=15111168 sectors=2048
+[+] BA chunk 20/20 OK: lba=15113216 sectors=2048
+[+] pattern write + readback OK; restoring original zeros
+[+] BA chunk 1/20 OK: lba=15074304 sectors=2048
+[+] BA chunk 2/20 OK: lba=15076352 sectors=2048
+[+] BA chunk 3/20 OK: lba=15078400 sectors=2048
+[+] BA chunk 4/20 OK: lba=15080448 sectors=2048
+[+] BA chunk 5/20 OK: lba=15082496 sectors=2048
+[+] BA chunk 6/20 OK: lba=15084544 sectors=2048
+[+] BA chunk 7/20 OK: lba=15086592 sectors=2048
+[+] BA chunk 8/20 OK: lba=15088640 sectors=2048
+[+] BA chunk 9/20 OK: lba=15090688 sectors=2048
+[+] BA chunk 10/20 OK: lba=15092736 sectors=2048
+[+] BA chunk 11/20 OK: lba=15094784 sectors=2048
+[+] BA chunk 12/20 OK: lba=15096832 sectors=2048
+[+] BA chunk 13/20 OK: lba=15098880 sectors=2048
+[+] BA chunk 14/20 OK: lba=15100928 sectors=2048
+[+] BA chunk 15/20 OK: lba=15102976 sectors=2048
+[+] BA chunk 16/20 OK: lba=15105024 sectors=2048
+[+] BA chunk 17/20 OK: lba=15107072 sectors=2048
+[+] BA chunk 18/20 OK: lba=15109120 sectors=2048
+[+] BA chunk 19/20 OK: lba=15111168 sectors=2048
+[+] BA chunk 20/20 OK: lba=15113216 sectors=2048
+[+] restore + readback OK; logwork back to original hash
+[PASS] full test-logwork (pattern write/readback + restore/readback) end-to-end
+[PASS] all mock tests completed

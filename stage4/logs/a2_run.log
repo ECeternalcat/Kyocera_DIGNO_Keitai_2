@@ -1,0 +1,4 @@
+[ERROR] BA completion timeout (sent 65536/65536 bytes in 60.11s)
+[+] handshake ok; EDL serial=7e6ca40c
+[+] device profile OK (41 partitions)
+[i] current devinfo sha256=998a4d2f8de74c91ae3b045a3ceaa2a4ec653343b0a466039e1afa21f6c08d95
